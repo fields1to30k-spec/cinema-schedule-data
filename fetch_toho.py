@@ -63,7 +63,7 @@ enum PlanSortType {
 }
 
 // ==========================================
-// 画面①：劇場切り替え＆作品選択画面
+// 画面：劇場切り替え＆作品選択画面
 // ==========================================
 class MovieSelectPage extends StatefulWidget {
   const MovieSelectPage({super.key});
