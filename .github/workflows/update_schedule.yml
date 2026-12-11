@@ -1,0 +1,37 @@
+name: Update TOHO Schedule
+
+on:
+  schedule:
+    # 毎日朝7:15（日本時間）に1回だけ自動実行
+    - cron: '15 22 * * *'
+  # 手動でもいつでも実行できるようにするボタン
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          playwright install chromium
+
+      - name: Fetch Schedule
+        run: python fetch_toho.py
+
+      - name: Commit and push if changed
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@https://github.com"
+          git add funabashi.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update schedule" && git push)
