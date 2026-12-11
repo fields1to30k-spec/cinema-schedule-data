@@ -12,7 +12,7 @@ WEEKDAYS = ["月", "火", "水", "木", "金", "土", "日"]
 WEEKDAY_STR = f"({WEEKDAYS[NOW_JST.weekday()]})"
 TODAY_HEADER = f"{NOW_JST.month}月{NOW_JST.day}日"
 
-SCHEDULE_URL = "https://hlo.tohotheater.jp/net/schedule/018/TNPI2000J01.do"
+SCHEDULE_URL = "https://tohotheater.jp"
 
 def time_to_minutes(t_str):
     h, m = map(int, t_str.split(":"))
