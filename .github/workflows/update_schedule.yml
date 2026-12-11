@@ -1,4 +1,4 @@
-name: Update TOHO Kanto Schedules
+name: Update Cinema Kanto Schedules
 
 on:
   schedule:
@@ -25,12 +25,15 @@ jobs:
           pip install playwright
           playwright install chromium
 
-      - name: Fetch Kanto Schedules
+      - name: Fetch TOHO Schedules
         run: python fetch_toho.py
+
+      - name: Fetch AEON Schedules
+        run: python fetch_aeon.py
 
       - name: Commit and push JSON files
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/*.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update Kanto TOHO schedules" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update Kanto cinema schedules" && git push)
