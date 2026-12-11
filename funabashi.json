@@ -1,0 +1,10 @@
+{
+  "theater": "TOHOシネマズ ららぽーと船橋",
+  "updated_at": "2026-12-12",
+  "showtimes": [
+    {"movieTitle": "ネット取得テスト映画A", "screen": "SCREEN 1", "startMinutes": 570, "durationMinutes": 125},
+    {"movieTitle": "ネット取得テスト映画A", "screen": "SCREEN 1", "startMinutes": 730, "durationMinutes": 125},
+    {"movieTitle": "ネット取得テスト映画B", "screen": "SCREEN 3", "startMinutes": 600, "durationMinutes": 110},
+    {"movieTitle": "ネット取得テスト映画B", "screen": "SCREEN 3", "startMinutes": 750, "durationMinutes": 110}
+  ]
+}
