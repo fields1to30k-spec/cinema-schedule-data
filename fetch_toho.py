@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 JST = timezone(timedelta(hours=9))
 TODAY_STR = datetime.now(JST).strftime("%Y-%m-%d")
 
-# TOHOシネマズ ららぽーと船橋（劇場コード: 018）
+# TOHOシネマズ ららぽーと船橋（劇場コード: 018）の正式スケジュールURL
 THEATER_URL = "https://tohotheater.jp"
 
 def time_to_minutes(t_str):
@@ -18,14 +18,21 @@ def main():
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
-            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         )
         page = context.new_page()
-        page.goto(THEATER_URL, wait_until="networkidle", timeout=60000)
-        page.wait_for_timeout(3000)
+        page.goto(THEATER_URL, wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_timeout(5000)
 
-        # ページ内のテキスト構造から作品名と上映枠（開始〜終了）を解析
+        # デバッグ用：取得できたページタイトルと文字数をログに出す
+        print("Page title:", page.title())
+        body_text = page.inner_text("body")
+        print("Body length:", len(body_text))
+
+        # 作品ブロックを解析
         items = page.query_selector_all(".schedule-body-section-item")
+        print("Found items:", len(items))
+
         for item in items:
             title_el = item.query_selector(".schedule-body-title")
             if not title_el:
@@ -54,7 +61,6 @@ def main():
                         })
         browser.close()
 
-    # 取得できた場合のみファイルを更新（空なら既存データを保護）
     if showtimes:
         output = {
             "theater": "TOHOシネマズ ららぽーと船橋",
