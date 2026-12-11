@@ -12,6 +12,9 @@ WEEKDAYS = ["月", "火", "水", "木", "金", "土", "日"]
 WEEKDAY_STR = f"({WEEKDAYS[NOW_JST.weekday()]})"
 TODAY_HEADER = f"{NOW_JST.month}月{NOW_JST.day}日"
 
+# ★ここにブラウザのアドレスバーから直接コピーしたURLを貼ってください★
+SCHEDULE_URL = "https://hlo.tohotheater.jp/net/schedule/018/TNPI2000J01.do"
+
 def time_to_minutes(t_str):
     h, m = map(int, t_str.split(":"))
     return h * 60 + m
@@ -76,44 +79,10 @@ def main():
             locale="ja-JP"
         )
         page = context.new_page()
-        page.goto("https://tohotheater.jp", wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_timeout(3000)
+        page.goto(SCHEDULE_URL, wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_timeout(4000)
 
-        # ページ内の全リンクから「018」を含むスケジュールURLを直接抽出して移動
-        target_href = page.evaluate("""() => {
-            const links = Array.from(document.querySelectorAll('a'));
-            const found = links.find(a => a.href && a.href.includes('018'));
-            return found ? found.href : null;
-        }""")
-
-        if target_href:
-            print("Found theater URL:", target_href)
-            page.goto(target_href, wait_until="domcontentloaded", timeout=60000)
-            page.wait_for_timeout(4000)
-        else:
-            # 見つからない場合は劇場一覧ページへ移動して「ららぽーと船橋」のhrefを取得
-            list_href = page.evaluate("""() => {
-                const links = Array.from(document.querySelectorAll('a'));
-                const found = links.find(a => a.textContent && a.textContent.includes('すべての劇場'));
-                return found ? found.href : null;
-            }""")
-            if list_href:
-                page.goto(list_href, wait_until="domcontentloaded", timeout=60000)
-                page.wait_for_timeout(3000)
-                funabashi_href = page.evaluate("""() => {
-                    const links = Array.from(document.querySelectorAll('a'));
-                    const found = links.find(a => a.textContent && a.textContent.includes('ららぽーと船橋'));
-                    return found ? found.href : null;
-                }""")
-                if funabashi_href:
-                    print("Found Funabashi URL:", funabashi_href)
-                    page.goto(funabashi_href, wait_until="domcontentloaded", timeout=60000)
-                    page.wait_for_timeout(4000)
-
-        print("Current page title:", page.title())
-
-        # 今日の日付タブをクリック
-        clicked = False
+        # 今日の日付タブ（12/12 (土)）をクリック
         tabs = page.locator("li, a")
         for i in range(tabs.count()):
             el = tabs.nth(i)
@@ -123,13 +92,9 @@ def main():
                     el.click(force=True)
                     page.wait_for_timeout(4000)
                     print(f"Clicked tab: {repr(txt)}")
-                    clicked = True
                     break
             except Exception:
                 continue
-
-        if not clicked:
-            print("Warning: Could not click tab for", MONTH_DAY, WEEKDAY_STR)
 
         body_text = page.inner_text("body")
         browser.close()
@@ -151,3 +116,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
