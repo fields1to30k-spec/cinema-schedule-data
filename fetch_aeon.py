@@ -9,6 +9,7 @@ JST = timezone(timedelta(hours=9))
 NOW_JST = datetime.now(JST)
 TODAY_STR = NOW_JST.strftime("%Y-%m-%d")
 
+# イオンシネマ公式サイトの正確な劇場スラッグ一覧
 AEON_THEATERS = [
     {"slug": "makuhari", "id": "makuhari", "name": "イオンシネマ 幕張新都心", "area": "千葉"},
     {"slug": "ichikawa", "id": "ichikawa", "name": "イオンシネマ 市川妙典", "area": "千葉"},
@@ -98,19 +99,16 @@ def main():
             user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
             locale="ja-JP"
         )
-        page = context.new_page()
-
-        # 広告やトラッキング通信をブロックしてタイムアウトを防止し高速化
-        page.route("**/*", lambda route: route.abort()
-                   if route.request.resource_type in ["image", "media", "font"]
-                   or any(ad in route.request.url for ad in ["google-analytics", "googletagmanager", "doubleclick", "facebook", "criteo", "yahoo"])
-                   else route.continue_())
-
+        # 1館ごとに新しいタブ（page）を開いて閉じることでメモリ蓄積やセッション干渉による2館目以降の失敗を防止
         for idx, th in enumerate(AEON_THEATERS):
             url = build_aeon_url(th["slug"])
             print(f"Fetching {th['name']} ({url})...")
+            page = context.new_page()
+            page.route("**/*", lambda route: route.abort()
+                       if route.request.resource_type in ["image", "media", "font"]
+                       or any(ad in route.request.url for ad in ["google-analytics", "googletagmanager", "doubleclick", "facebook", "criteo", "yahoo"])
+                       else route.continue_())
             try:
-                # networkidleではなくdomcontentloadedに変更してタイムアウト回避
                 page.goto(url, wait_until="domcontentloaded", timeout=60000)
                 page.wait_for_timeout(4000)
 
@@ -126,10 +124,7 @@ def main():
                 page.wait_for_timeout(3000)
 
                 body_text = page.inner_text("body")
-                if idx == 0:
-                    print("=== AEON SAMPLE TEXT ===")
-                    print(body_text[:2000])
-
+                print(f" -> Title: {page.title()}")
                 showtimes = parse_aeon_schedule(body_text)
                 print(f" -> Parsed {len(showtimes)} showtimes.")
 
@@ -145,6 +140,8 @@ def main():
                         json.dump(output, f, ensure_ascii=False, indent=2)
             except Exception as e:
                 print(f" -> Error for {th['name']}: {e}")
+            finally:
+                page.close()
 
             time.sleep(2)
 
