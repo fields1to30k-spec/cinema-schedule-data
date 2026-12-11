@@ -82,19 +82,23 @@ def main():
         page.goto(SCHEDULE_URL, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(4000)
 
-        # 今日の日付タブ（12/12 (土)）をクリック
-        tabs = page.locator("li, a")
-        for i in range(tabs.count()):
-            el = tabs.nth(i)
-            try:
-                txt = el.inner_text(timeout=500).strip()
-                if MONTH_DAY in txt and WEEKDAY_STR in txt and len(txt) < 40:
-                    el.click(force=True)
-                    page.wait_for_timeout(4000)
-                    print(f"Clicked tab: {repr(txt)}")
-                    break
-            except Exception:
-                continue
+        # 今日の日付タブ（12/12 (土)）をJavaScriptで直接探してクリック
+        clicked_text = page.evaluate("""([md, wd]) => {
+            const all = Array.from(document.querySelectorAll('*'));
+            // 一番内側の小さな要素（文字数30文字以下）を探す
+            const target = all.reverse().find(el => {
+                const t = (el.innerText || '').trim();
+                return t.includes(md) && t.includes(wd) && t.length <= 30 && el.offsetParent !== null;
+            });
+            if (target) {
+                target.click();
+                return target.innerText.trim();
+            }
+            return null;
+        }""", [MONTH_DAY, WEEKDAY_STR])
+
+        print("Clicked tab result:", repr(clicked_text))
+        page.wait_for_timeout(4000)
 
         body_text = page.inner_text("body")
         browser.close()
