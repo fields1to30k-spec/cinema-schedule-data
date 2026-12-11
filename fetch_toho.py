@@ -12,8 +12,7 @@ WEEKDAYS = ["月", "火", "水", "木", "金", "土", "日"]
 WEEKDAY_STR = f"({WEEKDAYS[NOW_JST.weekday()]})"
 TODAY_HEADER = f"{NOW_JST.month}月{NOW_JST.day}日"
 
-# TOHOシネマズ ららぽーと船橋 正式スケジュールURL
-SCHEDULE_URL = "https://tohotheater.jp"
+SCHEDULE_URL = "https://hlo.tohotheater.jp/net/schedule/018/TNPI2000J01.do"
 
 def time_to_minutes(t_str):
     h, m = map(int, t_str.split(":"))
@@ -82,7 +81,6 @@ def main():
         page.goto(SCHEDULE_URL, wait_until="networkidle", timeout=60000)
         page.wait_for_timeout(3000)
 
-        # スケジュールタブ（li要素やa要素）から今日の日付を探して強制クリック
         clicked = False
         tabs = page.locator("li, a")
         for i in range(tabs.count()):
