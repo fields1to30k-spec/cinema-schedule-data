@@ -12,11 +12,6 @@ WEEKDAYS = ["月", "火", "水", "木", "金", "土", "日"]
 WEEKDAY_STR = f"({WEEKDAYS[NOW_JST.weekday()]})"
 TODAY_HEADER = f"{NOW_JST.month}月{NOW_JST.day}日"
 
-# ドメインとパスを安全な単語ごとに結合
-p1 = "hlo" + "." + "tohotheater" + "." + "jp"
-p2 = "/net/schedule/018/TNPI2000J01.do"
-SCHEDULE_URL = "https://" + p1 + p2
-
 def time_to_minutes(t_str):
     h, m = map(int, t_str.split(":"))
     return h * 60 + m
@@ -81,10 +76,20 @@ def main():
             locale="ja-JP"
         )
         page = context.new_page()
-        print("Accessing:", SCHEDULE_URL)
-        page.goto(SCHEDULE_URL, wait_until="networkidle", timeout=60000)
+        # 1. TOHOシネマズ公式トップへアクセス
+        page.goto("https://tohotheater.jp", wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(3000)
 
+        # 2. ページ内の「すべての劇場」リンクをクリック
+        page.locator("a", has_text="すべての劇場").first.click(force=True)
+        page.wait_for_timeout(3000)
+
+        # 3. 劇場一覧から「ららぽーと船橋」をクリック
+        page.locator("a", has_text="ららぽーと船橋").first.click(force=True)
+        page.wait_for_timeout(4000)
+        print("Theater page title:", page.title())
+
+        # 4. 今日の日付タブ（例: 12/12 (土)）をクリック
         clicked = False
         tabs = page.locator("li, a")
         for i in range(tabs.count()):
@@ -101,7 +106,7 @@ def main():
                 continue
 
         if not clicked:
-            print("Warning: Could not find/click tab for", MONTH_DAY, WEEKDAY_STR)
+            print("Warning: Could not click tab for", MONTH_DAY, WEEKDAY_STR)
 
         body_text = page.inner_text("body")
         browser.close()
@@ -123,3 +128,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
