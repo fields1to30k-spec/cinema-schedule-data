@@ -7,12 +7,12 @@ JST = timezone(timedelta(hours=9))
 NOW_JST = datetime.now(JST)
 TODAY_STR = NOW_JST.strftime("%Y-%m-%d")
 
-# 改行が入っていてもマッチするように「12/12」と「(土)」を別々に判定する
 MONTH_DAY = f"{NOW_JST.month}/{NOW_JST.day}"
 WEEKDAYS = ["月", "火", "水", "木", "金", "土", "日"]
 WEEKDAY_STR = f"({WEEKDAYS[NOW_JST.weekday()]})"
 TODAY_HEADER = f"{NOW_JST.month}月{NOW_JST.day}日"
 
+# TOHOシネマズ ららぽーと船橋 正式スケジュールURL
 SCHEDULE_URL = "https://tohotheater.jp"
 
 def time_to_minutes(t_str):
@@ -28,7 +28,6 @@ def parse_visible_schedule(body_text):
     started_today = False
 
     for line in lines:
-        # 「12月12日」の見出しが出てきた位置から読み取りを開始
         if TODAY_HEADER in line and "日(" in line:
             started_today = True
             continue
@@ -36,7 +35,6 @@ def parse_visible_schedule(body_text):
         if not started_today:
             continue
 
-        # 別の日の見出しが出てきたら終了
         if re.match(r"^\d{1,2}月\d{1,2}日\([月火水木金土日]\)$", line) and TODAY_HEADER not in line:
             break
 
@@ -81,27 +79,27 @@ def main():
             locale="ja-JP"
         )
         page = context.new_page()
-        page.goto(SCHEDULE_URL, wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_timeout(4000)
+        page.goto(SCHEDULE_URL, wait_until="networkidle", timeout=60000)
+        page.wait_for_timeout(3000)
 
-        # 「12/12」と「(土)」の両方を含むタブ要素を探してクリックする
+        # スケジュールタブ（li要素やa要素）から今日の日付を探して強制クリック
         clicked = False
-        candidates = page.locator("li, a, div").filter(has_text=MONTH_DAY).filter(has_text=WEEKDAY_STR)
-        count = candidates.count()
-        for i in range(count):
-            el = candidates.nth(i)
-            txt = el.inner_text().strip()
-            # 長すぎる親要素ではなく、タブ単体（30文字以内）を狙ってクリック
-            if len(txt) < 35 and el.is_visible():
-                el.scroll_into_view_if_needed()
-                el.click()
-                page.wait_for_timeout(4000)
-                print(f"Clicked tab element: {repr(txt)}")
-                clicked = True
-                break
+        tabs = page.locator("li, a")
+        for i in range(tabs.count()):
+            el = tabs.nth(i)
+            try:
+                txt = el.inner_text(timeout=500).strip()
+                if MONTH_DAY in txt and WEEKDAY_STR in txt and len(txt) < 40:
+                    el.click(force=True)
+                    page.wait_for_timeout(4000)
+                    print(f"Clicked tab: {repr(txt)}")
+                    clicked = True
+                    break
+            except Exception:
+                continue
 
         if not clicked:
-            print("Warning: Could not click date tab.")
+            print("Warning: Could not find/click tab for", MONTH_DAY, WEEKDAY_STR)
 
         body_text = page.inner_text("body")
         browser.close()
