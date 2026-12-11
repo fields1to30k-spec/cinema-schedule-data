@@ -9,6 +9,7 @@ TODAY_STR = NOW_JST.strftime("%Y-%m-%d")
 
 WEEKDAYS = ["月", "火", "水", "木", "金", "土", "日"]
 TODAY_TAB = f"{NOW_JST.month}/{NOW_JST.day}({WEEKDAYS[NOW_JST.weekday()]})"
+TODAY_HEADER = f"{NOW_JST.month}月{NOW_JST.day}日({WEEKDAYS[NOW_JST.weekday()]})"
 
 SCHEDULE_URL = "https://hlo.tohotheater.jp/net/schedule/018/TNPI2000J01.do"
 
@@ -16,14 +17,27 @@ def time_to_minutes(t_str):
     h, m = map(int, t_str.split(":"))
     return h * 60 + m
 
-def parse_schedule_text(body_text):
+def parse_visible_schedule(body_text):
     lines = [line.strip() for line in body_text.splitlines() if line.strip()]
     showtimes = []
     current_title = None
     pending_start = None
     pending_duration = None
+    started_today = False
 
     for line in lines:
+        # 「12月12日(土)」の見出しが出てきた位置から読み取りを開始する
+        if TODAY_HEADER in line:
+            started_today = True
+            continue
+
+        if not started_today:
+            continue
+
+        # 別の日の見出し（「12月13日(日)」など）が出てきたら終了
+        if re.match(r"^\d{1,2}月\d{1,2}日\([月火水木金土日]\)$", line):
+            break
+
         title_match = re.match(r"^(.+?)\s*\[上映時間:\s*(\d+)分\]", line)
         if title_match:
             raw_title = title_match.group(1).strip()
@@ -81,8 +95,8 @@ def main():
         body_text = page.inner_text("body")
         browser.close()
 
-    showtimes = parse_schedule_text(body_text)
-    print(f"Parsed {len(showtimes)} showtimes for {TODAY_STR}.")
+    showtimes = parse_visible_schedule(body_text)
+    print(f"Parsed {len(showtimes)} showtimes for {TODAY_HEADER}.")
 
     if showtimes:
         output = {
@@ -98,3 +112,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
