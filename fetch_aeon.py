@@ -10,19 +10,15 @@ NOW_JST = datetime.now(JST)
 TODAY_STR = NOW_JST.strftime("%Y-%m-%d")
 DATE_PARAM = NOW_JST.strftime("%Y%m%d")
 
-# 関東圏の主要イオンシネマ一覧（スラッグ・保存ID・名称・エリア）
 AEON_THEATERS = [
-    # 千葉県
     {"slug": "makuhari", "id": "aeon_makuhari", "name": "イオンシネマ 幕張新都心", "area": "千葉"},
     {"slug": "ichikawa", "id": "aeon_ichikawa", "name": "イオンシネマ 市川妙典", "area": "千葉"},
     {"slug": "chiba", "id": "aeon_chiba", "name": "イオンシネマ 千葉ニュータウン", "area": "千葉"},
     {"slug": "choshi", "id": "aeon_choshi", "name": "イオンシネマ 銚子", "area": "千葉"},
-    # 東京都
     {"slug": "itabashi", "id": "aeon_itabashi", "name": "イオンシネマ 板橋", "area": "東京"},
     {"slug": "chofu", "id": "aeon_chofu", "name": "イオンシネマ シアタス調布", "area": "東京"},
     {"slug": "tama", "id": "aeon_tama", "name": "イオンシネマ 多摩センター", "area": "東京"},
     {"slug": "musashimurayama", "id": "aeon_musashimurayama", "name": "イオンシネマ むさし村山", "area": "東京"},
-    # 神奈川・埼玉
     {"slug": "minatomirai", "id": "aeon_minatomirai", "name": "イオンシネマ みなとみらい", "area": "神奈川"},
     {"slug": "kohoku", "id": "aeon_kohoku", "name": "イオンシネマ 港北ニュータウン", "area": "神奈川"},
     {"slug": "shinyurigaoka", "id": "aeon_shinyurigaoka", "name": "イオンシネマ 新百合ヶ丘", "area": "神奈川"},
@@ -42,14 +38,18 @@ def parse_aeon_schedule(body_text):
     pending_duration = None
 
     for i, line in enumerate(lines):
-        # イオンシネマは作品名の直後に「上映時間：135分」の行が来る
-        dur_match = re.match(r"^上映時間[：:]\s*(\d+)分$", line)
-        if dur_match and i > 0:
-            # 1つ前の行（R15+やPG12などのレーティング行なら2つ前）を作品名として取得
-            prev = lines[i - 1]
-            if re.match(r"^(R15\+|R18\+|PG12)$", prev) and i > 1:
-                prev = lines[i - 2]
-            current_title = prev
+        # 「上映時間：135分」または「上映時間:135分」を検出
+        dur_match = re.search(r"上映時間[：:]\s*(\d+)\s*分", line)
+        if dur_match:
+            # 同じ行に作品名が含まれている場合と、直前の行にある場合の両方に対応
+            before_dur = re.sub(r"上映時間[：:].*$", "", line).strip()
+            if before_dur:
+                current_title = before_dur
+            elif i > 0:
+                prev = lines[i - 1]
+                if re.match(r"^(R15\+|R18\+|PG12|G)$", prev) and i > 1:
+                    prev = lines[i - 2]
+                current_title = prev
             pending_start = None
             continue
 
@@ -57,7 +57,7 @@ def parse_aeon_schedule(body_text):
             continue
 
         # 時間枠（例: 08:15~09:50 または 08:15～09:50）
-        time_match = re.match(r"^(\d{1,2}:\d{2})\s*[~～〜-]\s*(\d{1,2}:\d{2})$", line)
+        time_match = re.search(r"(\d{1,2}:\d{2})\s*[~～〜-]\s*(\d{1,2}:\d{2})", line)
         if time_match:
             s_min = time_to_minutes(time_match.group(1))
             e_min = time_to_minutes(time_match.group(2))
@@ -65,14 +65,25 @@ def parse_aeon_schedule(body_text):
                 e_min += 24 * 60
             pending_start = s_min
             pending_duration = e_min - s_min
+
+            # 同じ行にスクリーン名も書かれているケースに対応
+            sc_inline = re.search(r"(スクリーン\s*[0-9０-９]+|ULTIRA|IMAX|4DX|GRAN\s*THEATER)", line)
+            if sc_inline:
+                showtimes.append({
+                    "movieTitle": current_title,
+                    "screen": sc_inline.group(1).strip(),
+                    "startMinutes": pending_start,
+                    "durationMinutes": pending_duration
+                })
+                pending_start = None
             continue
 
-        # スクリーン名（例: スクリーン7）
-        screen_match = re.match(r"^(スクリーン\d+|ULTIRA|IMAX|4DX|GRAN THEATER.*)", line)
+        # 次の行にスクリーン名が書かれているケースに対応
+        screen_match = re.match(r"^(スクリーン\s*[0-9０-９]+|ULTIRA|IMAX|4DX|GRAN\s*THEATER.*)", line)
         if screen_match and pending_start is not None:
             showtimes.append({
                 "movieTitle": current_title,
-                "screen": screen_match.group(1),
+                "screen": screen_match.group(1).strip(),
                 "startMinutes": pending_start,
                 "durationMinutes": pending_duration
             })
@@ -82,7 +93,7 @@ def parse_aeon_schedule(body_text):
 
 def build_aeon_url(slug):
     host = "theater" + "." + "aeoncinema" + "." + "com"
-    path = f"/theaters/{slug}/?date={DATE_PARAM}"
+    path = f"/theaters/{slug}/"
     return "https://" + host + path
 
 def main():
@@ -95,13 +106,30 @@ def main():
         )
         page = context.new_page()
 
-        for th in AEON_THEATERS:
+        for idx, th in enumerate(AEON_THEATERS):
             url = build_aeon_url(th["slug"])
-            print(f"Fetching {th['name']}...")
+            print(f"Fetching {th['name']} ({url})...")
             try:
-                page.goto(url, wait_until="domcontentloaded", timeout=60000)
+                page.goto(url, wait_until="networkidle", timeout=60000)
                 page.wait_for_timeout(4000)
+
+                # 今日の日付タブ（例: 12/12）があればクリックして切り替え
+                md_str = f"{NOW_JST.month}/{NOW_JST.day}"
+                page.evaluate("""(md) => {
+                    const all = Array.from(document.querySelectorAll('a, button, li, div'));
+                    const target = all.reverse().find(el => {
+                        const t = (el.innerText || '').trim();
+                        return t.includes(md) && t.length <= 20 && el.offsetParent !== null;
+                    });
+                    if (target) target.click();
+                }""", md_str)
+                page.wait_for_timeout(3000)
+
                 body_text = page.inner_text("body")
+                if idx == 0:
+                    print("=== AEON SAMPLE TEXT ===")
+                    print(body_text[:1500])
+
                 showtimes = parse_aeon_schedule(body_text)
                 print(f" -> Parsed {len(showtimes)} showtimes.")
 
