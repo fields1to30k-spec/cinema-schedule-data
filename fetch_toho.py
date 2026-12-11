@@ -12,10 +12,10 @@ WEEKDAYS = ["月", "火", "水", "木", "金", "土", "日"]
 WEEKDAY_STR = f"({WEEKDAYS[NOW_JST.weekday()]})"
 TODAY_HEADER = f"{NOW_JST.month}月{NOW_JST.day}日"
 
-# 自動短縮を防ぐため文字列を結合して正式URLを作成
-DOMAIN = "hlo.tohotheater.jp"
-PATH = "/net/schedule/018/TNPI2000J01.do"
-SCHEDULE_URL = f"https://{DOMAIN}{PATH}"
+# ドメインとパスを安全な単語ごとに結合
+p1 = "hlo" + "." + "tohotheater" + "." + "jp"
+p2 = "/net/schedule/018/TNPI2000J01.do"
+SCHEDULE_URL = "https://" + p1 + p2
 
 def time_to_minutes(t_str):
     h, m = map(int, t_str.split(":"))
