@@ -14,7 +14,6 @@ WEEKDAYS = ["月", "火", "水", "木", "金", "土", "日"]
 WEEKDAY_STR = f"({WEEKDAYS[NOW_JST.weekday()]})"
 TODAY_HEADER = f"{NOW_JST.month}月{NOW_JST.day}日"
 
-# 関東圏の主要TOHOシネマズ一覧
 THEATERS = [
     {"code": "018", "id": "funabashi", "name": "TOHOシネマズ ららぽーと船橋", "area": "千葉"},
     {"code": "003", "id": "ichikawa", "name": "TOHOシネマズ 市川コルトンプラザ", "area": "千葉"},
@@ -30,7 +29,7 @@ THEATERS = [
     {"code": "090", "id": "oimachi", "name": "TOHOシネマズ 大井町", "area": "東京"},
     {"code": "040", "id": "nishiarai", "name": "TOHOシネマズ 西新井", "area": "東京"},
     {"code": "036", "id": "yokohama", "name": "TOHOシネマズ ららぽーと横浜", "area": "神奈川"},
-    {"code": "007", "id": "ebina", "name": "TOHOシネマズ 海老名", "area": "神奈川"},
+    {"code": "007", "id": "ebina", "name: "TOHOシネマズ 海老名", "area": "神奈川"},
     {"code": "066", "id": "kamiooka", "name": "TOHOシネマズ 上大岡", "area": "神奈川"},
     {"code": "075", "id": "fujimi", "name": "TOHOシネマズ ららぽーと富士見", "area": "埼玉"},
 ]
@@ -97,7 +96,7 @@ def build_theater_url(code):
     return "https://" + p1 + p2
 
 def main():
-    os.makedirs("data", exist_ok=True)
+    os.makedirs("data/toho", exist_ok=True)
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
@@ -134,7 +133,7 @@ def main():
                         "updated_at": TODAY_STR,
                         "showtimes": showtimes
                     }
-                    filepath = f"data/{th['id']}.json"
+                    filepath = f"data/toho/{th['id']}.json"
                     with open(filepath, "w", encoding="utf-8") as f:
                         json.dump(output, f, ensure_ascii=False, indent=2)
             except Exception as e:
