@@ -2,9 +2,335 @@
   "theater": "TOHOシネマズ ららぽーと船橋",
   "updated_at": "2026-12-12",
   "showtimes": [
-    {"movieTitle": "ネット取得テスト映画A", "screen": "SCREEN 1", "startMinutes": 570, "durationMinutes": 125},
-    {"movieTitle": "ネット取得テスト映画A", "screen": "SCREEN 1", "startMinutes": 730, "durationMinutes": 125},
-    {"movieTitle": "ネット取得テスト映画B", "screen": "SCREEN 3", "startMinutes": 600, "durationMinutes": 110},
-    {"movieTitle": "ネット取得テスト映画B", "screen": "SCREEN 3", "startMinutes": 750, "durationMinutes": 110}
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン４",
+      "startMinutes": 490,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン３",
+      "startMinutes": 540,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン１０",
+      "startMinutes": 600,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン４",
+      "startMinutes": 650,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン３",
+      "startMinutes": 700,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン９",
+      "startMinutes": 740,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン４",
+      "startMinutes": 810,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン９",
+      "startMinutes": 900,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン１０",
+      "startMinutes": 950,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン４",
+      "startMinutes": 970,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン９",
+      "startMinutes": 1060,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン２",
+      "startMinutes": 1120,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン４",
+      "startMinutes": 1140,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン９",
+      "startMinutes": 1230,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン２",
+      "startMinutes": 1280,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "スクリーン４",
+      "startMinutes": 1300,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "ＥＮＲＯＵＴＥ／エンルート",
+      "screen": "スクリーン８",
+      "startMinutes": 910,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "ＥＮＲＯＵＴＥ／エンルート",
+      "screen": "スクリーン３",
+      "startMinutes": 1290,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "超宇宙刑事ギャバン　インフィニティ　ＶＳ　ライヤ",
+      "screen": "スクリーン１０",
+      "startMinutes": 490,
+      "durationMinutes": 80
+    },
+    {
+      "movieTitle": "超宇宙刑事ギャバン　インフィニティ　ＶＳ　ライヤ",
+      "screen": "スクリーン８",
+      "startMinutes": 610,
+      "durationMinutes": 80
+    },
+    {
+      "movieTitle": "超宇宙刑事ギャバン　インフィニティ　ＶＳ　ライヤ",
+      "screen": "スクリーン６",
+      "startMinutes": 1100,
+      "durationMinutes": 80
+    },
+    {
+      "movieTitle": "ＶＩＶＡＮＴ",
+      "screen": "スクリーン５",
+      "startMinutes": 495,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "ＶＩＶＡＮＴ",
+      "screen": "スクリーン９",
+      "startMinutes": 550,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "ＶＩＶＡＮＴ",
+      "screen": "スクリーン７",
+      "startMinutes": 640,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "ＶＩＶＡＮＴ",
+      "screen": "スクリーン５",
+      "startMinutes": 690,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "ＶＩＶＡＮＴ",
+      "screen": "スクリーン１０",
+      "startMinutes": 760,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "ＶＩＶＡＮＴ",
+      "screen": "スクリーン７",
+      "startMinutes": 830,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "ＶＩＶＡＮＴ",
+      "screen": "スクリーン３",
+      "startMinutes": 860,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "ＶＩＶＡＮＴ",
+      "screen": "スクリーン５",
+      "startMinutes": 885,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "ＶＩＶＡＮＴ",
+      "screen": "スクリーン７",
+      "startMinutes": 1020,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "ＶＩＶＡＮＴ",
+      "screen": "スクリーン５",
+      "startMinutes": 1080,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "ＶＩＶＡＮＴ",
+      "screen": "スクリーン１０",
+      "startMinutes": 1110,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "ＶＩＶＡＮＴ",
+      "screen": "スクリーン７",
+      "startMinutes": 1210,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "ＶＩＶＡＮＴ",
+      "screen": "スクリーン８",
+      "startMinutes": 1240,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "ＶＩＶＡＮＴ",
+      "screen": "スクリーン５",
+      "startMinutes": 1275,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり（ＭＸ４Ｄ・吹替版）",
+      "screen": "スクリーン１",
+      "startMinutes": 860,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり（吹替版）",
+      "screen": "スクリーン６",
+      "startMinutes": 480,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり（吹替版）",
+      "screen": "スクリーン６",
+      "startMinutes": 630,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり（吹替版）",
+      "screen": "スクリーン６",
+      "startMinutes": 950,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり（吹替版）",
+      "screen": "スクリーン６",
+      "startMinutes": 1220,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "ゴジラ－０．０（ＭＸ４Ｄ）",
+      "screen": "スクリーン１",
+      "startMinutes": 670,
+      "durationMinutes": 150
+    },
+    {
+      "movieTitle": "ゴジラ－０．０（ＭＸ４Ｄ）",
+      "screen": "スクリーン１",
+      "startMinutes": 1220,
+      "durationMinutes": 150
+    },
+    {
+      "movieTitle": "ゴジラ－０．０",
+      "screen": "スクリーン８",
+      "startMinutes": 730,
+      "durationMinutes": 150
+    },
+    {
+      "movieTitle": "ゴジラ－０．０",
+      "screen": "スクリーン８",
+      "startMinutes": 1060,
+      "durationMinutes": 150
+    },
+    {
+      "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+      "screen": "スクリーン６",
+      "startMinutes": 780,
+      "durationMinutes": 140
+    },
+    {
+      "movieTitle": "君の話",
+      "screen": "スクリーン７",
+      "startMinutes": 480,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "スクリーン２",
+      "startMinutes": 470,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "スクリーン２",
+      "startMinutes": 960,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "バイオレント・ナイト２（字幕版）",
+      "screen": "スクリーン１０",
+      "startMinutes": 1300,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "クリスマス・キャロル／３人のゴーストたち（字幕版）",
+      "screen": "スクリーン２",
+      "startMinutes": 790,
+      "durationMinutes": 130
+    },
+    {
+      "movieTitle": "魔法使いの夜（ＭＸ４Ｄ）",
+      "screen": "スクリーン１",
+      "startMinutes": 1030,
+      "durationMinutes": 145
+    },
+    {
+      "movieTitle": "魔法使いの夜",
+      "screen": "スクリーン２",
+      "startMinutes": 620,
+      "durationMinutes": 145
+    },
+    {
+      "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）　第１作",
+      "screen": "スクリーン１",
+      "startMinutes": 500,
+      "durationMinutes": 115
+    },
+    {
+      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+      "screen": "スクリーン８",
+      "startMinutes": 470,
+      "durationMinutes": 115
+    },
+    {
+      "movieTitle": "モーニング娘。′２６　コンサートツアー秋「超　Ｈｅａｒｔｆｕｌ　１１　コスモス」（発声ＯＫ）",
+      "screen": "スクリーン３",
+      "startMinutes": 1080,
+      "durationMinutes": 180
+    }
   ]
 }
