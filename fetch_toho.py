@@ -1,5 +1,8 @@
 from playwright.sync_api import sync_playwright
 
+# ★ここにブラウザからコピーした「ららぽーと船橋 上映スケジュール」のURLを貼ってください★
+SCHEDULE_URL = "https://hlo.tohotheater.jp/net/schedule/018/TNPI2000J01.do"
+
 def main():
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -8,17 +11,15 @@ def main():
             locale="ja-JP"
         )
         page = context.new_page()
-        # 劇場一覧ページに直接アクセス
-        page.goto("https://tohotheater.jp", wait_until="domcontentloaded", timeout=60000)
+        page.goto(SCHEDULE_URL, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(5000)
 
-        print("=== CURRENT URL ===", page.url)
         print("=== TITLE ===", page.title())
         body_text = page.inner_text("body")
         print("=== SCHEDULE TEXT SAMPLE ===")
-        print(body_text[:3000])
+        # 時間割が並んでいる部分をログに表示
+        print(body_text[300:3500])
         browser.close()
 
 if __name__ == "__main__":
     main()
-
