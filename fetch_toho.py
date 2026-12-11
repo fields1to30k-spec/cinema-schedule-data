@@ -29,7 +29,7 @@ THEATERS = [
     {"code": "090", "id": "oimachi", "name": "TOHOシネマズ 大井町", "area": "東京"},
     {"code": "040", "id": "nishiarai", "name": "TOHOシネマズ 西新井", "area": "東京"},
     {"code": "036", "id": "yokohama", "name": "TOHOシネマズ ららぽーと横浜", "area": "神奈川"},
-    {"code": "007", "id": "ebina", "name: "TOHOシネマズ 海老名", "area": "神奈川"},
+    {"code": "007", "id": "ebina", "name": "TOHOシネマズ 海老名", "area": "神奈川"},
     {"code": "066", "id": "kamiooka", "name": "TOHOシネマズ 上大岡", "area": "神奈川"},
     {"code": "075", "id": "fujimi", "name": "TOHOシネマズ ららぽーと富士見", "area": "埼玉"},
 ]
