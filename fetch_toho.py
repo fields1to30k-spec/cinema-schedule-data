@@ -7,9 +7,11 @@ JST = timezone(timedelta(hours=9))
 NOW_JST = datetime.now(JST)
 TODAY_STR = NOW_JST.strftime("%Y-%m-%d")
 
+# 改行が入っていてもマッチするように「12/12」と「(土)」を別々に判定する
+MONTH_DAY = f"{NOW_JST.month}/{NOW_JST.day}"
 WEEKDAYS = ["月", "火", "水", "木", "金", "土", "日"]
-TODAY_TAB = f"{NOW_JST.month}/{NOW_JST.day}({WEEKDAYS[NOW_JST.weekday()]})"
-TODAY_HEADER = f"{NOW_JST.month}月{NOW_JST.day}日({WEEKDAYS[NOW_JST.weekday()]})"
+WEEKDAY_STR = f"({WEEKDAYS[NOW_JST.weekday()]})"
+TODAY_HEADER = f"{NOW_JST.month}月{NOW_JST.day}日"
 
 SCHEDULE_URL = "https://tohotheater.jp"
 
@@ -26,16 +28,16 @@ def parse_visible_schedule(body_text):
     started_today = False
 
     for line in lines:
-        # 「12月12日(土)」の見出しが出てきた位置から読み取りを開始する
-        if TODAY_HEADER in line:
+        # 「12月12日」の見出しが出てきた位置から読み取りを開始
+        if TODAY_HEADER in line and "日(" in line:
             started_today = True
             continue
 
         if not started_today:
             continue
 
-        # 別の日の見出し（「12月13日(日)」など）が出てきたら終了
-        if re.match(r"^\d{1,2}月\d{1,2}日\([月火水木金土日]\)$", line):
+        # 別の日の見出しが出てきたら終了
+        if re.match(r"^\d{1,2}月\d{1,2}日\([月火水木金土日]\)$", line) and TODAY_HEADER not in line:
             break
 
         title_match = re.match(r"^(.+?)\s*\[上映時間:\s*(\d+)分\]", line)
@@ -82,15 +84,24 @@ def main():
         page.goto(SCHEDULE_URL, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(4000)
 
-        # スケジュールタブ（例: 12/12(土)）をクリックして当日分に切り替え
-        try:
-            today_el = page.get_by_text(TODAY_TAB, exact=False).first
-            if today_el:
-                today_el.click()
-                page.wait_for_timeout(3000)
-                print(f"Clicked schedule tab: {TODAY_TAB}")
-        except Exception as e:
-            print("Tab click skipped:", e)
+        # 「12/12」と「(土)」の両方を含むタブ要素を探してクリックする
+        clicked = False
+        candidates = page.locator("li, a, div").filter(has_text=MONTH_DAY).filter(has_text=WEEKDAY_STR)
+        count = candidates.count()
+        for i in range(count):
+            el = candidates.nth(i)
+            txt = el.inner_text().strip()
+            # 長すぎる親要素ではなく、タブ単体（30文字以内）を狙ってクリック
+            if len(txt) < 35 and el.is_visible():
+                el.scroll_into_view_if_needed()
+                el.click()
+                page.wait_for_timeout(4000)
+                print(f"Clicked tab element: {repr(txt)}")
+                clicked = True
+                break
+
+        if not clicked:
+            print("Warning: Could not click date tab.")
 
         body_text = page.inner_text("body")
         browser.close()
@@ -108,8 +119,7 @@ def main():
             json.dump(output, f, ensure_ascii=False, indent=2)
         print("Successfully updated funabashi.json!")
     else:
-        print("No showtimes found.")
+        print("No showtimes found for today.")
 
 if __name__ == "__main__":
     main()
-
