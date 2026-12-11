@@ -4,9 +4,12 @@ from datetime import datetime, timezone, timedelta
 from playwright.sync_api import sync_playwright
 
 JST = timezone(timedelta(hours=9))
-TODAY_STR = datetime.now(JST).strftime("%Y-%m-%d")
+NOW_JST = datetime.now(JST)
+TODAY_STR = NOW_JST.strftime("%Y-%m-%d")
 
-# ★先ほど成功した「ららぽーと船橋 上映スケジュール」のURLを貼ってください★
+WEEKDAYS = ["月", "火", "水", "木", "金", "土", "日"]
+TODAY_TAB = f"{NOW_JST.month}/{NOW_JST.day}({WEEKDAYS[NOW_JST.weekday()]})"
+
 SCHEDULE_URL = "https://hlo.tohotheater.jp/net/schedule/018/TNPI2000J01.do"
 
 def time_to_minutes(t_str):
@@ -21,11 +24,9 @@ def parse_schedule_text(body_text):
     pending_duration = None
 
     for line in lines:
-        # 1. 作品名の行を検出（例: ＶＩＶＡＮＴ VIVANT [上映時間: 148分]）
         title_match = re.match(r"^(.+?)\s*\[上映時間:\s*(\d+)分\]", line)
         if title_match:
             raw_title = title_match.group(1).strip()
-            # 英語サブタイトルが後ろに続く場合は日本語部分をスッキリさせる
             current_title = re.sub(r"\s+[A-Z0-9\s:.'\-!?/]{4,}$", "", raw_title).strip() or raw_title
             pending_start = None
             continue
@@ -33,7 +34,6 @@ def parse_schedule_text(body_text):
         if not current_title:
             continue
 
-        # 2. 時間枠の行を検出（例: 8:15～11:00）
         time_match = re.match(r"^(\d{1,2}:\d{2})\s*[～〜-]\s*(\d{1,2}:\d{2})$", line)
         if time_match:
             s_min = time_to_minutes(time_match.group(1))
@@ -44,7 +44,6 @@ def parse_schedule_text(body_text):
             pending_duration = e_min - s_min
             continue
 
-        # 3. スクリーン名の行を検出（例: スクリーン５ (308席)）
         screen_match = re.match(r"^(スクリーン[０-９0-9]+|TCX|IMAX|MX4D|Dolby.*)", line)
         if screen_match and pending_start is not None:
             screen_name = screen_match.group(1)
@@ -67,13 +66,23 @@ def main():
         )
         page = context.new_page()
         page.goto(SCHEDULE_URL, wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_timeout(5000)
+        page.wait_for_timeout(4000)
+
+        # スケジュールタブ（例: 12/12(土)）をクリックして当日分に切り替え
+        try:
+            today_el = page.get_by_text(TODAY_TAB, exact=False).first
+            if today_el:
+                today_el.click()
+                page.wait_for_timeout(3000)
+                print(f"Clicked schedule tab: {TODAY_TAB}")
+        except Exception as e:
+            print("Tab click skipped:", e)
 
         body_text = page.inner_text("body")
         browser.close()
 
     showtimes = parse_schedule_text(body_text)
-    print(f"Parsed {len(showtimes)} showtimes.")
+    print(f"Parsed {len(showtimes)} showtimes for {TODAY_STR}.")
 
     if showtimes:
         output = {
