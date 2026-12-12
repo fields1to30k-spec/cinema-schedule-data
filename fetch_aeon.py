@@ -106,77 +106,39 @@ def main():
                        or any(ad in route.request.url for ad in ["google-analytics", "googletagmanager", "doubleclick", "facebook", "criteo", "yahoo"])
                        else route.continue_())
             try:
+            try:
                 page.goto(url, wait_until="domcontentloaded", timeout=60000)
                 page.wait_for_timeout(4500)
 
-                available_tabs = page.evaluate("""() => {
-                    const results = [];
-                    const seen = new Set();
-                    const all = Array.from(document.querySelectorAll('*'));
-                    for (const el of all) {
-                        if (el.offsetParent === null) continue;
-                        const t = (el.innerText || '').trim().replace(/\s+/g, '');
-                        const m = t.match(/(\d{1,2})[\/月](\d{1,2})日?\([月火水木金土日]\)/);
-                        if (m && t.length <= 15) {
-                            const key = m[1] + '/' + m[2];
-                            if (!seen.has(key)) {
-                                seen.add(key);
-                                results.push({
-                                    raw: t,
-                                    month: parseInt(m[1], 10),
-                                    day: parseInt(m[2], 10)
-                                });
-                            }
-                        }
-                    }
-                    return results;
-                }""")
+                dates_data = {}
+                for offset in range(7):
+                    target_dt = NOW_JST + timedelta(days=offset)
+                    md_str = f"{target_dt.month}/{target_dt.day}"
+                    clicked = page.evaluate(r"""(md) => {
+                        const el = Array.from(document.querySelectorAll('a, button, li, div, span')).find(
+                            e => e.offsetParent !== null && (e.innerText || '').trim().startsWith(md) && (e.innerText || '').trim().length <= 12
+                        );
+                        if (el) { el.click(); return true; }
+                        return false;
+                    }""", md_str)
+                    if offset > 0 and not clicked:
+                        break
+                    page.wait_for_timeout(3000)
+                    slots = parse_aeon_schedule(page.inner_text("body"))
+                    if slots:
+                        dates_data[target_dt.strftime("%Y-%m-%d")] = slots
 
-                dates_map = {}
-                if not available_tabs:
-                    body_text = page.inner_text("body")
-                    day_showtimes = parse_aeon_schedule(body_text)
-                    if day_showtimes:
-                        dates_map[TODAY_STR] = day_showtimes
-                else:
-                    for tab in available_tabs:
-                        date_str = resolve_date_str(tab["month"], tab["day"])
-                        page.evaluate("""(targetRaw) => {
-                            const all = Array.from(document.querySelectorAll('*'));
-                            const target = all.reverse().find(el => {
-                                if (el.offsetParent === null) return false;
-                                const t = (el.innerText || '').trim().replace(/\s+/g, '');
-                                return t === targetRaw;
-                            });
-                            if (target) target.click();
-                        }""", tab["raw"])
-                        page.wait_for_timeout(2500)
-                        body_text = page.inner_text("body")
-                        day_showtimes = parse_aeon_schedule(body_text)
-                        if day_showtimes:
-                            dates_map[date_str] = day_showtimes
-                        print(f"   - {date_str}: {len(day_showtimes)} showtimes")
+                print(f" -> Parsed {len(dates_data)} days ({sum(len(v) for v in dates_data.values())} showtimes).")
 
-                if dates_map:
-                    first_key = sorted(dates_map.keys())[0]
+                if dates_data:
                     output = {
                         "theater": th["name"],
                         "area": th["area"],
                         "updated_at": TODAY_STR,
-                        "dates": dates_map,
-                        "showtimes": dates_map[first_key]
+                        "dates": dates_data
                     }
                     filepath = f"data/aeon/{th['id']}.json"
                     with open(filepath, "w", encoding="utf-8") as f:
                         json.dump(output, f, ensure_ascii=False, indent=2)
             except Exception as e:
                 print(f" -> Error for {th['name']}: {e}")
-            finally:
-                page.close()
-
-            time.sleep(2)
-
-        browser.close()
-
-if __name__ == "__main__":
-    main()
