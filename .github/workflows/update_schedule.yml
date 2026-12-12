@@ -30,6 +30,9 @@ jobs:
       - name: Fetch AEON Schedules
         run: python fetch_aeon.py
 
+      - name: Fetch AEON Schedules
+        run: python fetch_tjoy.py
+
       - name: Commit and push JSON files
         run: |
           git config --global user.name "github-actions[bot]"
