@@ -10,12 +10,9 @@ NOW_JST = datetime.now(JST)
 TODAY_STR = NOW_JST.strftime("%Y-%m-%d")
 
 HUMAX_THEATERS = [
-    # 千葉県
     {"url": "https://eiga.com/theater/12/120501/3179/", "id": "narita", "name": "成田HUMAXシネマズ", "area": "千葉"},
-    # 東京都
     {"url": "https://eiga.com/theater/13/130501/3051/", "id": "ikebukuro", "name": "池袋HUMAXシネマズ", "area": "東京"},
     {"url": "https://eiga.com/theater/13/130301/3041/", "id": "shibuya", "name": "渋谷HUMAXシネマ", "area": "東京"},
-    # 神奈川県
     {"url": "https://eiga.com/theater/14/140306/3305/", "id": "yokosuka", "name": "横須賀HUMAXシネマズ", "area": "神奈川"},
 ]
 
@@ -26,97 +23,59 @@ def resolve_date_str(month, day):
     return f"{year}-{month:02d}-{day:02d}"
 
 def extract_all_dates_from_page(page):
-    raw_items = page.evaluate(r"""() => {
-        const results = [];
-        const blocks = Array.from(document.querySelectorAll('div, section, article')).filter(el => {
-            const h = el.querySelector('h2, h3, .title');
-            const tbl = el.querySelector('table');
-            return h && tbl && el.querySelectorAll('table').length === 1;
-        });
-
-        for (const block of blocks) {
-            const hEl = block.querySelector('h2, h3, .title');
-            if (!hEl) continue;
-            const title = (hEl.innerText || '').trim().split('\n')[0].trim();
-            if (!title || title.length > 100) continue;
-
-            const blockText = block.innerText || '';
-            const durMatch = blockText.match(/(\d{2,3})\s*分/);
-            const duration = durMatch ? parseInt(durMatch[1], 10) : 120;
-
-            const table = block.querySelector('table');
-            if (!table) continue;
-
-            const headers = [];
-            const ths = Array.from(table.querySelectorAll('thead th, tr:first-child th, tr:first-child td'));
-            ths.forEach((th, idx) => {
-                const txt = (th.innerText || '').trim();
-                const m = txt.match(/(\d{1,2})\s*[\/月]\s*(\d{1,2})/);
-                if (m) {
-                    headers.push({
-                        colIndex: idx,
-                        month: parseInt(m[1], 10),
-                        day: parseInt(m[2], 10)
-                    });
-                }
-            });
-
-            if (headers.length === 0) continue;
-
-            const rows = Array.from(table.querySelectorAll('tbody tr, tr'));
-            for (const row of rows) {
-                const cells = Array.from(row.querySelectorAll('td, th'));
-                if (cells.length < 2) continue;
-
-                const firstCellText = (cells[0].innerText || '').trim().replace(/\s+/g, ' ');
-                if (firstCellText.match(/^\d{1,2}\s*[\/月]\s*\d{1,2}/)) continue;
-
-                const screen = firstCellText;
-
-                for (const h of headers) {
-                    if (h.colIndex >= cells.length) continue;
-                    const cellText = (cells[h.colIndex].innerText || '').trim();
-                    const times = cellText.match(/\d{1,2}:\d{2}/g);
-                    if (!times) continue;
-
-                    for (const t of times) {
-                        const [hh, mm] = t.split(':').map(Number);
-                        const startMin = hh * 60 + mm;
-                        results.push({
-                            month: h.month,
-                            day: h.day,
-                            movieTitle: title,
-                            screen: screen,
-                            startMinutes: startMin,
-                            durationMinutes: duration
-                        });
-                    }
-                }
-            }
-        }
-        return results;
-    }""")
-
+    body_text = page.inner_text("body")
+    lines = [line.strip() for line in body_text.splitlines() if line.strip()]
     dates_map = {}
     seen = set()
-    noise_re = re.compile(r"^(上映スケジュール|鑑賞料金|アクセス|地図|劇場情報|施設案内|.*HUMAX.*)$")
 
-    for item in raw_items:
-        title = item["movieTitle"].strip()
-        if noise_re.match(title):
-            continue
-        date_str = resolve_date_str(item["month"], item["day"])
-        key = (date_str, title, item["screen"], item["startMinutes"])
-        if key in seen:
-            continue
-        seen.add(key)
+    current_title = None
+    current_duration = 120
+    current_screen = "通常上映"
+    current_date = None
+    noise_re = re.compile(r"^(上映スケジュール|鑑賞料金|アクセス|地図|劇場情報|施設案内|近くの映画館|映画館情報|.*HUMAX.*|.*T・ジョイ.*|.*ユナイテッド.*)$")
 
-        dates_map.setdefault(date_str, []).append({
-            "movieTitle": title,
-            "screen": item["screen"],
-            "startMinutes": item["startMinutes"],
-            "durationMinutes": item["durationMinutes"]
-        })
+    for i, line in enumerate(lines):
+        dur_m = re.search(r"(\d{2,3})\s*分", line)
+        if dur_m and ("公開" in line or line.endswith("分") or "G" in line or "PG" in line or "R1" in line):
+            for back in range(1, 5):
+                if i - back >= 0:
+                    cand = lines[i - back]
+                    if not re.match(r"^[\d.]+$|^－$|^作品情報", cand) and not noise_re.match(cand) and len(cand) <= 80:
+                        current_title = cand
+                        current_screen = "通常上映"
+                        current_date = None
+                        break
+            current_duration = int(dur_m.group(1))
+            continue
+
+        if not current_title:
+            continue
+
+        if re.match(r"^(IMAX|4DX|MX4D|Dolby.*|3D|字幕|吹替)$", line):
+            current_screen = line
+            continue
+
+        date_m = re.match(r"^(\d{1,2})/(\d{1,2})\s*[（(][月火水木金土日][）)]$", line)
+        if date_m:
+            current_date = resolve_date_str(int(date_m.group(1)), int(date_m.group(2)))
+            continue
+
+        if current_date:
+            cleaned_line = re.sub(r"[～〜-]\s*\d{1,2}:\d{2}", "", line)
+            start_times = re.findall(r"\b(\d{1,2}:\d{2})\b", cleaned_line)
+            if start_times and ("～" in line or "〜" in line or re.match(r"^\d{1,2}:\d{2}", line)):
+                for t in start_times:
+                    hh, mm = map(int, t.split(":"))
+                    s_min = hh * 60 + mm
+                    key = (current_date, current_title, current_screen, s_min)
+                    if key not in seen:
+                        seen.add(key)
+                        dates_map.setdefault(current_date, []).append({
+                            "movieTitle": current_title,
+                            "screen": current_screen,
+                            "startMinutes": s_min,
+                            "durationMinutes": current_duration
+                        })
 
     return dates_map
 
@@ -131,7 +90,7 @@ def main():
 
         for th in HUMAX_THEATERS:
             url = th["url"]
-            print(f"Fetching {th['name']} ({url})...")
+            print(f"Fetching {th['name']} ({url})...", flush=True)
             page = context.new_page()
             page.route("**/*", lambda route: route.abort()
                        if route.request.resource_type in ["image", "media", "font", "stylesheet"]
@@ -142,7 +101,7 @@ def main():
 
                 dates_map = extract_all_dates_from_page(page)
                 total_count = sum(len(v) for v in dates_map.values())
-                print(f" -> Parsed {len(dates_map)} days ({total_count} showtimes total).")
+                print(f" -> Parsed {len(dates_map)} days ({total_count} showtimes total).", flush=True)
 
                 if dates_map:
                     first_key = sorted(dates_map.keys())[0]
@@ -157,7 +116,7 @@ def main():
                     with open(filepath, "w", encoding="utf-8") as f:
                         json.dump(output, f, ensure_ascii=False, indent=2)
             except Exception as e:
-                print(f" -> Error for {th['name']}: {e}")
+                print(f" -> Error for {th['name']}: {e}", flush=True)
             finally:
                 page.close()
 
