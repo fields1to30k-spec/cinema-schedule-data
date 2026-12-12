@@ -11,28 +11,25 @@ TODAY_STR = NOW_JST.strftime("%Y-%m-%d")
 
 AEON_THEATERS = [
     # 千葉県
-    {"slug": "makuhari", "id": "makuhari", "name": "イオンシネマ 幕張新都心", "area": "千葉"},
-    {"slug": "ichikawa", "id": "ichikawa", "name": "イオンシネマ 市川妙典", "area": "千葉"},
-    {"slug": "tsudanuma", "id": "tsudanuma", "name": "イオンシネマ 津田沼South", "area": "千葉"},
-    {"slug": "chiba", "id": "chiba", "name": "イオンシネマ 千葉ニュータウン", "area": "千葉"},
-    {"slug": "choshi", "id": "choshi", "name": "イオンシネマ 銚子", "area": "千葉"},
+    {"url": "https://eiga.com", "id": "makuhari", "name": "イオンシネマ 幕張新都心", "area": "千葉"},
+    {"url": "https://eiga.com", "id": "ichikawa", "name": "イオンシネマ 市川妙典", "area": "千葉"},
+    {"url": "https://eiga.com", "id": "tsudanuma", "name": "イオンシネマ 津田沼South", "area": "千葉"},
+    {"url": "https://eiga.com", "id": "chiba", "name": "イオンシネマ 千葉ニュータウン", "area": "千葉"},
+    {"url": "https://eiga.com", "id": "choshi", "name": "イオンシネマ 銚子", "area": "千葉"},
     # 東京都
-    {"slug": "itabashi", "id": "itabashi", "name": "イオンシネマ 板橋", "area": "東京"},
-    {"slug": "chofu", "id": "chofu", "name": "イオンシネマ シアタス調布", "area": "東京"},
-    {"slug": "tama", "id": "tama", "name": "イオンシネマ 多摩センター", "area": "東京"},
-    {"slug": "musashino", "id": "musashino", "name": "イオンシネマ むさし村山", "area": "東京"},
-    {"slug": "hinode", "id": "hinode", "name": "イオンシネマ 日の出", "area": "東京"},
+    {"url": "https://eiga.com", "id": "itabashi", "name": "イオンシネマ 板橋", "area": "東京"},
+    {"url": "https://eiga.com", "id": "chofu", "name": "イオンシネマ シアタス調布", "area": "東京"},
+    {"url": "https://eiga.com", "id": "tama", "name": "イオンシネマ 多摩センター", "area": "東京"},
+    {"url": "https://eiga.com", "id": "musashino", "name": "イオンシネマ むさし村山", "area": "東京"},
+    {"url": "https://eiga.com", "id": "hinode", "name": "イオンシネマ 日の出", "area": "東京"},
     # 神奈川・埼玉
-    {"slug": "minatomirai", "id": "minatomirai", "name": "イオンシネマ みなとみらい", "area": "神奈川"},
-    {"slug": "kohoku", "id": "kohoku", "name": "イオンシネマ 港北ニュータウン", "area": "神奈川"},
-    {"slug": "shinyurigaoka", "id": "shinyurigaoka", "name": "イオンシネマ 新百合ヶ丘", "area": "神奈川"},
-    {"slug": "koshigaya", "id": "koshigaya", "name": "イオンシネマ 越谷レイクタウン", "area": "埼玉"},
-    {"slug": "urawa", "id": "urawa", "name": "イオンシネマ 浦和美園", "area": "埼玉"},
+    {"url": "https://eiga.com", "id": "minatomirai", "name": "イオンシネマ みなとみらい", "area": "神奈川"},
+    {"url": "https://eiga.com", "id": "kohoku", "name": "イオンシネマ 港北ニュータウン", "area": "神奈川"},
+    {"url": "https://eiga.com", "id": "shinyurigaoka", "name": "イオンシネマ 新百合ヶ丘", "area": "神奈川"},
+    {"url": "https://eiga.com", "id": "koshigaya", "name": "イオンシネマ 越谷レイクタウン", "area": "埼玉"},
+    {"url": "https://eiga.com", "id": "urawa", "name": "イオンシネマ 浦和美園", "area": "埼玉"},
 ]
 
-def time_to_minutes(t_str):
-    h, m = map(int, t_str.split(":"))
-    return h * 60 + m
 
 def resolve_date_str(month, day):
     year = NOW_JST.year
@@ -40,53 +37,62 @@ def resolve_date_str(month, day):
         year += 1
     return f"{year}-{month:02d}-{day:02d}"
 
-def parse_aeon_schedule(body_text):
+def extract_all_dates_from_page(page):
+    body_text = page.inner_text("body")
     lines = [line.strip() for line in body_text.splitlines() if line.strip()]
-    showtimes = []
+    dates_map = {}
+    seen = set()
+
     current_title = None
-    pending_start = None
-    pending_duration = None
+    current_duration = 120
+    current_screen = "通常上映"
+    current_date = None
+    noise_re = re.compile(r"^(上映スケジュール|鑑賞料金|アクセス|地図|劇場情報|施設案内|近くの映画館|映画館情報|.*HUMAX.*|.*T・ジョイ.*|.*ユナイテッド.*)$")
 
     for i, line in enumerate(lines):
-        dur_match = re.match(r"^上映時間[：:]\s*(\d+)\s*分$", line)
-        if dur_match and i > 0:
-            prev = lines[i - 1]
-            if re.match(r"^(R15\+|R18\+|PG12|G)$", prev) and i > 1:
-                prev = lines[i - 2]
-            current_title = prev
-            pending_start = None
+        dur_m = re.search(r"(\d{2,3})\s*分", line)
+        if dur_m and ("公開" in line or line.endswith("分") or "G" in line or "PG" in line or "R1" in line):
+            for back in range(1, 5):
+                if i - back >= 0:
+                    cand = lines[i - back]
+                    if not re.match(r"^[\d.]+$|^－$|^作品情報", cand) and not noise_re.match(cand) and len(cand) <= 80:
+                        current_title = cand
+                        current_screen = "通常上映"
+                        current_date = None
+                        break
+            current_duration = int(dur_m.group(1))
             continue
 
         if not current_title:
             continue
 
-        start_match = re.match(r"^(\d{1,2}:\d{2})$", line)
-        if start_match and i + 1 < len(lines):
-            end_match = re.match(r"^[~～〜-]\s*(\d{1,2}:\d{2})$", lines[i + 1])
-            if end_match:
-                s_min = time_to_minutes(start_match.group(1))
-                e_min = time_to_minutes(end_match.group(1))
-                if e_min < s_min:
-                    e_min += 24 * 60
-                pending_start = s_min
-                pending_duration = e_min - s_min
-                continue
+        if re.match(r"^(IMAX|4DX|MX4D|Dolby.*|3D|字幕|吹替)$", line):
+            current_screen = line
+            continue
 
-        if pending_start is not None and re.match(r"^(スクリーン\d+|IMAX.*|ULTIRA.*|4DX.*|GRAN\s*THEATER.*|Dolby.*)", line):
-            showtimes.append({
-                "movieTitle": current_title,
-                "screen": line,
-                "startMinutes": pending_start,
-                "durationMinutes": pending_duration
-            })
-            pending_start = None
+        date_m = re.match(r"^(\d{1,2})/(\d{1,2})\s*[（(][月火水木金土日][）)]$", line)
+        if date_m:
+            current_date = resolve_date_str(int(date_m.group(1)), int(date_m.group(2)))
+            continue
 
-    return showtimes
+        if current_date:
+            cleaned_line = re.sub(r"[～〜-]\s*\d{1,2}:\d{2}", "", line)
+            start_times = re.findall(r"\b(\d{1,2}:\d{2})\b", cleaned_line)
+            if start_times and ("～" in line or "〜" in line or re.match(r"^\d{1,2}:\d{2}", line)):
+                for t in start_times:
+                    hh, mm = map(int, t.split(":"))
+                    s_min = hh * 60 + mm
+                    key = (current_date, current_title, current_screen, s_min)
+                    if key not in seen:
+                        seen.add(key)
+                        dates_map.setdefault(current_date, []).append({
+                            "movieTitle": current_title,
+                            "screen": current_screen,
+                            "startMinutes": s_min,
+                            "durationMinutes": current_duration
+                        })
 
-def build_aeon_url(slug):
-    host = "theater" + "." + "aeoncinema" + "." + "com"
-    path = f"/theaters/{slug}/"
-    return "https://" + host + path
+    return dates_map
 
 def main():
     os.makedirs("data/aeon", exist_ok=True)
@@ -98,47 +104,40 @@ def main():
         )
 
         for th in AEON_THEATERS:
-            url = build_aeon_url(th["slug"])
+            url = th["url"]
             print(f"Fetching {th['name']} ({url})...", flush=True)
             page = context.new_page()
             page.route("**/*", lambda route: route.abort()
-                       if route.request.resource_type in ["image", "media", "font"]
-                       or any(ad in route.request.url for ad in ["google-analytics", "googletagmanager", "doubleclick", "facebook", "criteo", "yahoo"])
+                       if route.request.resource_type in ["image", "media", "font", "stylesheet"]
                        else route.continue_())
-
             try:
-                page.goto(url, wait_until="domcontentloaded", timeout=20000)
-                page.wait_for_timeout(4500)
+                page.goto(url, wait_until="domcontentloaded", timeout=60000)
+                page.wait_for_timeout(3000)
 
-                dates_data = {}
-                for offset in range(7):
-                    target_dt = NOW_JST + timedelta(days=offset)
-                    md_str = f"{target_dt.month}/{target_dt.day}"
-                    clicked = page.evaluate(r"""(md) => {
-                        const el = Array.from(document.querySelectorAll('a, button, li, div, span')).find(
-                            e => e.offsetParent !== null && (e.innerText || '').trim().startsWith(md) && (e.innerText || '').trim().length <= 12
-                        );
-                        if (el) { el.click(); return true; }
-                        return false;
-                    }""", md_str)
-                    if offset > 0 and not clicked:
-                        break
-                    page.wait_for_timeout(3000)
-                    slots = parse_aeon_schedule(page.inner_text("body"))
-                    if slots:
-                        dates_data[target_dt.strftime("%Y-%m-%d")] = slots
+                dates_map = extract_all_dates_from_page(page)
+                total_count = sum(len(v) for v in dates_map.values())
+                print(f" -> Parsed {len(dates_map)} days ({total_count} showtimes total).", flush=True)
 
-                print(f" -> Parsed {len(dates_data)} days ({sum(len(v) for v in dates_data.values())} showtimes).")
-
-                if dates_data:
+                if dates_map:
+                    first_key = sorted(dates_map.keys())[0]
                     output = {
                         "theater": th["name"],
                         "area": th["area"],
                         "updated_at": TODAY_STR,
-                        "dates": dates_data
+                        "dates": dates_map,
+                        "showtimes": dates_map[first_key]
                     }
                     filepath = f"data/aeon/{th['id']}.json"
                     with open(filepath, "w", encoding="utf-8") as f:
                         json.dump(output, f, ensure_ascii=False, indent=2)
             except Exception as e:
-                print(f" -> Error for {th['name']}: {e}")
+                print(f" -> Error for {th['name']}: {e}", flush=True)
+            finally:
+                page.close()
+
+            time.sleep(2)
+
+        browser.close()
+
+if __name__ == "__main__":
+    main()
