@@ -105,7 +105,7 @@ def main():
             locale="ja-JP"
         )
 
-        for th in United_THEATERS:
+        for th in UNITED_THEATERS:
             url = th["url"]
             print(f"Fetching {th['name']} ({url})...", flush=True)
             page = context.new_page()
