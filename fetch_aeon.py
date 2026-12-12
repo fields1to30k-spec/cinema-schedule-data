@@ -99,7 +99,7 @@ def main():
 
         for th in AEON_THEATERS:
             url = build_aeon_url(th["slug"])
-            print(f"Fetching {th['name']} ({url})...")
+            print(f"Fetching {th['name']} ({url})...", flush=True)
             page = context.new_page()
             page.route("**/*", lambda route: route.abort()
                        if route.request.resource_type in ["image", "media", "font"]
@@ -107,7 +107,7 @@ def main():
                        else route.continue_())
 
             try:
-                page.goto(url, wait_until="domcontentloaded", timeout=60000)
+                page.goto(url, wait_until="domcontentloaded", timeout=20000)
                 page.wait_for_timeout(4500)
 
                 dates_data = {}
