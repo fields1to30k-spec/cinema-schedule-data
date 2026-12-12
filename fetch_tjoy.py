@@ -31,17 +31,40 @@ def time_to_minutes(t_str):
     return h * 60 + m
 
 def extract_eigacom_via_dom(page, today_md):
-    # ブラウザのDOM構造を直接解析して、各作品テーブルから本日列のスケジュールを抽出
     raw_items = page.evaluate("""(todayMd) => {
         const results = [];
         const tables = Array.from(document.querySelectorAll('table'));
 
+        // 「作品情報を見る」やレビュー等のナビゲーション文言を除外するヘルパー
+        const isNoiseText = (t) => {
+            if (!t) return true;
+            if (/^(作品情報を見る|作品情報|レビュー|予告編|フォトギャラリー|ニュース|特集|インタビュー|チェックイン|Filmarks|映画\\.com)$/.test(t)) return true;
+            if (/^\\d+\\.\\d+$/.test(t)) return true; // 評価点数 (3.8 など)
+            return false;
+        };
+
+        const extractTitleFromElement = (el) => {
+            if (!el) return '';
+            // 1. 見出しタグ (h2, h3, h4) 内のテキストやリンクを最優先
+            const headings = Array.from(el.querySelectorAll('h2, h3, h4'));
+            for (const h of headings) {
+                const txt = (h.innerText || '').trim();
+                if (!isNoiseText(txt)) return txt;
+            }
+            // 2. /movie/数字/ へのリンクのうち、ノイズ文言を除いた最初のもの
+            const links = Array.from(el.querySelectorAll('a[href*="/movie/"]'));
+            for (const a of links) {
+                const txt = (a.innerText || '').trim();
+                if (!isNoiseText(txt)) return txt;
+            }
+            return '';
+        };
+
         for (const table of tables) {
-            // テーブル内に時刻表記 (例: 10:30) が含まれるものだけ対象にする
             const tableText = table.innerText || '';
             if (!/\\d{1,2}:\\d{2}/.test(tableText)) continue;
 
-            // 1. 本日の列インデックスを特定（thに日付があれば一致する列、なければ0列目）
+            // 1. 本日の列インデックスを特定
             let targetCol = 0;
             const ths = Array.from(table.querySelectorAll('th'));
             if (ths.length > 0) {
@@ -49,27 +72,33 @@ def extract_eigacom_via_dom(page, today_md):
                 if (idx >= 0) targetCol = idx;
             }
 
-            // 2. テーブルの親要素や直前の兄弟要素を辿って作品名・上映時間・仕様を取得
+            // 2. テーブルの親コンテナまたは直前の兄弟要素から正しい作品名を取得
             let title = '';
             let metaText = '';
             let container = table.parentElement;
-            for (let depth = 0; depth < 5 && container; depth++) {
-                // 作品ページへのリンク (/movie/数字) を探す
-                const movieLinks = Array.from(container.querySelectorAll('a[href*="/movie/"]'))
-                    .map(a => (a.innerText || '').trim())
-                    .filter(t => t.length > 0 && !/^(作品情報|レビュー|予告編|フォトギャラリー|ニュース)$/.test(t));
 
-                if (movieLinks.length === 1) {
-                    title = movieLinks[0];
+            for (let depth = 0; depth < 5 && container; depth++) {
+                // コンテナ内のユニークな作品ID (/movie/12345/) の数を数える
+                const movieIds = new Set(
+                    Array.from(container.querySelectorAll('a[href*="/movie/"]'))
+                        .map(a => {
+                            const m = a.getAttribute('href').match(/\\/movie\\/(\\d+)/);
+                            return m ? m[1] : null;
+                        })
+                        .filter(Boolean)
+                );
+
+                if (movieIds.size === 1) {
+                    title = extractTitleFromElement(container);
                     metaText = container.innerText || '';
-                    break;
-                } else if (movieLinks.length > 1) {
-                    // 複数作品を含む大きな親コンテナまで遡ってしまった場合は、テーブル直前の要素から探す
+                    if (title) break;
+                } else if (movieIds.size > 1) {
+                    // 複数作品を含む親まで到達した場合は、テーブルの直前の兄弟要素を遡って探す
                     let prev = table.previousElementSibling;
                     while (prev) {
-                        const link = prev.querySelector('a[href*="/movie/"]') || (prev.matches('a[href*="/movie/"]') ? prev : null);
-                        if (link && link.innerText.trim()) {
-                            title = link.innerText.trim();
+                        const found = extractTitleFromElement(prev);
+                        if (found) {
+                            title = found;
                             metaText = (prev.innerText || '') + '\\n' + (prev.previousElementSibling ? prev.previousElementSibling.innerText : '');
                             break;
                         }
@@ -83,7 +112,7 @@ def extract_eigacom_via_dom(page, today_md):
 
             if (!title) continue;
 
-            // 3. テーブルの各行(tr)から targetCol 番目のセル(td)のテキストを取得
+            // 3. 本日の列のセルテキストを抽出
             const rows = Array.from(table.querySelectorAll('tr'));
             const cellTexts = [];
             for (const row of rows) {
@@ -107,18 +136,15 @@ def extract_eigacom_via_dom(page, today_md):
         title = item["title"].strip()
         meta = item["metaText"]
 
-        # 本編時間の抽出（例: 119分）
         dur_match = re.search(r"(\d{2,3})\s*分", meta)
         duration = int(dur_match.group(1)) if dur_match else 120
 
-        # 上映仕様の抽出（Dolby Cinema / IMAX / 4DX / MX4D / 字幕 / 吹替 などがあれば表示）
         specs = []
         for kw in ["Dolby Cinema", "Dolby Atmos", "IMAX", "4DX", "MX4D", "SCREENX", "3D", "字幕", "吹替"]:
             if kw in meta and kw not in title:
                 specs.append(kw)
         screen_label = "・".join(dict.fromkeys(specs)) if specs else "上映回"
 
-        # セル内のすべての時刻（例: 8:10 や 26:20～28:30）を抽出
         for c_text in item["cellTexts"]:
             for m in re.finditer(r"(\d{1,2}:\d{2})(?:\s*[~～〜-]\s*(\d{1,2}:\d{2}))?", c_text):
                 s_min = time_to_minutes(m.group(1))
@@ -166,17 +192,6 @@ def main():
 
                 showtimes = extract_eigacom_via_dom(page, TODAY_MD)
                 print(f" -> Parsed {len(showtimes)} showtimes.")
-
-                if not showtimes:
-                    # デバッグ用: ページ内のtable数と最初のtableのHTML断片を確認
-                    debug_info = page.evaluate("""() => {
-                        const tables = document.querySelectorAll('table');
-                        return {
-                            tableCount: tables.length,
-                            firstTableHtml: tables.length > 0 ? tables[0].outerHTML.slice(0, 400) : 'none'
-                        };
-                    }""")
-                    print(f" -> Debug DOM info: {debug_info}")
 
                 if showtimes:
                     output = {
