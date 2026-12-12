@@ -28,7 +28,7 @@ jobs:
         run: python fetch_toho.py
 
       - name: Fetch AEON Schedules
-        run: python fetch_aeon.py
+        run: python -u fetch_aeon.py
 
       - name: Fetch Tjoy Schedules
         run: python fetch_tjoy.py
