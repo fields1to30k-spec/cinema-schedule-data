@@ -31,6 +31,7 @@ AEON_THEATERS = [
 ]
 
 
+
 def resolve_date_str(month, day):
     year = NOW_JST.year
     if NOW_JST.month == 12 and month == 1:
