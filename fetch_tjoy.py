@@ -41,7 +41,7 @@ def parse_tjoy_schedule(body_text):
         if dur_match and i > 0:
             prev = lines[i - 1]
             # 英語原題やサブタイトル行が挟まっている場合はさらに1つ前を作品名とする
-            if i > 1 and re.match(r"^[A-Za-z0-9\s:;,.'"!?&\-/]+$", prev) and not re.match(r"^[A-Z0-9\s\-]+$", prev):
+            if i > 1 and re.match(r'^[A-Za-z0-9\s:;,.'"!?&\-/]+$', prev) and not re.match(r'^[A-Z0-9\s\-]+$', prev):
                 prev = lines[i - 2]
             current_title = prev
             pending_screen = None
