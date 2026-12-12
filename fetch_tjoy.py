@@ -35,29 +35,11 @@ def extract_eigacom_via_dom(page, today_md):
         const results = [];
         const tables = Array.from(document.querySelectorAll('table'));
 
-        // 「作品情報を見る」やレビュー等のナビゲーション文言を除外するヘルパー
         const isNoiseText = (t) => {
             if (!t) return true;
-            if (/^(作品情報を見る|作品情報|レビュー|予告編|フォトギャラリー|ニュース|特集|インタビュー|チェックイン|Filmarks|映画\\.com)$/.test(t)) return true;
-            if (/^\\d+\\.\\d+$/.test(t)) return true; // 評価点数 (3.8 など)
+            if (/^(作品情報を見る|作品情報|レビュー|予告編|フォトギャラリー|ニュース|特集|インタビュー|チェックイン|Filmarks|映画\\.com|コピー|印刷|すべてのスケジュールを見る|T・ジョイ.*|新宿バルト.*|横浜ブルク.*|こうのすシネマ|映画館情報・割引情報|映画\\.com注目特集|国内映画ランキング|注目作品ランキング)$/.test(t)) return true;
+            if (/^\\d+\\.\\d+$/.test(t)) return true;
             return false;
-        };
-
-        const extractTitleFromElement = (el) => {
-            if (!el) return '';
-            // 1. 見出しタグ (h2, h3, h4) 内のテキストやリンクを最優先
-            const headings = Array.from(el.querySelectorAll('h2, h3, h4'));
-            for (const h of headings) {
-                const txt = (h.innerText || '').trim();
-                if (!isNoiseText(txt)) return txt;
-            }
-            // 2. /movie/数字/ へのリンクのうち、ノイズ文言を除いた最初のもの
-            const links = Array.from(el.querySelectorAll('a[href*="/movie/"]'));
-            for (const a of links) {
-                const txt = (a.innerText || '').trim();
-                if (!isNoiseText(txt)) return txt;
-            }
-            return '';
         };
 
         for (const table of tables) {
@@ -72,80 +54,124 @@ def extract_eigacom_via_dom(page, today_md):
                 if (idx >= 0) targetCol = idx;
             }
 
-            // 2. テーブルの親コンテナまたは直前の兄弟要素から正しい作品名を取得
+            // 2. テーブルの直前の見出し(h2/h3/h4)をDOMツリー上で逆順に遡って特定する
+            // （再上映作品で「作品情報を見る」リンクが無い場合でも、直近の h2 が確実に作品タイトルになる）
             let title = '';
-            let metaText = '';
-            let container = table.parentElement;
+            let metaLines = [];
+            let cur = table;
 
-            for (let depth = 0; depth < 5 && container; depth++) {
-                // コンテナ内のユニークな作品ID (/movie/12345/) の数を数える
-                const movieIds = new Set(
-                    Array.from(container.querySelectorAll('a[href*="/movie/"]'))
-                        .map(a => {
-                            const m = a.getAttribute('href').match(/\\/movie\\/(\\d+)/);
-                            return m ? m[1] : null;
-                        })
-                        .filter(Boolean)
-                );
+            while (cur && cur !== document.body) {
+                let prev = cur.previousElementSibling;
+                while (prev) {
+                    const headings = prev.matches('h2, h3, h4')
+                        ? [prev]
+                        : Array.from(prev.querySelectorAll('h2, h3, h4'));
 
-                if (movieIds.size === 1) {
-                    title = extractTitleFromElement(container);
-                    metaText = container.innerText || '';
-                    if (title) break;
-                } else if (movieIds.size > 1) {
-                    // 複数作品を含む親まで到達した場合は、テーブルの直前の兄弟要素を遡って探す
-                    let prev = table.previousElementSibling;
-                    while (prev) {
-                        const found = extractTitleFromElement(prev);
-                        if (found) {
-                            title = found;
-                            metaText = (prev.innerText || '') + '\\n' + (prev.previousElementSibling ? prev.previousElementSibling.innerText : '');
-                            break;
+                    if (headings.length > 0) {
+                        // 後ろ側にある見出しから確認
+                        for (let i = headings.length - 1; i >= 0; i--) {
+                            const hText = (headings[i].innerText || '').trim();
+                            if (!isNoiseText(hText)) {
+                                title = hText;
+                                break;
+                            }
                         }
-                        metaText = (prev.innerText || '') + '\\n' + metaText;
-                        prev = prev.previousElementSibling;
                     }
-                    break;
+
+                    if (title) {
+                        // 見出しのコンテナ内テキスト（公開日・分数・ScreenX等の仕様）も取得
+                        metaLines.unshift(prev.innerText || '');
+                        break;
+                    } else {
+                        // 見出しに到達するまでの兄弟要素（例：同一作品内の「ScreenX Dolby Atmos」テーブル見出し等）も収集
+                        metaLines.unshift(prev.innerText || '');
+                    }
+                    prev = prev.previousElementSibling;
                 }
-                container = container.parentElement;
+                if (title) break;
+                cur = cur.parentElement;
             }
 
             if (!title) continue;
 
-            // 3. 本日の列のセルテキストを抽出
+            // 3. 本日の列の各行(tr)からセルテキストと行見出しを取得
             const rows = Array.from(table.querySelectorAll('tr'));
-            const cellTexts = [];
+            const cellItems = [];
             for (const row of rows) {
                 const tds = Array.from(row.querySelectorAll('td'));
+                const rowTh = row.querySelector('th');
+                const rowHeader = rowTh ? (rowTh.innerText || '').trim() : '';
                 if (tds.length > targetCol) {
-                    cellTexts.push(tds[targetCol].innerText || '');
+                    cellItems.push({
+                        text: tds[targetCol].innerText || '',
+                        rowHeader: rowHeader
+                    });
                 }
             }
 
             results.push({
                 title: title,
-                metaText: metaText,
-                cellTexts: cellTexts
+                metaText: metaLines.join('\\n'),
+                cellItems: cellItems
             });
         }
         return results;
     }""", today_md)
+
+    def detect_specs(text):
+        norm = (
+            text.replace("Ｔ", "T")
+            .replace("ｔ", "t")
+            .replace("－", "-")
+            .replace("ー", "-")
+            .replace("―", "-")
+            .replace("‐", "-")
+            .lower()
+        )
+        found = []
+        if "dolby cinema" in norm or "ドルビーシネマ" in text:
+            found.append("Dolby Cinema")
+        if "dolby atmos" in norm or "atmos" in norm or "ドルビーアトモス" in text or "アトモス" in text:
+            found.append("Dolby Atmos")
+        if "imax" in norm:
+            found.append("IMAX")
+        if "screenx" in norm or "screen x" in norm:
+            found.append("ScreenX")
+        if "t-lex" in norm or "t-rex" in norm or "tlex" in norm or "trex" in norm:
+            found.append("T-LEX")
+        if "4dx" in norm:
+            found.append("4DX")
+        if "mx4d" in norm:
+            found.append("MX4D")
+        if "3d" in norm:
+            found.append("3D")
+        if "字幕" in text:
+            found.append("字幕")
+        if "吹替" in text or "吹き替え" in text:
+            found.append("吹替")
+        return found
 
     showtimes = []
     for item in raw_items:
         title = item["title"].strip()
         meta = item["metaText"]
 
+        # 分数の記載がない再上映作品などはデフォルト115分
         dur_match = re.search(r"(\d{2,3})\s*分", meta)
-        duration = int(dur_match.group(1)) if dur_match else 120
+        duration = int(dur_match.group(1)) if dur_match else 115
 
-        specs = []
-        for kw in ["Dolby Cinema", "Dolby Atmos", "IMAX", "4DX", "MX4D", "SCREENX", "3D", "字幕", "吹替"]:
-            if kw in meta and kw not in title:
-                specs.append(kw)
-        screen_label = "・".join(dict.fromkeys(specs)) if specs else "上映回"
+        # テーブル直前の仕様ラベル（例：魔法使いの夜の「ScreenX Dolby Atmos」や「字幕」「吹替」）
+        # ※作品タイトル直下の通常版メタ情報と、2つ目テーブル直前の特殊仕様ラベルを区別するため
+        # metaLinesのうちテーブル直近の仕様行も優先的に検出
+        base_specs = detect_specs(meta)
 
-        for c_text in item["cellTexts"]:
+        for cell in item["cellItems"]:
+            c_text = cell["text"]
+            row_header = cell["rowHeader"]
+            cell_specs = detect_specs(c_text + " " + row_header)
+            merged_specs = list(dict.fromkeys(base_specs + cell_specs))
+            screen_label = "・".join(merged_specs) if merged_specs else "上映回"
+
             for m in re.finditer(r"(\d{1,2}:\d{2})(?:\s*[~～〜-]\s*(\d{1,2}:\d{2}))?", c_text):
                 s_min = time_to_minutes(m.group(1))
                 if m.group(2):
