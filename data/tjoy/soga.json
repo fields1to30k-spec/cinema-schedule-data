@@ -160,6 +160,12 @@
       "durationMinutes": 165
     },
     {
+      "movieTitle": "機動戦士ガンダム 閃光のハサウェイ キルケーの魔女 期間限定再上映",
+      "screen": "上映回",
+      "startMinutes": 1180,
+      "durationMinutes": 115
+    },
+    {
       "movieTitle": "もっともあぶない刑事",
       "screen": "上映回",
       "startMinutes": 670,
@@ -347,19 +353,19 @@
     },
     {
       "movieTitle": "魔法使いの夜",
-      "screen": "Dolby Atmos",
+      "screen": "上映回",
       "startMinutes": 505,
       "durationMinutes": 140
     },
     {
       "movieTitle": "魔法使いの夜",
-      "screen": "Dolby Atmos",
+      "screen": "Dolby Atmos・ScreenX",
       "startMinutes": 660,
       "durationMinutes": 130
     },
     {
       "movieTitle": "魔法使いの夜",
-      "screen": "Dolby Atmos",
+      "screen": "Dolby Atmos・ScreenX",
       "startMinutes": 1040,
       "durationMinutes": 140
     },
@@ -413,7 +419,7 @@
     },
     {
       "movieTitle": "アベンジャーズ　エンドゲーム　アンコール",
-      "screen": "吹替",
+      "screen": "ScreenX・吹替",
       "startMinutes": 820,
       "durationMinutes": 200
     },

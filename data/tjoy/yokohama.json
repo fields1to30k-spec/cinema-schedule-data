@@ -88,6 +88,12 @@
       "durationMinutes": 130
     },
     {
+      "movieTitle": "機動戦士ガンダム 閃光のハサウェイ キルケーの魔女 期間限定再上映",
+      "screen": "上映回",
+      "startMinutes": 1180,
+      "durationMinutes": 115
+    },
+    {
       "movieTitle": "もっともあぶない刑事",
       "screen": "上映回",
       "startMinutes": 540,
@@ -257,19 +263,19 @@
     },
     {
       "movieTitle": "ゴジラ－0.0",
-      "screen": "Dolby Cinema",
+      "screen": "上映回",
       "startMinutes": 810,
       "durationMinutes": 135
     },
     {
       "movieTitle": "ゴジラ－0.0",
-      "screen": "Dolby Cinema",
+      "screen": "上映回",
       "startMinutes": 1020,
       "durationMinutes": 135
     },
     {
       "movieTitle": "ゴジラ－0.0",
-      "screen": "Dolby Cinema",
+      "screen": "上映回",
       "startMinutes": 1245,
       "durationMinutes": 145
     },
@@ -335,7 +341,7 @@
     },
     {
       "movieTitle": "魔法使いの夜",
-      "screen": "Dolby Cinema",
+      "screen": "上映回",
       "startMinutes": 1305,
       "durationMinutes": 135
     },

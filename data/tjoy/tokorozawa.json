@@ -5,49 +5,49 @@
   "showtimes": [
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 530,
       "durationMinutes": 119
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 685,
       "durationMinutes": 119
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 770,
       "durationMinutes": 119
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 840,
       "durationMinutes": 119
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 925,
       "durationMinutes": 119
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 995,
       "durationMinutes": 119
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 1150,
       "durationMinutes": 119
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 1300,
       "durationMinutes": 130
     },
@@ -154,6 +154,12 @@
       "durationMinutes": 165
     },
     {
+      "movieTitle": "機動戦士ガンダム 閃光のハサウェイ キルケーの魔女 期間限定再上映",
+      "screen": "上映回",
+      "startMinutes": 1170,
+      "durationMinutes": 115
+    },
+    {
       "movieTitle": "もっともあぶない刑事",
       "screen": "上映回",
       "startMinutes": 680,
@@ -167,91 +173,91 @@
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 520,
       "durationMinutes": 148
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 540,
       "durationMinutes": 148
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 580,
       "durationMinutes": 148
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 685,
       "durationMinutes": 148
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 705,
       "durationMinutes": 148
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 730,
       "durationMinutes": 148
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 870,
       "durationMinutes": 148
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 890,
       "durationMinutes": 148
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 920,
       "durationMinutes": 148
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 970,
       "durationMinutes": 148
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 1055,
       "durationMinutes": 148
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 1075,
       "durationMinutes": 148
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 1105,
       "durationMinutes": 148
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 1260,
       "durationMinutes": 148
     },
     {
       "movieTitle": "VIVANT",
-      "screen": "IMAX",
+      "screen": "上映回",
       "startMinutes": 1290,
       "durationMinutes": 160
     },
@@ -347,7 +353,7 @@
     },
     {
       "movieTitle": "魔法使いの夜",
-      "screen": "上映回",
+      "screen": "ScreenX",
       "startMinutes": 605,
       "durationMinutes": 140
     },
@@ -389,7 +395,7 @@
     },
     {
       "movieTitle": "アベンジャーズ　エンドゲーム　アンコール",
-      "screen": "吹替",
+      "screen": "ScreenX・吹替",
       "startMinutes": 1080,
       "durationMinutes": 195
     },
