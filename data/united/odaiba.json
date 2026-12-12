@@ -3,6 +3,102 @@
   "area": "東京",
   "updated_at": "2026-12-13",
   "dates": {
+    "2026-12-14": [
+      {
+        "movieTitle": "左利きの少女",
+        "screen": "字幕",
+        "startMinutes": 640,
+        "durationMinutes": 108
+      },
+      {
+        "movieTitle": "左利きの少女",
+        "screen": "字幕",
+        "startMinutes": 900,
+        "durationMinutes": 108
+      },
+      {
+        "movieTitle": "左利きの少女",
+        "screen": "字幕",
+        "startMinutes": 1160,
+        "durationMinutes": 108
+      },
+      {
+        "movieTitle": "トロフィー",
+        "screen": "通常上映",
+        "startMinutes": 775,
+        "durationMinutes": 103
+      },
+      {
+        "movieTitle": "トロフィー",
+        "screen": "通常上映",
+        "startMinutes": 1035,
+        "durationMinutes": 103
+      }
+    ],
+    "2026-12-16": [
+      {
+        "movieTitle": "左利きの少女",
+        "screen": "字幕",
+        "startMinutes": 640,
+        "durationMinutes": 108
+      },
+      {
+        "movieTitle": "左利きの少女",
+        "screen": "字幕",
+        "startMinutes": 900,
+        "durationMinutes": 108
+      },
+      {
+        "movieTitle": "左利きの少女",
+        "screen": "字幕",
+        "startMinutes": 1160,
+        "durationMinutes": 108
+      },
+      {
+        "movieTitle": "トロフィー",
+        "screen": "通常上映",
+        "startMinutes": 775,
+        "durationMinutes": 103
+      },
+      {
+        "movieTitle": "トロフィー",
+        "screen": "通常上映",
+        "startMinutes": 1035,
+        "durationMinutes": 103
+      }
+    ],
+    "2026-12-18": [
+      {
+        "movieTitle": "左利きの少女",
+        "screen": "字幕",
+        "startMinutes": 640,
+        "durationMinutes": 108
+      },
+      {
+        "movieTitle": "左利きの少女",
+        "screen": "字幕",
+        "startMinutes": 900,
+        "durationMinutes": 108
+      },
+      {
+        "movieTitle": "左利きの少女",
+        "screen": "字幕",
+        "startMinutes": 1160,
+        "durationMinutes": 108
+      },
+      {
+        "movieTitle": "トロフィー",
+        "screen": "通常上映",
+        "startMinutes": 775,
+        "durationMinutes": 103
+      },
+      {
+        "movieTitle": "トロフィー",
+        "screen": "通常上映",
+        "startMinutes": 1035,
+        "durationMinutes": 103
+      }
+    ],
     "2026-12-13": [
       {
         "movieTitle": "タイガー・ストライプス",
@@ -97,102 +193,6 @@
         "screen": "字幕",
         "startMinutes": 1160,
         "durationMinutes": 130
-      }
-    ],
-    "2026-12-14": [
-      {
-        "movieTitle": "トロフィー",
-        "screen": "通常上映",
-        "startMinutes": 775,
-        "durationMinutes": 103
-      },
-      {
-        "movieTitle": "トロフィー",
-        "screen": "通常上映",
-        "startMinutes": 1035,
-        "durationMinutes": 103
-      },
-      {
-        "movieTitle": "左利きの少女",
-        "screen": "字幕",
-        "startMinutes": 640,
-        "durationMinutes": 108
-      },
-      {
-        "movieTitle": "左利きの少女",
-        "screen": "字幕",
-        "startMinutes": 900,
-        "durationMinutes": 108
-      },
-      {
-        "movieTitle": "左利きの少女",
-        "screen": "字幕",
-        "startMinutes": 1160,
-        "durationMinutes": 108
-      }
-    ],
-    "2026-12-16": [
-      {
-        "movieTitle": "トロフィー",
-        "screen": "通常上映",
-        "startMinutes": 775,
-        "durationMinutes": 103
-      },
-      {
-        "movieTitle": "トロフィー",
-        "screen": "通常上映",
-        "startMinutes": 1035,
-        "durationMinutes": 103
-      },
-      {
-        "movieTitle": "左利きの少女",
-        "screen": "字幕",
-        "startMinutes": 640,
-        "durationMinutes": 108
-      },
-      {
-        "movieTitle": "左利きの少女",
-        "screen": "字幕",
-        "startMinutes": 900,
-        "durationMinutes": 108
-      },
-      {
-        "movieTitle": "左利きの少女",
-        "screen": "字幕",
-        "startMinutes": 1160,
-        "durationMinutes": 108
-      }
-    ],
-    "2026-12-18": [
-      {
-        "movieTitle": "トロフィー",
-        "screen": "通常上映",
-        "startMinutes": 775,
-        "durationMinutes": 103
-      },
-      {
-        "movieTitle": "トロフィー",
-        "screen": "通常上映",
-        "startMinutes": 1035,
-        "durationMinutes": 103
-      },
-      {
-        "movieTitle": "左利きの少女",
-        "screen": "字幕",
-        "startMinutes": 640,
-        "durationMinutes": 108
-      },
-      {
-        "movieTitle": "左利きの少女",
-        "screen": "字幕",
-        "startMinutes": 900,
-        "durationMinutes": 108
-      },
-      {
-        "movieTitle": "左利きの少女",
-        "screen": "字幕",
-        "startMinutes": 1160,
-        "durationMinutes": 108
       }
     ]
   },
