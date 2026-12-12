@@ -30,93 +30,112 @@ def time_to_minutes(t_str):
     h, m = map(int, t_str.split(":"))
     return h * 60 + m
 
-def parse_eigacom_schedule(body_text):
-    lines = [line.strip() for line in body_text.splitlines() if line.strip()]
+def extract_eigacom_via_dom(page, today_md):
+    # ブラウザのDOM構造を直接解析して、各作品テーブルから本日列のスケジュールを抽出
+    raw_items = page.evaluate("""(todayMd) => {
+        const results = [];
+        const tables = Array.from(document.querySelectorAll('table'));
+
+        for (const table of tables) {
+            // テーブル内に時刻表記 (例: 10:30) が含まれるものだけ対象にする
+            const tableText = table.innerText || '';
+            if (!/\\d{1,2}:\\d{2}/.test(tableText)) continue;
+
+            // 1. 本日の列インデックスを特定（thに日付があれば一致する列、なければ0列目）
+            let targetCol = 0;
+            const ths = Array.from(table.querySelectorAll('th'));
+            if (ths.length > 0) {
+                const idx = ths.findIndex(th => (th.innerText || '').includes(todayMd));
+                if (idx >= 0) targetCol = idx;
+            }
+
+            // 2. テーブルの親要素や直前の兄弟要素を辿って作品名・上映時間・仕様を取得
+            let title = '';
+            let metaText = '';
+            let container = table.parentElement;
+            for (let depth = 0; depth < 5 && container; depth++) {
+                // 作品ページへのリンク (/movie/数字) を探す
+                const movieLinks = Array.from(container.querySelectorAll('a[href*="/movie/"]'))
+                    .map(a => (a.innerText || '').trim())
+                    .filter(t => t.length > 0 && !/^(作品情報|レビュー|予告編|フォトギャラリー|ニュース)$/.test(t));
+
+                if (movieLinks.length === 1) {
+                    title = movieLinks[0];
+                    metaText = container.innerText || '';
+                    break;
+                } else if (movieLinks.length > 1) {
+                    // 複数作品を含む大きな親コンテナまで遡ってしまった場合は、テーブル直前の要素から探す
+                    let prev = table.previousElementSibling;
+                    while (prev) {
+                        const link = prev.querySelector('a[href*="/movie/"]') || (prev.matches('a[href*="/movie/"]') ? prev : null);
+                        if (link && link.innerText.trim()) {
+                            title = link.innerText.trim();
+                            metaText = (prev.innerText || '') + '\\n' + (prev.previousElementSibling ? prev.previousElementSibling.innerText : '');
+                            break;
+                        }
+                        metaText = (prev.innerText || '') + '\\n' + metaText;
+                        prev = prev.previousElementSibling;
+                    }
+                    break;
+                }
+                container = container.parentElement;
+            }
+
+            if (!title) continue;
+
+            // 3. テーブルの各行(tr)から targetCol 番目のセル(td)のテキストを取得
+            const rows = Array.from(table.querySelectorAll('tr'));
+            const cellTexts = [];
+            for (const row of rows) {
+                const tds = Array.from(row.querySelectorAll('td'));
+                if (tds.length > targetCol) {
+                    cellTexts.push(tds[targetCol].innerText || '');
+                }
+            }
+
+            results.push({
+                title: title,
+                metaText: metaText,
+                cellTexts: cellTexts
+            });
+        }
+        return results;
+    }""", today_md)
+
     showtimes = []
+    for item in raw_items:
+        title = item["title"].strip()
+        meta = item["metaText"]
 
-    # 映画.comは週間スケジュール表になっており、各作品ごとに
-    # [作品名] -> [作品名（重複行）] -> [仕様・上映時間(例: Dolby Cinema 135分 G ...)] -> [12/12] -> [（土）] ... の構造を持つ
-    i = 0
-    while i < len(lines):
-        line = lines[i]
+        # 本編時間の抽出（例: 119分）
+        dur_match = re.search(r"(\d{2,3})\s*分", meta)
+        duration = int(dur_match.group(1)) if dur_match else 120
 
-        # ページのフッター付近（劇場情報セクション）に到達したら終了
-        if line.startswith("※上映時間・作品が変更になる場合があります") or line.startswith("住所 "):
-            break
+        # 上映仕様の抽出（Dolby Cinema / IMAX / 4DX / MX4D / 字幕 / 吹替 などがあれば表示）
+        specs = []
+        for kw in ["Dolby Cinema", "Dolby Atmos", "IMAX", "4DX", "MX4D", "SCREENX", "3D", "字幕", "吹替"]:
+            if kw in meta and kw not in title:
+                specs.append(kw)
+        screen_label = "・".join(dict.fromkeys(specs)) if specs else "上映回"
 
-        # 「12/12」の直後が「（土）」などの曜日表記になっている箇所＝週間表のヘッダ開始位置を検出
-        if re.match(r"^\d{1,2}/\d{1,2}$", line) and i + 1 < len(lines) and re.match(r"^[\(（][月火水木金土日][\)）]$", lines[i + 1]):
-            # 1. ヘッダ直前の行から「作品名」「仕様（Dolby Cinema等）」「本編時間（〇〇分）」を逆算して取得
-            duration = 120
-            spec = ""
-            title = None
-
-            meta_line = lines[i - 1] if i >= 1 else ""
-            dur_match = re.search(r"(\d+)\s*分", meta_line)
-            if dur_match:
-                duration = int(dur_match.group(1))
-                # 「Dolby Cinema 135分 G ...」のように分数の前に上映方式が付いている場合はスクリーン欄に表示
-                before_dur = meta_line[:dur_match.start()].strip()
-                if before_dur:
-                    spec = before_dur
-                if i >= 2:
-                    title = lines[i - 2]
-            else:
-                # 分数表記がない作品（例: 「G」のみ等）
-                if re.match(r"^(G|PG12|R15\+|R18\+)$", meta_line) and i >= 2:
-                    title = lines[i - 2]
+        # セル内のすべての時刻（例: 8:10 や 26:20～28:30）を抽出
+        for c_text in item["cellTexts"]:
+            for m in re.finditer(r"(\d{1,2}:\d{2})(?:\s*[~～〜-]\s*(\d{1,2}:\d{2}))?", c_text):
+                s_min = time_to_minutes(m.group(1))
+                if m.group(2):
+                    e_min = time_to_minutes(m.group(2))
+                    if e_min < s_min:
+                        e_min += 24 * 60
+                    dur = e_min - s_min
                 else:
-                    title = meta_line
+                    dur = duration
 
-            # 2. 週間ヘッダ（例: 12/12 (土) 〜 12/17 (木)）の列数と、本日が何列目(0始まり)かを確認
-            col_dates = []
-            j = i
-            while j + 1 < len(lines) and re.match(r"^\d{1,2}/\d{1,2}$", lines[j]) and re.match(r"^[\(（][月火水木金土日][\)）]$", lines[j + 1]):
-                col_dates.append(lines[j])
-                j += 2
-
-            target_col = 0
-            if TODAY_MD in col_dates:
-                target_col = col_dates.index(TODAY_MD)
-
-            # 3. 週間ヘッダの直後から「すべてのスケジュールを見る」までが各日の上映時間リスト
-            # 映画.comでは各日付セルごとに「8:10 10:25 ... 26:20～28:30」のように連続して並ぶ
-            day_slots = [[] for _ in range(len(col_dates))]
-            current_day_idx = 0
-
-            while j < len(lines) and lines[j] != "すべてのスケジュールを見る":
-                slot_line = lines[j]
-                # 開始時刻（例: 8:10 または 26:20～28:30）を抽出
-                m_time = re.match(r"^(\d{1,2}:\d{2})(?:[~～〜-](\d{1,2}:\d{2}))?$", slot_line)
-                if m_time and current_day_idx < len(col_dates):
-                    s_min = time_to_minutes(m_time.group(1))
-                    # 「26:20～28:30」のように終了時刻が明記されている場合は、その日の最後の枠の合図
-                    if m_time.group(2):
-                        e_min = time_to_minutes(m_time.group(2))
-                        if e_min < s_min:
-                            e_min += 24 * 60
-                        actual_dur = e_min - s_min
-                        day_slots[current_day_idx].append((s_min, actual_dur))
-                        current_day_idx += 1
-                    else:
-                        day_slots[current_day_idx].append((s_min, duration))
-                j += 1
-
-            # 4. 本日分のスロットを結果に追加
-            if title and target_col < len(day_slots):
-                screen_label = spec if spec else "上映回"
-                for s_min, dur in day_slots[target_col]:
-                    showtimes.append({
-                        "movieTitle": title,
-                        "screen": screen_label,
-                        "startMinutes": s_min,
-                        "durationMinutes": dur
-                    })
-
-            i = j + 1
-            continue
-
-        i += 1
+                showtimes.append({
+                    "movieTitle": title,
+                    "screen": screen_label,
+                    "startMinutes": s_min,
+                    "durationMinutes": dur
+                })
 
     return showtimes
 
@@ -145,13 +164,19 @@ def main():
                 page.goto(url, wait_until="domcontentloaded", timeout=60000)
                 page.wait_for_timeout(3000)
 
-                body_text = page.evaluate("() => document.body.innerText")
-                showtimes = parse_eigacom_schedule(body_text)
+                showtimes = extract_eigacom_via_dom(page, TODAY_MD)
                 print(f" -> Parsed {len(showtimes)} showtimes.")
 
                 if not showtimes:
-                    sample = [l.strip() for l in body_text.splitlines() if l.strip()][:20]
-                    print(f" -> Debug sample lines: {sample}")
+                    # デバッグ用: ページ内のtable数と最初のtableのHTML断片を確認
+                    debug_info = page.evaluate("""() => {
+                        const tables = document.querySelectorAll('table');
+                        return {
+                            tableCount: tables.length,
+                            firstTableHtml: tables.length > 0 ? tables[0].outerHTML.slice(0, 400) : 'none'
+                        };
+                    }""")
+                    print(f" -> Debug DOM info: {debug_info}")
 
                 if showtimes:
                     output = {
