@@ -30,7 +30,7 @@ jobs:
       - name: Fetch AEON Schedules
         run: python fetch_aeon.py
 
-      - name: Fetch AEON Schedules
+      - name: Fetch Tjoy Schedules
         run: python fetch_tjoy.py
 
       - name: Commit and push JSON files
