@@ -36,11 +36,15 @@ def parse_tjoy_schedule(body_text):
     pending_screen = None
 
     for i, line in enumerate(lines):
+        # ページ後半の「今からスグみる！」「イベントスケジュール」以降は別タブの重複データなので解析を終了
+        if current_title and re.match(r"^\d{1,2}/\d{1,2}\s*[\(（][月火水木金土日][\)）]$", line):
+            break
+
         # 1. 「（本編：151分）」の行を検出し、直前の作品名を取得
         dur_match = re.search(r"本編[：:]\s*(\d+)\s*分", line)
         if dur_match and i > 0:
             prev = lines[i - 1]
-            # 日本語を含まない英数字・記号のみの行（英語原題など）が挟まっている場合は1つ前を作品名とする
+            # 英語原題やサブタイトル行（半角英数字・記号のみ）が挟まっている場合は1つ前を作品名とする
             if i > 1 and re.match(r"^[ -~]+$", prev) and not re.match(r"^[A-Z0-9\s\-]+$", prev):
                 prev = lines[i - 2]
             current_title = prev
@@ -50,14 +54,13 @@ def parse_tjoy_schedule(body_text):
         if not current_title:
             continue
 
-        # 2. スクリーン名の行を検出（例: シアター６ / IMAX / Dolby Cinema など）
+        # 2. スクリーン名の行を検出（例: シアター１ / シアター1 / IMAX など）
         if re.match(r"^(シアター[0-9０-９]+|スクリーン[0-9０-９]+|IMAX.*|Dolby.*|SCREENX.*|T-LEX.*)", line):
-            # 全角数字を半角に統一
             normalized_screen = line.translate(str.maketrans("０１２３４５６７８９", "0123456789"))
             pending_screen = normalized_screen
             continue
 
-        # 3. 上映時間枠の行を検出（例: 08:00 ～ 10:45）
+        # 3. 上映時間枠の行を検出（例: 10:40 ～ 12:40）
         time_match = re.match(r"^(\d{1,2}:\d{2})\s*[~～〜-]\s*(\d{1,2}:\d{2})$", line)
         if time_match and pending_screen:
             s_min = time_to_minutes(time_match.group(1))
@@ -96,12 +99,22 @@ def main():
                        or any(ad in route.request.url for ad in ["google-analytics", "googletagmanager", "doubleclick", "facebook", "criteo", "yahoo"])
                        else route.continue_())
             try:
-                page.goto(url, wait_until="domcontentloaded", timeout=60000)
-                page.wait_for_timeout(5000)
+                # 通信が落ち着くまで待機（T・ジョイのスケジュールはAjaxで後から読み込まれるため）
+                page.goto(url, wait_until="networkidle", timeout=60000)
+                try:
+                    page.wait_for_selector("text=本編：", timeout=15000)
+                except Exception:
+                    page.wait_for_timeout(5000)
 
-                body_text = page.inner_text("body")
+                # 劇場名要素（.js-theater-name や見出し）ではなくページ全体のテキストから取得
+                body_text = page.evaluate("() => document.body.innerText")
                 showtimes = parse_tjoy_schedule(body_text)
                 print(f" -> Parsed {len(showtimes)} showtimes.")
+
+                if not showtimes:
+                    # 0件だった場合の原因調査用に先頭と中盤のテキストをログに出す
+                    sample = [l.strip() for l in body_text.splitlines() if l.strip()][:30]
+                    print(f" -> Debug sample lines: {sample}")
 
                 if showtimes:
                     output = {
