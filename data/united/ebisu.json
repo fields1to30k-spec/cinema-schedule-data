@@ -1,0 +1,55 @@
+{
+  "theater": "YEBISU GARDEN CINEMA",
+  "area": "東京",
+  "updated_at": "2026-12-12",
+  "showtimes": [
+    {
+      "movieTitle": "わたしの知らない子どもたち",
+      "screen": "上映回",
+      "startMinutes": 810,
+      "durationMinutes": 160
+    },
+    {
+      "movieTitle": "男ともだち",
+      "screen": "上映回",
+      "startMinutes": 1170,
+      "durationMinutes": 140
+    },
+    {
+      "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
+      "screen": "字幕",
+      "startMinutes": 600,
+      "durationMinutes": 115
+    },
+    {
+      "movieTitle": "急に具合が悪くなる",
+      "screen": "字幕",
+      "startMinutes": 915,
+      "durationMinutes": 200
+    },
+    {
+      "movieTitle": "ギャング",
+      "screen": "字幕",
+      "startMinutes": 630,
+      "durationMinutes": 150
+    },
+    {
+      "movieTitle": "ギャング",
+      "screen": "字幕",
+      "startMinutes": 990,
+      "durationMinutes": 160
+    },
+    {
+      "movieTitle": "あなたの息子ひき出します！",
+      "screen": "上映回",
+      "startMinutes": 735,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "進行曲　マーチングボーイズ",
+      "screen": "字幕",
+      "startMinutes": 1135,
+      "durationMinutes": 125
+    }
+  ]
+}

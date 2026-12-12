@@ -1,0 +1,325 @@
+{
+  "theater": "ユナイテッド・シネマ としまえん",
+  "area": "東京",
+  "updated_at": "2026-12-12",
+  "showtimes": [
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "上映回",
+      "startMinutes": 520,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "上映回",
+      "startMinutes": 675,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "上映回",
+      "startMinutes": 830,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "上映回",
+      "startMinutes": 985,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "上映回",
+      "startMinutes": 1140,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "上映回",
+      "startMinutes": 1295,
+      "durationMinutes": 133
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "IMAX",
+      "startMinutes": 500,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "IMAX",
+      "startMinutes": 1010,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "IMAX",
+      "startMinutes": 1350,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "NORMAL ノーマル",
+      "screen": "字幕",
+      "startMinutes": 1215,
+      "durationMinutes": 106
+    },
+    {
+      "movieTitle": "機動戦士ガンダム 閃光のハサウェイ キルケーの魔女 期間限定再上映",
+      "screen": "上映回",
+      "startMinutes": 680,
+      "durationMinutes": 123
+    },
+    {
+      "movieTitle": "機動戦士ガンダム 閃光のハサウェイ キルケーの魔女 期間限定再上映",
+      "screen": "上映回",
+      "startMinutes": 1140,
+      "durationMinutes": 123
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "上映回",
+      "startMinutes": 510,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "上映回",
+      "startMinutes": 540,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "上映回",
+      "startMinutes": 695,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "上映回",
+      "startMinutes": 730,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "上映回",
+      "startMinutes": 880,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "上映回",
+      "startMinutes": 920,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "上映回",
+      "startMinutes": 975,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "上映回",
+      "startMinutes": 1065,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "上映回",
+      "startMinutes": 1110,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "上映回",
+      "startMinutes": 1250,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "上映回",
+      "startMinutes": 1275,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "上映回",
+      "startMinutes": 1300,
+      "durationMinutes": 163
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "IMAX",
+      "startMinutes": 655,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "IMAX",
+      "startMinutes": 1165,
+      "durationMinutes": 163
+    },
+    {
+      "movieTitle": "ゴジラ－0.0",
+      "screen": "上映回",
+      "startMinutes": 645,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "ゴジラ－0.0",
+      "screen": "上映回",
+      "startMinutes": 1105,
+      "durationMinutes": 150
+    },
+    {
+      "movieTitle": "ゴジラ－0.0",
+      "screen": "上映回",
+      "startMinutes": 965,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "ゴジラ－0.0",
+      "screen": "上映回",
+      "startMinutes": 1290,
+      "durationMinutes": 150
+    },
+    {
+      "movieTitle": "ゴジラ－0.0",
+      "screen": "IMAX・4DX",
+      "startMinutes": 840,
+      "durationMinutes": 150
+    },
+    {
+      "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+      "screen": "上映回",
+      "startMinutes": 790,
+      "durationMinutes": 115
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり",
+      "screen": "吹替",
+      "startMinutes": 500,
+      "durationMinutes": 101
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり",
+      "screen": "吹替",
+      "startMinutes": 815,
+      "durationMinutes": 101
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり",
+      "screen": "吹替",
+      "startMinutes": 960,
+      "durationMinutes": 101
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり",
+      "screen": "吹替",
+      "startMinutes": 1160,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり",
+      "screen": "吹替",
+      "startMinutes": 665,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "上映回",
+      "startMinutes": 530,
+      "durationMinutes": 114
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "上映回",
+      "startMinutes": 825,
+      "durationMinutes": 114
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "上映回",
+      "startMinutes": 1320,
+      "durationMinutes": 130
+    },
+    {
+      "movieTitle": "ワンダンス",
+      "screen": "上映回",
+      "startMinutes": 1000,
+      "durationMinutes": 141
+    },
+    {
+      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+      "screen": "上映回",
+      "startMinutes": 650,
+      "durationMinutes": 99
+    },
+    {
+      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+      "screen": "上映回",
+      "startMinutes": 925,
+      "durationMinutes": 114
+    },
+    {
+      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+      "screen": "上映回",
+      "startMinutes": 820,
+      "durationMinutes": 112
+    },
+    {
+      "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
+      "screen": "字幕",
+      "startMinutes": 680,
+      "durationMinutes": 131
+    },
+    {
+      "movieTitle": "汝、星のごとく",
+      "screen": "上映回",
+      "startMinutes": 510,
+      "durationMinutes": 150
+    },
+    {
+      "movieTitle": "魔法使いの夜",
+      "screen": "上映回",
+      "startMinutes": 835,
+      "durationMinutes": 130
+    },
+    {
+      "movieTitle": "魔法使いの夜",
+      "screen": "上映回",
+      "startMinutes": 1305,
+      "durationMinutes": 145
+    },
+    {
+      "movieTitle": "魔法使いの夜",
+      "screen": "上映回",
+      "startMinutes": 495,
+      "durationMinutes": 145
+    },
+    {
+      "movieTitle": "ハウスメイド",
+      "screen": "字幕",
+      "startMinutes": 1340,
+      "durationMinutes": 146
+    },
+    {
+      "movieTitle": "君の話",
+      "screen": "上映回",
+      "startMinutes": 495,
+      "durationMinutes": 120
+    },
+    {
+      "movieTitle": "君の話",
+      "screen": "上映回",
+      "startMinutes": 1060,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+      "screen": "上映回",
+      "startMinutes": 1160,
+      "durationMinutes": 139
+    }
+  ]
+}
