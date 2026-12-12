@@ -25,20 +25,20 @@ def time_to_minutes(t_str):
     return h * 60 + m
 
 def extract_eigacom_via_dom(page, today_md):
-    raw_items = page.evaluate(r"""(todayMd) => {
+    raw_items = page.evaluate("""(todayMd) => {
         const results = [];
         const tables = Array.from(document.querySelectorAll('table'));
 
         const isNoiseText = (t) => {
             if (!t) return true;
-            if (/^(作品情報を見る|作品情報|レビュー|予告編|フォトギャラリー|ニュース|特集|インタビュー|チェックイン|Filmarks|映画\.com|コピー|印刷|すべてのスケジュールを見る|.*HUMAX.*|映画館情報・割引情報|映画\.com注目特集|国内映画ランキング|注目作品ランキング)$/.test(t)) return true;
-            if (/^\d+\.\d+$/.test(t)) return true;
+            if (/^(作品情報を見る|作品情報|レビュー|予告編|フォトギャラリー|ニュース|特集|インタビュー|チェックイン|Filmarks|映画\\.com|コピー|印刷|すべてのスケジュールを見る|.*HUMAX.*|映画館情報・割引情報|映画\\.com注目特集|国内映画ランキング|注目作品ランキング)$/.test(t)) return true;
+            if (/^\\d+\\.\\d+$/.test(t)) return true;
             return false;
         };
 
         for (const table of tables) {
             const tableText = table.innerText || '';
-            if (!/\d{1,2}:\d{2}/.test(tableText)) continue;
+            if (!/\\d{1,2}:\\d{2}/.test(tableText)) continue;
 
             let targetCol = 0;
             const ths = Array.from(table.querySelectorAll('th'));
@@ -98,8 +98,7 @@ def extract_eigacom_via_dom(page, today_md):
 
             results.push({
                 title: title,
-                metaText: metaLines.join('
-'),
+                metaText: metaLines.join('\\n'),
                 cellItems: cellItems
             });
         }
