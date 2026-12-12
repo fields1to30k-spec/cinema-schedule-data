@@ -105,7 +105,7 @@ def main():
                        if route.request.resource_type in ["image", "media", "font"]
                        or any(ad in route.request.url for ad in ["google-analytics", "googletagmanager", "doubleclick", "facebook", "criteo", "yahoo"])
                        else route.continue_())
-            try:
+
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=60000)
                 page.wait_for_timeout(4500)
