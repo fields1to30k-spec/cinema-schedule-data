@@ -25,7 +25,7 @@ def time_to_minutes(t_str):
     return h * 60 + m
 
 def extract_eigacom_via_dom(page, today_md):
-    raw_items = page.evaluate("""(todayMd) => {
+    raw_items = page.evaluate(r"""(todayMd) => {
         const results = [];
         const tables = Array.from(document.querySelectorAll('table'));
 
@@ -98,7 +98,8 @@ def extract_eigacom_via_dom(page, today_md):
 
             results.push({
                 title: title,
-                metaText: metaLines.join('\n'),
+                metaText: metaLines.join('
+'),
                 cellItems: cellItems
             });
         }
