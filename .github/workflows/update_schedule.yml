@@ -33,8 +33,8 @@ jobs:
       - name: Fetch Tjoy Schedules
         run: python fetch_tjoy.py
 
-      - name: Fetch United Schedules
-        run: python fetch_United.py
+      - name: Fetch united Schedules
+        run: python fetch_united.py
         
       - name: Commit and push JSON files
         run: |
