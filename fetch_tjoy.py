@@ -40,8 +40,8 @@ def parse_tjoy_schedule(body_text):
         dur_match = re.search(r"本編[：:]\s*(\d+)\s*分", line)
         if dur_match and i > 0:
             prev = lines[i - 1]
-            # 英語原題やサブタイトル行が挟まっている場合はさらに1つ前を作品名とする
-            if i > 1 and re.match(r'^[A-Za-z0-9\s:;,.'"!?&\-/]+$', prev) and not re.match(r'^[A-Z0-9\s\-]+$', prev):
+            # 日本語を含まない英数字・記号のみの行（英語原題など）が挟まっている場合は1つ前を作品名とする
+            if i > 1 and re.match(r"^[ -~]+$", prev) and not re.match(r"^[A-Z0-9\s\-]+$", prev):
                 prev = lines[i - 2]
             current_title = prev
             pending_screen = None
