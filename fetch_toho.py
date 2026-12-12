@@ -9,11 +9,6 @@ JST = timezone(timedelta(hours=9))
 NOW_JST = datetime.now(JST)
 TODAY_STR = NOW_JST.strftime("%Y-%m-%d")
 
-MONTH_DAY = f"{NOW_JST.month}/{NOW_JST.day}"
-WEEKDAYS = ["月", "火", "水", "木", "金", "土", "日"]
-WEEKDAY_STR = f"({WEEKDAYS[NOW_JST.weekday()]})"
-TODAY_HEADER = f"{NOW_JST.month}月{NOW_JST.day}日"
-
 THEATERS = [
     {"code": "018", "id": "funabashi", "name": "TOHOシネマズ ららぽーと船橋", "area": "千葉"},
     {"code": "003", "id": "ichikawa", "name": "TOHOシネマズ 市川コルトンプラザ", "area": "千葉"},
@@ -38,23 +33,30 @@ def time_to_minutes(t_str):
     h, m = map(int, t_str.split(":"))
     return h * 60 + m
 
-def parse_visible_schedule(body_text):
+def resolve_date_str(month, day):
+    year = NOW_JST.year
+    if NOW_JST.month == 12 and month == 1:
+        year += 1
+    return f"{year}-{month:02d}-{day:02d}"
+
+def parse_visible_schedule(body_text, target_month, target_day):
     lines = [line.strip() for line in body_text.splitlines() if line.strip()]
     showtimes = []
     current_title = None
     pending_start = None
     pending_duration = None
-    started_today = False
+    started_target = False
+    target_header = f"{target_month}月{target_day}日"
 
     for line in lines:
-        if TODAY_HEADER in line and "日(" in line:
-            started_today = True
+        if target_header in line and "日(" in line:
+            started_target = True
             continue
 
-        if not started_today:
+        if not started_target:
             continue
 
-        if re.match(r"^\d{1,2}月\d{1,2}日\([月火水木金土日]\)$", line) and TODAY_HEADER not in line:
+        if re.match(r"^\d{1,2}月\d{1,2}日\([月火水木金土日]\)$", line) and target_header not in line:
             break
 
         title_match = re.match(r"^(.+?)\s*\[上映時間:\s*(\d+)分\]", line)
@@ -112,26 +114,67 @@ def main():
                 page.goto(url, wait_until="domcontentloaded", timeout=60000)
                 page.wait_for_timeout(3000)
 
-                page.evaluate("""([md, wd]) => {
+                available_tabs = page.evaluate("""() => {
+                    const results = [];
+                    const seen = new Set();
                     const all = Array.from(document.querySelectorAll('*'));
-                    const target = all.reverse().find(el => {
+                    for (const el of all) {
+                        if (el.offsetParent === null) continue;
                         const t = (el.innerText || '').trim();
-                        return t.includes(md) && t.includes(wd) && t.length <= 30 && el.offsetParent !== null;
-                    });
-                    if (target) target.click();
-                }""", [MONTH_DAY, WEEKDAY_STR])
+                        const m = t.match(/^(\d{1,2})\/(\d{1,2})\s*\([月火水木金土日]\)$/);
+                        if (m) {
+                            const key = m[1] + '/' + m[2];
+                            if (!seen.has(key)) {
+                                seen.add(key);
+                                results.push({
+                                    md: key,
+                                    month: parseInt(m[1], 10),
+                                    day: parseInt(m[2], 10)
+                                });
+                            }
+                        }
+                    }
+                    return results;
+                }""")
 
-                page.wait_for_timeout(3000)
-                body_text = page.inner_text("body")
-                showtimes = parse_visible_schedule(body_text)
-                print(f" -> Parsed {len(showtimes)} showtimes.")
+                if not available_tabs:
+                    available_tabs = [{
+                        "md": f"{NOW_JST.month}/{NOW_JST.day}",
+                        "month": NOW_JST.month,
+                        "day": NOW_JST.day
+                    }]
 
-                if showtimes:
+                dates_map = {}
+                for tab in available_tabs:
+                    md = tab["md"]
+                    m_num = tab["month"]
+                    d_num = tab["day"]
+                    date_str = resolve_date_str(m_num, d_num)
+
+                    page.evaluate("""(targetMd) => {
+                        const all = Array.from(document.querySelectorAll('*'));
+                        const target = all.reverse().find(el => {
+                            const t = (el.innerText || '').trim();
+                            return t.startsWith(targetMd) && t.length <= 20 && el.offsetParent !== null;
+                        });
+                        if (target) target.click();
+                    }""", md)
+
+                    page.wait_for_timeout(2500)
+                    body_text = page.inner_text("body")
+                    day_showtimes = parse_visible_schedule(body_text, m_num, d_num)
+                    if day_showtimes:
+                        dates_map[date_str] = day_showtimes
+                    print(f"   - {date_str}: {len(day_showtimes)} showtimes")
+
+                if dates_map:
+                    first_key = sorted(dates_map.keys())[0]
                     output = {
                         "theater": th["name"],
                         "area": th["area"],
                         "updated_at": TODAY_STR,
-                        "showtimes": showtimes
+                        "dates": dates_map,
+                        "showtimes": dates_map[first_key]
                     }
                     filepath = f"data/toho/{th['id']}.json"
                     with open(filepath, "w", encoding="utf-8") as f:
