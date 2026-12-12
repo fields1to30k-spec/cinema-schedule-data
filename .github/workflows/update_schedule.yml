@@ -35,6 +35,9 @@ jobs:
 
       - name: Fetch United Schedules
         run: python fetch_united.py
+
+      - name: Fetch Humax Schedules
+        run: python fetch_humax.py
         
       - name: Commit and push JSON files
         run: |
