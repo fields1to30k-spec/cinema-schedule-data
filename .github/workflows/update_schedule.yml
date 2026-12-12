@@ -33,6 +33,9 @@ jobs:
       - name: Fetch Tjoy Schedules
         run: python fetch_tjoy.py
 
+      - name: Fetch United Schedules
+        run: python fetch_United.py
+        
       - name: Commit and push JSON files
         run: |
           git config --global user.name "github-actions[bot]"
