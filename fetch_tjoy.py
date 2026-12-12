@@ -42,8 +42,7 @@ def extract_all_dates_from_page(page):
         for (const block of blocks) {
             const hEl = block.querySelector('h2, h3, .title');
             if (!hEl) continue;
-            const title = (hEl.innerText || '').trim().split('
-')[0].trim();
+            const title = (hEl.innerText || '').trim().split('\n')[0].trim();
             if (!title || title.length > 100) continue;
 
             const blockText = block.innerText || '';
