@@ -1,0 +1,43 @@
+{
+  "theater": "渋谷HUMAXシネマ",
+  "area": "東京",
+  "updated_at": "2026-12-12",
+  "showtimes": [
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "上映回",
+      "startMinutes": 820,
+      "durationMinutes": 114
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "上映回",
+      "startMinutes": 960,
+      "durationMinutes": 114
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "上映回",
+      "startMinutes": 1100,
+      "durationMinutes": 120
+    },
+    {
+      "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
+      "screen": "字幕",
+      "startMinutes": 680,
+      "durationMinutes": 120
+    },
+    {
+      "movieTitle": "このごにおよんで愛など",
+      "screen": "上映回",
+      "startMinutes": 525,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+      "screen": "上映回",
+      "startMinutes": 1240,
+      "durationMinutes": 130
+    }
+  ]
+}
