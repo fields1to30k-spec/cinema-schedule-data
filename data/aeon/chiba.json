@@ -1,0 +1,241 @@
+{
+  "theater": "イオンシネマ 千葉ニュータウン",
+  "area": "千葉",
+  "updated_at": "2026-12-12",
+  "showtimes": [
+    {
+      "movieTitle": "吹替 ビリーと魔法のはじまり",
+      "screen": "スクリーン1",
+      "startMinutes": 565,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "吹替 ビリーと魔法のはじまり",
+      "screen": "スクリーン1",
+      "startMinutes": 875,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "吹替 ビリーと魔法のはじまり",
+      "screen": "スクリーン2",
+      "startMinutes": 1065,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "スクリーン6",
+      "startMinutes": 570,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "スクリーン3",
+      "startMinutes": 600,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "スクリーン6",
+      "startMinutes": 765,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "スクリーン3",
+      "startMinutes": 800,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "スクリーン2",
+      "startMinutes": 875,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "スクリーン8",
+      "startMinutes": 905,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "スクリーン6",
+      "startMinutes": 960,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "スクリーン3",
+      "startMinutes": 1000,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "スクリーン1",
+      "startMinutes": 1020,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "スクリーン6",
+      "startMinutes": 1155,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "スクリーン3",
+      "startMinutes": 1200,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "スクリーン2",
+      "startMinutes": 1220,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+      "screen": "スクリーン7",
+      "startMinutes": 575,
+      "durationMinutes": 140
+    },
+    {
+      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+      "screen": "スクリーン4",
+      "startMinutes": 590,
+      "durationMinutes": 140
+    },
+    {
+      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+      "screen": "スクリーン4",
+      "startMinutes": 750,
+      "durationMinutes": 140
+    },
+    {
+      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+      "screen": "スクリーン5",
+      "startMinutes": 790,
+      "durationMinutes": 140
+    },
+    {
+      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+      "screen": "スクリーン4",
+      "startMinutes": 915,
+      "durationMinutes": 140
+    },
+    {
+      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+      "screen": "スクリーン5",
+      "startMinutes": 950,
+      "durationMinutes": 140
+    },
+    {
+      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+      "screen": "スクリーン4",
+      "startMinutes": 1075,
+      "durationMinutes": 140
+    },
+    {
+      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+      "screen": "スクリーン5",
+      "startMinutes": 1110,
+      "durationMinutes": 140
+    },
+    {
+      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+      "screen": "スクリーン4",
+      "startMinutes": 1235,
+      "durationMinutes": 140
+    },
+    {
+      "movieTitle": "ゴジラ-0.0",
+      "screen": "スクリーン2",
+      "startMinutes": 580,
+      "durationMinutes": 155
+    },
+    {
+      "movieTitle": "ゴジラ-0.0",
+      "screen": "スクリーン8",
+      "startMinutes": 730,
+      "durationMinutes": 155
+    },
+    {
+      "movieTitle": "ゴジラ-0.0",
+      "screen": "スクリーン1",
+      "startMinutes": 1210,
+      "durationMinutes": 155
+    },
+    {
+      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+      "screen": "スクリーン8",
+      "startMinutes": 595,
+      "durationMinutes": 115
+    },
+    {
+      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+      "screen": "スクリーン8",
+      "startMinutes": 1095,
+      "durationMinutes": 115
+    },
+    {
+      "movieTitle": "吹替 ラブル＆クルー IN シアター 2026",
+      "screen": "スクリーン5",
+      "startMinutes": 610,
+      "durationMinutes": 70
+    },
+    {
+      "movieTitle": "吹替 ラブル＆クルー IN シアター 2026",
+      "screen": "スクリーン5",
+      "startMinutes": 700,
+      "durationMinutes": 70
+    },
+    {
+      "movieTitle": "劇場アニメーション「魔法使いの夜」",
+      "screen": "スクリーン1",
+      "startMinutes": 710,
+      "durationMinutes": 145
+    },
+    {
+      "movieTitle": "劇場アニメーション「魔法使いの夜」",
+      "screen": "スクリーン8",
+      "startMinutes": 1230,
+      "durationMinutes": 145
+    },
+    {
+      "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+      "screen": "スクリーン7",
+      "startMinutes": 735,
+      "durationMinutes": 140
+    },
+    {
+      "movieTitle": "薔薇の鎖",
+      "screen": "スクリーン2",
+      "startMinutes": 755,
+      "durationMinutes": 100
+    },
+    {
+      "movieTitle": "薔薇の鎖",
+      "screen": "スクリーン5",
+      "startMinutes": 1270,
+      "durationMinutes": 100
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "スクリーン7",
+      "startMinutes": 895,
+      "durationMinutes": 130
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "スクリーン7",
+      "startMinutes": 1200,
+      "durationMinutes": 130
+    },
+    {
+      "movieTitle": "君の話",
+      "screen": "スクリーン7",
+      "startMinutes": 1045,
+      "durationMinutes": 135
+    }
+  ]
+}
