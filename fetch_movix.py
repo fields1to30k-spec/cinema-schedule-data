@@ -37,58 +37,81 @@ def resolve_date_str(month, day):
     return f"{year}-{month:02d}-{day:02d}"
 
 def parse_movix_schedule(body_text):
-    # ※ここは実際のMOVIXページのテキスト構造に合わせて調整が必要です
     lines = [line.strip() for line in body_text.splitlines() if line.strip()]
     showtimes = []
     current_title = None
-    pending_start = None
-    pending_duration = None
+    current_screen = None
 
     for i, line in enumerate(lines):
-        dur_match = re.match(r"^上映時間[：:]\s*(\d+)\s*分$", line)
-        if dur_match and i > 0:
+        # 1. 「（本編：○○分）」を基準にタイトルを特定
+        if re.search(r"[（\(]本編[：:]\s*\d+\s*分[）\)]", line) and i > 0:
             prev = lines[i - 1]
-            if re.match(r"^(R15\+|R18\+|PG12|G)$", prev) and i > 1:
-                prev = lines[i - 2]
-            current_title = prev
-            pending_start = None
+            # 英語サブタイトル等が付いている場合は1つ上の行の日本語タイトルを優先
+            if i >= 2 and lines[i - 2] not in ["NEW", "LAST", "バリアフリー", "特別興行", "Next", "Previous"] and not re.match(r"^\d{1,2}/\d{1,2}", lines[i - 2]):
+                # 2つ上が作品タイトル本体かチェック（直前がバッジでなければ2つ上がタイトル）
+                if lines[i - 2] in prev or len(lines[i - 2]) >= 2:
+                    # 実際のページ構造では「タイトル」→「バッジ(任意)」→「タイトル+英語名 (本編：XX分)」の順
+                    candidate = lines[i - 2]
+                    if candidate in ["NEW", "LAST", "バリアフリー", "特別興行"] and i >= 3:
+                        candidate = lines[i - 3]
+                    if candidate not in ["Next", "Previous", "作品詳細", "×販売終了", "◎余裕あり"] and not re.match(r"^\d{1,2}:\d{2}", candidate):
+                        prev = candidate
+            # タイトル行に「（本編：XX分）」がくっついている場合の除去
+            current_title = re.sub(r"\s*[（\(]本編[：:]\s*\d+\s*分[）\)].*$", "", prev).strip()
+            current_screen = None
             continue
 
         if not current_title:
             continue
 
+        # 2. スクリーン名（MOVIXでは時間の「前」に出現する）
+        if re.match(r"^(シアター\d+|スクリーン\d+|IMAX.*|DOLBY.*|Dolby.*|3面.*|プラチナ.*|SMT.*)", line) and len(line) <= 25:
+            current_screen = line
+            continue
+
+        # 3. 上映時間（"8:20 ～11:00" のように1行にまとまっているケースと2行に分かれるケース両方に対応）
+        time_range_match = re.match(r"^(\d{1,2}:\d{2})\s*[~～〜-]\s*(\d{1,2}:\d{2})$", line)
+        if time_range_match and current_screen:
+            s_min = time_to_minutes(time_range_match.group(1))
+            e_min = time_to_minutes(time_range_match.group(2))
+            if e_min < s_min:
+                e_min += 24 * 60
+            showtimes.append({
+                "movieTitle": current_title,
+                "screen": current_screen,
+                "startMinutes": s_min,
+                "durationMinutes": e_min - s_min
+            })
+            current_screen = None
+            continue
+
         start_match = re.match(r"^(\d{1,2}:\d{2})$", line)
-        if start_match and i + 1 < len(lines):
+        if start_match and i + 1 < len(lines) and current_screen:
             end_match = re.match(r"^[~～〜-]\s*(\d{1,2}:\d{2})$", lines[i + 1])
             if end_match:
                 s_min = time_to_minutes(start_match.group(1))
                 e_min = time_to_minutes(end_match.group(1))
                 if e_min < s_min:
                     e_min += 24 * 60
-                pending_start = s_min
-                pending_duration = e_min - s_min
-                continue
-
-        if pending_start is not None and re.match(r"^(スクリーン\d+|シアター\d+|IMAX.*|ULTIRA.*|4DX.*|GRAN\s*THEATER.*|Dolby.*)", line):
-            showtimes.append({
-                "movieTitle": current_title,
-                "screen": line,
-                "startMinutes": pending_start,
-                "durationMinutes": pending_duration
-            })
-            pending_start = None
+                showtimes.append({
+                    "movieTitle": current_title,
+                    "screen": current_screen,
+                    "startMinutes": s_min,
+                    "durationMinutes": e_min - s_min
+                })
+                current_screen = None
 
     return showtimes
 
 def build_movix_url(slug):
-    return f"https://www.smt-cinema.com/site/{slug}/index.html"
+    return f"https://smt-cinema.com{slug}/day.html"
 
 def main():
     os.makedirs("data/movix", exist_ok=True)
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
-            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+            user_agent="Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1",
             locale="ja-JP"
         )
 
@@ -112,7 +135,7 @@ def main():
                         if (el.offsetParent === null) continue;
                         const t = (el.innerText || '').trim().replace(/\s+/g, '');
                         const m = t.match(/(\d{1,2})[\/月](\d{1,2})日?\([月火水木金土日]\)/);
-                        if (m && t.length <= 15) {
+                        if (m && t.length <= 25) {
                             const key = m[1] + '/' + m[2];
                             if (!seen.has(key)) {
                                 seen.add(key);
@@ -175,3 +198,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
