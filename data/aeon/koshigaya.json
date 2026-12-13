@@ -1,659 +1,1911 @@
 {
   "theater": "イオンシネマ 越谷レイクタウン",
   "area": "埼玉",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "dates": {
-    "2026-12-12": [
+    "2026-12-13": [
       {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "スクリーン4",
-        "startMinutes": 495,
-        "durationMinutes": 115
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 525,
+        "durationMinutes": 83
       },
       {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "スクリーン3",
-        "startMinutes": 1085,
-        "durationMinutes": 115
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 840,
+        "durationMinutes": 83
+      },
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 1285,
+        "durationMinutes": 83
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 600,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 640,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 755,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 910,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 980,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1065,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1095,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1220,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 510,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 860,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 1240,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 935,
+        "durationMinutes": 119
       },
       {
         "movieTitle": "もっともあぶない刑事",
-        "screen": "スクリーン8",
+        "screen": "通常上映",
         "startMinutes": 500,
-        "durationMinutes": 120
+        "durationMinutes": 104
       },
       {
-        "movieTitle": "吹替 4DX ビリーと魔法のはじまり",
-        "screen": "スクリーン1",
-        "startMinutes": 505,
-        "durationMinutes": 125
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 650,
+        "durationMinutes": 104
       },
       {
-        "movieTitle": "吹替 4DX ビリーと魔法のはじまり",
-        "screen": "スクリーン1",
-        "startMinutes": 790,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "IMAX 劇場版 薬屋のひとりごと 亡妃の秘宝",
-        "screen": "IMAXレーザー",
-        "startMinutes": 510,
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 540,
         "durationMinutes": 135
       },
       {
-        "movieTitle": "IMAX 劇場版 薬屋のひとりごと 亡妃の秘宝",
-        "screen": "IMAXレーザー",
-        "startMinutes": 860,
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 870,
         "durationMinutes": 135
       },
       {
-        "movieTitle": "IMAX 劇場版 薬屋のひとりごと 亡妃の秘宝",
-        "screen": "IMAXレーザー",
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
         "startMinutes": 1240,
         "durationMinutes": 135
       },
       {
-        "movieTitle": "吹替 ラブル＆クルー IN シアター 2026",
-        "screen": "スクリーン9",
-        "startMinutes": 510,
-        "durationMinutes": 70
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "通常上映",
+        "startMinutes": 495,
+        "durationMinutes": 99
       },
       {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン3",
-        "startMinutes": 515,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン7",
-        "startMinutes": 535,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン4",
-        "startMinutes": 630,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン3",
-        "startMinutes": 705,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン7",
-        "startMinutes": 720,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン10",
-        "startMinutes": 795,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン4",
-        "startMinutes": 820,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン3",
-        "startMinutes": 895,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン7",
-        "startMinutes": 910,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン4",
-        "startMinutes": 1010,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン7",
-        "startMinutes": 1100,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン10",
-        "startMinutes": 1140,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン4",
-        "startMinutes": 1200,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン6",
-        "startMinutes": 1210,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "スクリーン3",
-        "startMinutes": 1225,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "薔薇の鎖",
-        "screen": "スクリーン10",
-        "startMinutes": 525,
-        "durationMinutes": 95
-      },
-      {
-        "movieTitle": "薔薇の鎖",
-        "screen": "スクリーン5",
-        "startMinutes": 840,
-        "durationMinutes": 95
-      },
-      {
-        "movieTitle": "薔薇の鎖",
-        "screen": "スクリーン7",
-        "startMinutes": 1285,
-        "durationMinutes": 95
-      },
-      {
-        "movieTitle": "劇場アニメーション「魔法使いの夜」",
-        "screen": "スクリーン5",
-        "startMinutes": 530,
-        "durationMinutes": 145
-      },
-      {
-        "movieTitle": "ゴジラ-0.0",
-        "screen": "スクリーン6",
-        "startMinutes": 540,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "ゴジラ-0.0",
-        "screen": "スクリーン6",
-        "startMinutes": 870,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-        "screen": "スクリーン9",
-        "startMinutes": 600,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-        "screen": "スクリーン10",
-        "startMinutes": 640,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-        "screen": "スクリーン9",
-        "startMinutes": 755,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-        "screen": "スクリーン9",
-        "startMinutes": 910,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-        "screen": "スクリーン10",
-        "startMinutes": 980,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-        "screen": "スクリーン9",
-        "startMinutes": 1065,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-        "screen": "スクリーン8",
-        "startMinutes": 1095,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-        "screen": "スクリーン9",
-        "startMinutes": 1220,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "スクリーン8",
-        "startMinutes": 640,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "スクリーン8",
-        "startMinutes": 945,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "4DX もっともあぶない刑事",
-        "screen": "スクリーン1",
-        "startMinutes": 650,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "IMAX VIVANT",
-        "screen": "IMAXレーザー",
-        "startMinutes": 670,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "IMAX VIVANT",
-        "screen": "IMAXレーザー",
-        "startMinutes": 1030,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "吹替 ビリーと魔法のはじまり",
-        "screen": "スクリーン5",
-        "startMinutes": 695,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "吹替 ビリーと魔法のはじまり",
-        "screen": "スクリーン5",
-        "startMinutes": 955,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "吹替 ビリーと魔法のはじまり",
-        "screen": "スクリーン5",
-        "startMinutes": 1235,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "スクリーン6",
-        "startMinutes": 710,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "スクリーン8",
-        "startMinutes": 790,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "4DX 『機動戦士ガンダム 閃光のハサウェイ キルケーの魔女』リテイク版",
-        "screen": "スクリーン1",
-        "startMinutes": 935,
-        "durationMinutes": 120
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "通常上映",
+        "startMinutes": 1085,
+        "durationMinutes": 99
       },
       {
         "movieTitle": "汝、星のごとく",
-        "screen": "スクリーン6",
+        "screen": "通常上映",
         "startMinutes": 1040,
-        "durationMinutes": 150
+        "durationMinutes": 135
       },
       {
-        "movieTitle": "4DX 劇場アニメーション「魔法使いの夜」",
-        "screen": "スクリーン1",
+        "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+        "screen": "通常上映",
+        "startMinutes": 1250,
+        "durationMinutes": 100
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 515,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 535,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 630,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 705,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 720,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 795,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 820,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 895,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 910,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1010,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1100,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1140,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1200,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1225,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "IMAX",
+        "startMinutes": 670,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "IMAX",
+        "startMinutes": 1030,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 530,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
         "startMinutes": 1075,
-        "durationMinutes": 145
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 640,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 945,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "通常上映",
+        "startMinutes": 790,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "通常上映",
+        "startMinutes": 710,
+        "durationMinutes": 124
       },
       {
         "movieTitle": "呪いのスマホ",
-        "screen": "スクリーン5",
+        "screen": "通常上映",
         "startMinutes": 1100,
-        "durationMinutes": 115
+        "durationMinutes": 102
       },
       {
-        "movieTitle": "4DX ゴジラ-0.0",
-        "screen": "スクリーン1",
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 695,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 955,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 1235,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 505,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 790,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "三代目 J SOUL BROTHERS 15TH ANNIVERSARY STADIUM LIVE \"JSB FOREVER ONE\" THE MOVIE",
+        "screen": "通常上映",
+        "startMinutes": 1210,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
+        "startMinutes": 510,
+        "durationMinutes": 55
+      }
+    ],
+    "2026-12-14": [
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 560,
+        "durationMinutes": 83
+      },
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 840,
+        "durationMinutes": 83
+      },
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 1055,
+        "durationMinutes": 83
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 590,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 745,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 795,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 900,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1055,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1105,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1210,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 560,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 910,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 1255,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 1085,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 820,
+        "durationMinutes": 104
+      },
+      {
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 620,
+        "durationMinutes": 104
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 565,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 895,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 1225,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "通常上映",
+        "startMinutes": 705,
+        "durationMinutes": 99
+      },
+      {
+        "movieTitle": "汝、星のごとく",
+        "screen": "通常上映",
+        "startMinutes": 1070,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ワンダンス",
+        "screen": "通常上映",
+        "startMinutes": 735,
+        "durationMinutes": 126
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 580,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 610,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 660,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 795,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 845,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 870,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 995,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1035,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1170,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1200,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1225,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "IMAX",
+        "startMinutes": 720,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "IMAX",
+        "startMinutes": 1065,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
+        "screen": "字幕",
+        "startMinutes": 1260,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
         "startMinutes": 1240,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 920,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 555,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 955,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "楽園追放　心のレゾナンス",
+        "screen": "通常上映",
+        "startMinutes": 1245,
+        "durationMinutes": 128
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "通常上映",
+        "startMinutes": 950,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "通常上映",
+        "startMinutes": 710,
+        "durationMinutes": 124
+      },
+      {
+        "movieTitle": "GROTESQQQUE グロテスク",
+        "screen": "通常上映",
+        "startMinutes": 575,
+        "durationMinutes": 104
+      },
+      {
+        "movieTitle": "呪いのスマホ",
+        "screen": "通常上映",
+        "startMinutes": 1110,
+        "durationMinutes": 102
+      },
+      {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "通常上映",
+        "startMinutes": 1105,
+        "durationMinutes": 118
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 675,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 960,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 1255,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 775,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
+        "startMinutes": 570,
+        "durationMinutes": 55
+      }
+    ],
+    "2026-12-15": [
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 580,
+        "durationMinutes": 83
+      },
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 840,
+        "durationMinutes": 83
+      },
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 1260,
+        "durationMinutes": 83
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 590,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 745,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 795,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 900,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1055,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1105,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1210,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 560,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 910,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 1255,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 1085,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 780,
+        "durationMinutes": 104
+      },
+      {
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 620,
+        "durationMinutes": 104
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 565,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 895,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 1225,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "通常上映",
+        "startMinutes": 705,
+        "durationMinutes": 99
+      },
+      {
+        "movieTitle": "汝、星のごとく",
+        "screen": "通常上映",
+        "startMinutes": 1070,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ワンダンス",
+        "screen": "通常上映",
+        "startMinutes": 735,
+        "durationMinutes": 126
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 580,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 610,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 685,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 795,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 845,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 875,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 995,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1035,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1200,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1210,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1225,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "IMAX",
+        "startMinutes": 720,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "IMAX",
+        "startMinutes": 1065,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
+        "screen": "字幕",
+        "startMinutes": 1260,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 1240,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 920,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 555,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 955,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "楽園追放　心のレゾナンス",
+        "screen": "通常上映",
+        "startMinutes": 1245,
+        "durationMinutes": 128
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "通常上映",
+        "startMinutes": 950,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "通常上映",
+        "startMinutes": 1060,
+        "durationMinutes": 124
+      },
+      {
+        "movieTitle": "呪いのスマホ",
+        "screen": "通常上映",
+        "startMinutes": 1110,
+        "durationMinutes": 102
+      },
+      {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "通常上映",
+        "startMinutes": 695,
+        "durationMinutes": 118
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 635,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 920,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 1065,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 775,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
+        "startMinutes": 595,
+        "durationMinutes": 55
+      }
+    ],
+    "2026-12-16": [
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 560,
+        "durationMinutes": 83
+      },
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 840,
+        "durationMinutes": 83
+      },
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 1055,
+        "durationMinutes": 83
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 590,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 745,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 795,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 900,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1055,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1105,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1210,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 560,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 910,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 1255,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 1085,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 820,
+        "durationMinutes": 104
+      },
+      {
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 620,
+        "durationMinutes": 104
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 565,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 895,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 1225,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "通常上映",
+        "startMinutes": 705,
+        "durationMinutes": 99
+      },
+      {
+        "movieTitle": "汝、星のごとく",
+        "screen": "通常上映",
+        "startMinutes": 1070,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ワンダンス",
+        "screen": "通常上映",
+        "startMinutes": 735,
+        "durationMinutes": 126
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 580,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 610,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 660,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 795,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 845,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 995,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1035,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1170,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1200,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1225,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "IMAX",
+        "startMinutes": 720,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "IMAX",
+        "startMinutes": 1065,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
+        "screen": "字幕",
+        "startMinutes": 1260,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 1240,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 920,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 555,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 955,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "楽園追放　心のレゾナンス",
+        "screen": "通常上映",
+        "startMinutes": 1245,
+        "durationMinutes": 128
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "通常上映",
+        "startMinutes": 950,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "通常上映",
+        "startMinutes": 710,
+        "durationMinutes": 124
+      },
+      {
+        "movieTitle": "GROTESQQQUE グロテスク",
+        "screen": "通常上映",
+        "startMinutes": 575,
+        "durationMinutes": 104
+      },
+      {
+        "movieTitle": "呪いのスマホ",
+        "screen": "通常上映",
+        "startMinutes": 1110,
+        "durationMinutes": 102
+      },
+      {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "通常上映",
+        "startMinutes": 1105,
+        "durationMinutes": 118
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 675,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 960,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 1255,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 775,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "三代目 J SOUL BROTHERS 15TH ANNIVERSARY STADIUM LIVE \"JSB FOREVER ONE\" THE MOVIE",
+        "screen": "通常上映",
+        "startMinutes": 870,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
+        "startMinutes": 570,
+        "durationMinutes": 55
+      }
+    ],
+    "2026-12-17": [
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 560,
+        "durationMinutes": 83
+      },
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 840,
+        "durationMinutes": 83
+      },
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 1055,
+        "durationMinutes": 83
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 590,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 745,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 795,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 900,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1055,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1105,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1210,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 560,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 910,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 1255,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "IMAX",
+        "startMinutes": 1085,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 820,
+        "durationMinutes": 104
+      },
+      {
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 620,
+        "durationMinutes": 104
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 565,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 895,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 1225,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "通常上映",
+        "startMinutes": 705,
+        "durationMinutes": 99
+      },
+      {
+        "movieTitle": "汝、星のごとく",
+        "screen": "通常上映",
+        "startMinutes": 1070,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ワンダンス",
+        "screen": "通常上映",
+        "startMinutes": 735,
+        "durationMinutes": 126
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 580,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 610,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 660,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 795,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 845,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 870,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 995,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1035,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1170,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1200,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1225,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "IMAX",
+        "startMinutes": 720,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "IMAX",
+        "startMinutes": 1065,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
+        "screen": "字幕",
+        "startMinutes": 1260,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 1240,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 920,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 555,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 955,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "楽園追放　心のレゾナンス",
+        "screen": "通常上映",
+        "startMinutes": 1245,
+        "durationMinutes": 128
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "通常上映",
+        "startMinutes": 950,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "通常上映",
+        "startMinutes": 710,
+        "durationMinutes": 124
+      },
+      {
+        "movieTitle": "GROTESQQQUE グロテスク",
+        "screen": "通常上映",
+        "startMinutes": 575,
+        "durationMinutes": 104
+      },
+      {
+        "movieTitle": "呪いのスマホ",
+        "screen": "通常上映",
+        "startMinutes": 1110,
+        "durationMinutes": 102
+      },
+      {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "通常上映",
+        "startMinutes": 1105,
+        "durationMinutes": 118
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 675,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 960,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 1255,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 775,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
+        "startMinutes": 570,
+        "durationMinutes": 55
+      }
+    ],
+    "2026-12-18": [
+      {
+        "movieTitle": "アベンジャーズ　ドゥームズデイ",
+        "screen": "通常上映",
+        "startMinutes": 510,
         "durationMinutes": 150
       },
       {
-        "movieTitle": "『装甲騎兵ボトムズ 灰色の魔女』第1作",
-        "screen": "スクリーン8",
-        "startMinutes": 1250,
-        "durationMinutes": 115
+        "movieTitle": "アベンジャーズ　ドゥームズデイ",
+        "screen": "通常上映",
+        "startMinutes": 695,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "アベンジャーズ　ドゥームズデイ",
+        "screen": "通常上映",
+        "startMinutes": 1090,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "アベンジャーズ　ドゥームズデイ",
+        "screen": "通常上映",
+        "startMinutes": 1275,
+        "durationMinutes": 150
       }
     ]
   },
   "showtimes": [
     {
-      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-      "screen": "スクリーン4",
-      "startMinutes": 495,
-      "durationMinutes": 115
+      "movieTitle": "薔薇の鎖",
+      "screen": "通常上映",
+      "startMinutes": 525,
+      "durationMinutes": 83
     },
     {
-      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-      "screen": "スクリーン3",
-      "startMinutes": 1085,
-      "durationMinutes": 115
+      "movieTitle": "薔薇の鎖",
+      "screen": "通常上映",
+      "startMinutes": 840,
+      "durationMinutes": 83
+    },
+    {
+      "movieTitle": "薔薇の鎖",
+      "screen": "通常上映",
+      "startMinutes": 1285,
+      "durationMinutes": 83
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "通常上映",
+      "startMinutes": 600,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "通常上映",
+      "startMinutes": 640,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "通常上映",
+      "startMinutes": 755,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "通常上映",
+      "startMinutes": 910,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "通常上映",
+      "startMinutes": 980,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "通常上映",
+      "startMinutes": 1065,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "通常上映",
+      "startMinutes": 1095,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "通常上映",
+      "startMinutes": 1220,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "IMAX",
+      "startMinutes": 510,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "IMAX",
+      "startMinutes": 860,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "IMAX",
+      "startMinutes": 1240,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "IMAX",
+      "startMinutes": 935,
+      "durationMinutes": 119
     },
     {
       "movieTitle": "もっともあぶない刑事",
-      "screen": "スクリーン8",
+      "screen": "通常上映",
       "startMinutes": 500,
-      "durationMinutes": 120
+      "durationMinutes": 104
     },
     {
-      "movieTitle": "吹替 4DX ビリーと魔法のはじまり",
-      "screen": "スクリーン1",
-      "startMinutes": 505,
-      "durationMinutes": 125
+      "movieTitle": "もっともあぶない刑事",
+      "screen": "通常上映",
+      "startMinutes": 650,
+      "durationMinutes": 104
     },
     {
-      "movieTitle": "吹替 4DX ビリーと魔法のはじまり",
-      "screen": "スクリーン1",
-      "startMinutes": 790,
-      "durationMinutes": 125
-    },
-    {
-      "movieTitle": "IMAX 劇場版 薬屋のひとりごと 亡妃の秘宝",
-      "screen": "IMAXレーザー",
-      "startMinutes": 510,
+      "movieTitle": "ゴジラ－0.0",
+      "screen": "通常上映",
+      "startMinutes": 540,
       "durationMinutes": 135
     },
     {
-      "movieTitle": "IMAX 劇場版 薬屋のひとりごと 亡妃の秘宝",
-      "screen": "IMAXレーザー",
-      "startMinutes": 860,
+      "movieTitle": "ゴジラ－0.0",
+      "screen": "通常上映",
+      "startMinutes": 870,
       "durationMinutes": 135
     },
     {
-      "movieTitle": "IMAX 劇場版 薬屋のひとりごと 亡妃の秘宝",
-      "screen": "IMAXレーザー",
+      "movieTitle": "ゴジラ－0.0",
+      "screen": "通常上映",
       "startMinutes": 1240,
       "durationMinutes": 135
     },
     {
-      "movieTitle": "吹替 ラブル＆クルー IN シアター 2026",
-      "screen": "スクリーン9",
-      "startMinutes": 510,
-      "durationMinutes": 70
+      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+      "screen": "通常上映",
+      "startMinutes": 495,
+      "durationMinutes": 99
     },
     {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン3",
-      "startMinutes": 515,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン7",
-      "startMinutes": 535,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン4",
-      "startMinutes": 630,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン3",
-      "startMinutes": 705,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン7",
-      "startMinutes": 720,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン10",
-      "startMinutes": 795,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン4",
-      "startMinutes": 820,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン3",
-      "startMinutes": 895,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン7",
-      "startMinutes": 910,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン4",
-      "startMinutes": 1010,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン7",
-      "startMinutes": 1100,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン10",
-      "startMinutes": 1140,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン4",
-      "startMinutes": 1200,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン6",
-      "startMinutes": 1210,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "スクリーン3",
-      "startMinutes": 1225,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "薔薇の鎖",
-      "screen": "スクリーン10",
-      "startMinutes": 525,
-      "durationMinutes": 95
-    },
-    {
-      "movieTitle": "薔薇の鎖",
-      "screen": "スクリーン5",
-      "startMinutes": 840,
-      "durationMinutes": 95
-    },
-    {
-      "movieTitle": "薔薇の鎖",
-      "screen": "スクリーン7",
-      "startMinutes": 1285,
-      "durationMinutes": 95
-    },
-    {
-      "movieTitle": "劇場アニメーション「魔法使いの夜」",
-      "screen": "スクリーン5",
-      "startMinutes": 530,
-      "durationMinutes": 145
-    },
-    {
-      "movieTitle": "ゴジラ-0.0",
-      "screen": "スクリーン6",
-      "startMinutes": 540,
-      "durationMinutes": 150
-    },
-    {
-      "movieTitle": "ゴジラ-0.0",
-      "screen": "スクリーン6",
-      "startMinutes": 870,
-      "durationMinutes": 150
-    },
-    {
-      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-      "screen": "スクリーン9",
-      "startMinutes": 600,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-      "screen": "スクリーン10",
-      "startMinutes": 640,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-      "screen": "スクリーン9",
-      "startMinutes": 755,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-      "screen": "スクリーン9",
-      "startMinutes": 910,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-      "screen": "スクリーン10",
-      "startMinutes": 980,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-      "screen": "スクリーン9",
-      "startMinutes": 1065,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-      "screen": "スクリーン8",
-      "startMinutes": 1095,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-      "screen": "スクリーン9",
-      "startMinutes": 1220,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "お姉ちゃんの翠くん",
-      "screen": "スクリーン8",
-      "startMinutes": 640,
-      "durationMinutes": 130
-    },
-    {
-      "movieTitle": "お姉ちゃんの翠くん",
-      "screen": "スクリーン8",
-      "startMinutes": 945,
-      "durationMinutes": 130
-    },
-    {
-      "movieTitle": "4DX もっともあぶない刑事",
-      "screen": "スクリーン1",
-      "startMinutes": 650,
-      "durationMinutes": 120
-    },
-    {
-      "movieTitle": "IMAX VIVANT",
-      "screen": "IMAXレーザー",
-      "startMinutes": 670,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "IMAX VIVANT",
-      "screen": "IMAXレーザー",
-      "startMinutes": 1030,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "吹替 ビリーと魔法のはじまり",
-      "screen": "スクリーン5",
-      "startMinutes": 695,
-      "durationMinutes": 125
-    },
-    {
-      "movieTitle": "吹替 ビリーと魔法のはじまり",
-      "screen": "スクリーン5",
-      "startMinutes": 955,
-      "durationMinutes": 125
-    },
-    {
-      "movieTitle": "吹替 ビリーと魔法のはじまり",
-      "screen": "スクリーン5",
-      "startMinutes": 1235,
-      "durationMinutes": 125
-    },
-    {
-      "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-      "screen": "スクリーン6",
-      "startMinutes": 710,
-      "durationMinutes": 140
-    },
-    {
-      "movieTitle": "君の話",
-      "screen": "スクリーン8",
-      "startMinutes": 790,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "4DX 『機動戦士ガンダム 閃光のハサウェイ キルケーの魔女』リテイク版",
-      "screen": "スクリーン1",
-      "startMinutes": 935,
-      "durationMinutes": 120
+      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+      "screen": "通常上映",
+      "startMinutes": 1085,
+      "durationMinutes": 99
     },
     {
       "movieTitle": "汝、星のごとく",
-      "screen": "スクリーン6",
+      "screen": "通常上映",
       "startMinutes": 1040,
-      "durationMinutes": 150
+      "durationMinutes": 135
     },
     {
-      "movieTitle": "4DX 劇場アニメーション「魔法使いの夜」",
-      "screen": "スクリーン1",
+      "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+      "screen": "通常上映",
+      "startMinutes": 1250,
+      "durationMinutes": 100
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 515,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 535,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 630,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 705,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 720,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 795,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 820,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 895,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 910,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 1010,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 1100,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 1140,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 1200,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 1225,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "IMAX",
+      "startMinutes": 670,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "IMAX",
+      "startMinutes": 1030,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "魔法使いの夜",
+      "screen": "通常上映",
+      "startMinutes": 530,
+      "durationMinutes": 130
+    },
+    {
+      "movieTitle": "魔法使いの夜",
+      "screen": "通常上映",
       "startMinutes": 1075,
-      "durationMinutes": 145
+      "durationMinutes": 130
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "通常上映",
+      "startMinutes": 640,
+      "durationMinutes": 114
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "通常上映",
+      "startMinutes": 945,
+      "durationMinutes": 114
+    },
+    {
+      "movieTitle": "君の話",
+      "screen": "通常上映",
+      "startMinutes": 790,
+      "durationMinutes": 120
+    },
+    {
+      "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+      "screen": "通常上映",
+      "startMinutes": 710,
+      "durationMinutes": 124
     },
     {
       "movieTitle": "呪いのスマホ",
-      "screen": "スクリーン5",
+      "screen": "通常上映",
       "startMinutes": 1100,
-      "durationMinutes": 115
+      "durationMinutes": 102
     },
     {
-      "movieTitle": "4DX ゴジラ-0.0",
-      "screen": "スクリーン1",
-      "startMinutes": 1240,
-      "durationMinutes": 150
+      "movieTitle": "ビリーと魔法のはじまり",
+      "screen": "吹替",
+      "startMinutes": 695,
+      "durationMinutes": 101
     },
     {
-      "movieTitle": "『装甲騎兵ボトムズ 灰色の魔女』第1作",
-      "screen": "スクリーン8",
-      "startMinutes": 1250,
-      "durationMinutes": 115
+      "movieTitle": "ビリーと魔法のはじまり",
+      "screen": "吹替",
+      "startMinutes": 955,
+      "durationMinutes": 101
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり",
+      "screen": "吹替",
+      "startMinutes": 1235,
+      "durationMinutes": 101
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり",
+      "screen": "吹替",
+      "startMinutes": 505,
+      "durationMinutes": 101
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり",
+      "screen": "吹替",
+      "startMinutes": 790,
+      "durationMinutes": 101
+    },
+    {
+      "movieTitle": "三代目 J SOUL BROTHERS 15TH ANNIVERSARY STADIUM LIVE \"JSB FOREVER ONE\" THE MOVIE",
+      "screen": "通常上映",
+      "startMinutes": 1210,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "ラブル＆クルー IN シアター 2026",
+      "screen": "吹替",
+      "startMinutes": 510,
+      "durationMinutes": 55
     }
   ]
 }
