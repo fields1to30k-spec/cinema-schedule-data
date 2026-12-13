@@ -106,7 +106,7 @@ def main():
         )
 
         for th in AEON_THEATERS:
-            url = th["url"]
+            url = "https://eiga.com" + th["path"]
             print(f"Fetching {th['name']} ({url})...", flush=True)
             page = context.new_page()
             page.route("**/*", lambda route: route.abort()
