@@ -16,8 +16,9 @@ UNITED_THEATERS = [
     # 東京都
     {"url": "https://eiga.com/theater/13/130601/3070/", "id": "toyosu", "name": "ユナイテッド・シネマ 豊洲", "area": "東京"},
     {"url": "https://eiga.com/theater/13/130601/3071/", "id": "odaiba", "name": "ユナイテッド・シネマ アクアシティお台場", "area": "東京"},
-    {"url": "https://eiga.com/theater/13/130502/3072/", "id": "toshimaen", "name": "ユナイテッド・シネマ としまえん", "area": "東京"},
-    {"url": "https://eiga.com/theater/13/130302/3047/", "id": "ebisu", "name": "YEBISU GARDEN CINEMA", "area": "東京"},
+    {"url": "https://" + "eiga.com" + "/theater/13/130602/3057/", "id": "toshimaen", "name": "ユナイテッド・シネマ としまえん", "area": "東京"},
+    {"url": "https://" + "eiga.com" + "/theater/13/130608/3261/", "id": "ebisu", "name": "YEBISU GARDEN CINEMA", "area": "東京"},
+
     # 神奈川県
     {"url": "https://eiga.com/theater/14/140101/3115/", "id": "minatomirai", "name": "ローソン・ユナイテッドシネマ STYLE-S みなとみらい", "area": "神奈川"},
     {"url": "https://eiga.com/theater/14/140302/3301/", "id": "hiratsuka", "name": "シネプレックス平塚", "area": "神奈川"},
