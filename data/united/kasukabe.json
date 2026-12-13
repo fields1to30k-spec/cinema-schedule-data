@@ -3,74 +3,6 @@
   "area": "埼玉",
   "updated_at": "2026-12-13",
   "dates": {
-    "2026-12-13": [
-      {
-        "movieTitle": "風林火山",
-        "screen": "字幕",
-        "startMinutes": 600,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "ファーザー マザー シスター ブラザー",
-        "screen": "字幕",
-        "startMinutes": 1230,
-        "durationMinutes": 111
-      },
-      {
-        "movieTitle": "すべて真夜中の恋人たち",
-        "screen": "通常上映",
-        "startMinutes": 1165,
-        "durationMinutes": 139
-      },
-      {
-        "movieTitle": "世界で最後の愛しい娘！",
-        "screen": "字幕",
-        "startMinutes": 750,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "NAZA ナザ",
-        "screen": "字幕",
-        "startMinutes": 620,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "ブルネロ　静かなる先見者",
-        "screen": "字幕",
-        "startMinutes": 1010,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "アイアン・メイデン　バーニング・アンビション",
-        "screen": "字幕",
-        "startMinutes": 960,
-        "durationMinutes": 106
-      },
-      {
-        "movieTitle": "嘘もまことも",
-        "screen": "通常上映",
-        "startMinutes": 1095,
-        "durationMinutes": 104
-      },
-      {
-        "movieTitle": "さよなら、私のロシア",
-        "screen": "字幕",
-        "startMinutes": 725,
-        "durationMinutes": 90
-      },
-      {
-        "movieTitle": "マルセル＆ムッシュ・パニョル",
-        "screen": "字幕",
-        "startMinutes": 890,
-        "durationMinutes": 91
-      },
-      {
-        "movieTitle": "零下五十度の抑留者",
-        "screen": "字幕",
-        "startMinutes": 840,
-        "durationMinutes": 85
-      }
-    ],
     "2026-12-14": [
       {
         "movieTitle": "風林火山",
@@ -404,15 +336,41 @@
         "startMinutes": 740,
         "durationMinutes": 91
       }
+    ],
+    "2026-12-13": [
+      {
+        "movieTitle": "ファーザー マザー シスター ブラザー",
+        "screen": "字幕",
+        "startMinutes": 1230,
+        "durationMinutes": 111
+      },
+      {
+        "movieTitle": "すべて真夜中の恋人たち",
+        "screen": "通常上映",
+        "startMinutes": 1165,
+        "durationMinutes": 139
+      },
+      {
+        "movieTitle": "ブルネロ　静かなる先見者",
+        "screen": "字幕",
+        "startMinutes": 1010,
+        "durationMinutes": 127
+      },
+      {
+        "movieTitle": "アイアン・メイデン　バーニング・アンビション",
+        "screen": "字幕",
+        "startMinutes": 960,
+        "durationMinutes": 106
+      },
+      {
+        "movieTitle": "嘘もまことも",
+        "screen": "通常上映",
+        "startMinutes": 1095,
+        "durationMinutes": 104
+      }
     ]
   },
   "showtimes": [
-    {
-      "movieTitle": "風林火山",
-      "screen": "字幕",
-      "startMinutes": 600,
-      "durationMinutes": 125
-    },
     {
       "movieTitle": "ファーザー マザー シスター ブラザー",
       "screen": "字幕",
@@ -424,18 +382,6 @@
       "screen": "通常上映",
       "startMinutes": 1165,
       "durationMinutes": 139
-    },
-    {
-      "movieTitle": "世界で最後の愛しい娘！",
-      "screen": "字幕",
-      "startMinutes": 750,
-      "durationMinutes": 113
-    },
-    {
-      "movieTitle": "NAZA ナザ",
-      "screen": "字幕",
-      "startMinutes": 620,
-      "durationMinutes": 80
     },
     {
       "movieTitle": "ブルネロ　静かなる先見者",
@@ -454,24 +400,6 @@
       "screen": "通常上映",
       "startMinutes": 1095,
       "durationMinutes": 104
-    },
-    {
-      "movieTitle": "さよなら、私のロシア",
-      "screen": "字幕",
-      "startMinutes": 725,
-      "durationMinutes": 90
-    },
-    {
-      "movieTitle": "マルセル＆ムッシュ・パニョル",
-      "screen": "字幕",
-      "startMinutes": 890,
-      "durationMinutes": 91
-    },
-    {
-      "movieTitle": "零下五十度の抑留者",
-      "screen": "字幕",
-      "startMinutes": 840,
-      "durationMinutes": 85
     }
   ]
 }
