@@ -10,14 +10,18 @@ NOW_JST = datetime.now(JST)
 TODAY_STR = NOW_JST.strftime("%Y-%m-%d")
 
 TJOY_THEATERS = [
-    {"url": "https://eiga.com/theater/12/120102/3204/", "id": "soga", "name": "T・ジョイ蘇我", "area": "千葉"},
-    {"url": "https://eiga.com/theater/13/130401/3207/", "id": "shinjuku", "name": "新宿バルト9", "area": "東京"},
-    {"url": "https://eiga.com/theater/13/130302/3209/", "id": "shinagawa", "name": "T・ジョイ PRINCE 品川", "area": "東京"},
-    {"url": "https://eiga.com/theater/13/130503/3213/", "id": "oizumi", "name": "T・ジョイ SEIBU 大泉", "area": "東京"},
-    {"url": "https://eiga.com/theater/14/140101/3206/", "id": "yokohama", "name": "横浜ブルク13", "area": "神奈川"},
-    {"url": "https://eiga.com/theater/14/140102/3215/", "id": "totsuka", "name": "T・ジョイ横浜", "area": "神奈川"},
-    {"url": "https://eiga.com/theater/11/110101/3211/", "id": "saitama", "name": "こうのすシネマ", "area": "埼玉"},
-    {"url": "https://eiga.com/theater/11/110202/3216/", "id": "emi", "name": "T・ジョイ エミテラス所沢", "area": "埼玉"},
+    # 千葉県
+    {"path": "/theater/12/120102/3204/", "id": "soga", "name": "T・ジョイ蘇我", "area": "千葉"},
+    # 東京都
+    {"path": "/theater/13/130201/3016/", "id": "wald9", "name": "新宿バルト9", "area": "東京"},
+    {"path": "/theater/13/130703/3080/", "id": "shinagawa", "name": "T・ジョイ PRINCE 品川", "area": "東京"},
+    {"path": "/theater/13/130601/3074/", "id": "oizumi", "name": "T・ジョイ SEIBU 大泉", "area": "東京"},
+    # 神奈川県
+    {"path": "/theater/14/140102/3242/", "id": "burg13", "name": "横浜ブルク13", "area": "神奈川"},
+    {"path": "/theater/14/140105/3304/", "id": "yokohama", "name": "T・ジョイ横浜", "area": "神奈川"},
+    # 埼玉県
+    {"path": "/theater/11/110208/3254/", "id": "kounosu", "name": "こうのすシネマ", "area": "埼玉"},
+    {"path": "/theater/11/110313/3327/", "id": "tokorozawa", "name": "T・ジョイ エミテラス所沢", "area": "埼玉"},
 ]
 
 def resolve_date_str(month, day):
@@ -93,7 +97,7 @@ def main():
         )
 
         for th in TJOY_THEATERS:
-            url = th["url"]
+            url = "https://" + "eiga.com" + th["path"]
             print(f"Fetching {th['name']} ({url})...", flush=True)
             page = context.new_page()
             page.route("**/*", lambda route: route.abort()
