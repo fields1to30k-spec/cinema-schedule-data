@@ -1,111 +1,9 @@
 {
   "theater": "こうのすシネマ",
   "area": "埼玉",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "dates": {
-    "2026-12-13": [
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 540,
-        "durationMinutes": 91
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 960,
-        "durationMinutes": 91
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1235,
-        "durationMinutes": 91
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 555,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 655,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 710,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 810,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 865,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 950,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1015,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1080,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1230,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "羊の皮を着たケモノ",
-        "screen": "通常上映",
-        "startMinutes": 700,
-        "durationMinutes": 106
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 535,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 830,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 1145,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 540,
-        "durationMinutes": 99
-      },
+    "2026-12-14": [
       {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
@@ -163,112 +61,8 @@
       {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
-        "startMinutes": 1150,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
         "startMinutes": 1210,
         "durationMinutes": 148
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 535,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 990,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 810,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 1240,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "楽園追放　心のレゾナンス",
-        "screen": "通常上映",
-        "startMinutes": 1165,
-        "durationMinutes": 128
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "通常上映",
-        "startMinutes": 1100,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "通常上映",
-        "startMinutes": 950,
-        "durationMinutes": 124
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 545,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 680,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 815,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 1100,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ガス人間第一号",
-        "screen": "通常上映",
-        "startMinutes": 695,
-        "durationMinutes": 91
-      },
-      {
-        "movieTitle": "タコピーの原罪　ありがとう、また明日",
-        "screen": "通常上映",
-        "startMinutes": 970,
-        "durationMinutes": 153
-      }
-    ],
-    "2026-12-14": [
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 540,
-        "durationMinutes": 91
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 960,
-        "durationMinutes": 91
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1235,
-        "durationMinutes": 91
       },
       {
         "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
@@ -325,12 +119,6 @@
         "durationMinutes": 119
       },
       {
-        "movieTitle": "羊の皮を着たケモノ",
-        "screen": "通常上映",
-        "startMinutes": 700,
-        "durationMinutes": 106
-      },
-      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 535,
@@ -347,6 +135,72 @@
         "screen": "通常上映",
         "startMinutes": 1145,
         "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 545,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 680,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 815,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 1100,
+        "durationMinutes": 101
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 540,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 960,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1235,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 810,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 1240,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "通常上映",
+        "startMinutes": 1100,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "通常上映",
+        "startMinutes": 950,
+        "durationMinutes": 124
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -361,6 +215,44 @@
         "durationMinutes": 126
       },
       {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 535,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 990,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "羊の皮を着たケモノ",
+        "screen": "通常上映",
+        "startMinutes": 700,
+        "durationMinutes": 106
+      },
+      {
+        "movieTitle": "タコピーの原罪　ありがとう、また明日",
+        "screen": "通常上映",
+        "startMinutes": 970,
+        "durationMinutes": 153
+      },
+      {
+        "movieTitle": "楽園追放　心のレゾナンス",
+        "screen": "通常上映",
+        "startMinutes": 1165,
+        "durationMinutes": 128
+      },
+      {
+        "movieTitle": "ガス人間第一号",
+        "screen": "通常上映",
+        "startMinutes": 695,
+        "durationMinutes": 91
+      }
+    ],
+    "2026-12-15": [
+      {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
         "startMinutes": 545,
@@ -376,12 +268,6 @@
         "movieTitle": "VIVANT",
         "screen": "通常上映",
         "startMinutes": 670,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 725,
         "durationMinutes": 148
       },
       {
@@ -419,104 +305,6 @@
         "screen": "通常上映",
         "startMinutes": 1210,
         "durationMinutes": 148
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 535,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 990,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 810,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 1240,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "楽園追放　心のレゾナンス",
-        "screen": "通常上映",
-        "startMinutes": 1165,
-        "durationMinutes": 128
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "通常上映",
-        "startMinutes": 1100,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "通常上映",
-        "startMinutes": 950,
-        "durationMinutes": 124
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 545,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 680,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 815,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 1100,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ガス人間第一号",
-        "screen": "通常上映",
-        "startMinutes": 695,
-        "durationMinutes": 91
-      },
-      {
-        "movieTitle": "タコピーの原罪　ありがとう、また明日",
-        "screen": "通常上映",
-        "startMinutes": 970,
-        "durationMinutes": 153
-      }
-    ],
-    "2026-12-15": [
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 540,
-        "durationMinutes": 91
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 935,
-        "durationMinutes": 91
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1235,
-        "durationMinutes": 91
       },
       {
         "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
@@ -567,18 +355,6 @@
         "durationMinutes": 119
       },
       {
-        "movieTitle": "羊の皮を着たケモノ",
-        "screen": "通常上映",
-        "startMinutes": 670,
-        "durationMinutes": 106
-      },
-      {
-        "movieTitle": "羊の皮を着たケモノ",
-        "screen": "通常上映",
-        "startMinutes": 950,
-        "durationMinutes": 106
-      },
-      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 535,
@@ -597,82 +373,46 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 540,
-        "durationMinutes": 99
-      },
-      {
-        "movieTitle": "ワンダンス",
-        "screen": "通常上映",
-        "startMinutes": 1145,
-        "durationMinutes": 126
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
         "startMinutes": 545,
-        "durationMinutes": 148
+        "durationMinutes": 101
       },
       {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 600,
-        "durationMinutes": 148
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 680,
+        "durationMinutes": 101
       },
       {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 670,
-        "durationMinutes": 148
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 815,
+        "durationMinutes": 101
       },
       {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 790,
-        "durationMinutes": 148
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 1100,
+        "durationMinutes": 101
       },
       {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 850,
-        "durationMinutes": 148
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 540,
+        "durationMinutes": 91
       },
       {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 910,
-        "durationMinutes": 148
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 935,
+        "durationMinutes": 91
       },
       {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1030,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1090,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1210,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 750,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 990,
-        "durationMinutes": 130
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1235,
+        "durationMinutes": 91
       },
       {
         "movieTitle": "お姉ちゃんの翠くん",
@@ -687,12 +427,6 @@
         "durationMinutes": 114
       },
       {
-        "movieTitle": "楽園追放　心のレゾナンス",
-        "screen": "通常上映",
-        "startMinutes": 1165,
-        "durationMinutes": 128
-      },
-      {
         "movieTitle": "君の話",
         "screen": "通常上映",
         "startMinutes": 655,
@@ -705,60 +439,108 @@
         "durationMinutes": 124
       },
       {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 545,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 680,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 815,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 1100,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ガス人間第一号",
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "通常上映",
-        "startMinutes": 695,
-        "durationMinutes": 91
+        "startMinutes": 540,
+        "durationMinutes": 99
+      },
+      {
+        "movieTitle": "ワンダンス",
+        "screen": "通常上映",
+        "startMinutes": 1145,
+        "durationMinutes": 126
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 750,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 990,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "羊の皮を着たケモノ",
+        "screen": "通常上映",
+        "startMinutes": 670,
+        "durationMinutes": 106
+      },
+      {
+        "movieTitle": "羊の皮を着たケモノ",
+        "screen": "通常上映",
+        "startMinutes": 950,
+        "durationMinutes": 106
       },
       {
         "movieTitle": "タコピーの原罪　ありがとう、また明日",
         "screen": "通常上映",
         "startMinutes": 970,
         "durationMinutes": 153
+      },
+      {
+        "movieTitle": "楽園追放　心のレゾナンス",
+        "screen": "通常上映",
+        "startMinutes": 1165,
+        "durationMinutes": 128
+      },
+      {
+        "movieTitle": "ガス人間第一号",
+        "screen": "通常上映",
+        "startMinutes": 695,
+        "durationMinutes": 91
       }
     ],
     "2026-12-16": [
       {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 540,
-        "durationMinutes": 91
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 545,
+        "durationMinutes": 148
       },
       {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 960,
-        "durationMinutes": 91
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 600,
+        "durationMinutes": 148
       },
       {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1235,
-        "durationMinutes": 91
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 670,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 790,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 910,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1030,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1090,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1210,
+        "durationMinutes": 148
       },
       {
         "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
@@ -809,12 +591,6 @@
         "durationMinutes": 119
       },
       {
-        "movieTitle": "羊の皮を着たケモノ",
-        "screen": "通常上映",
-        "startMinutes": 1010,
-        "durationMinutes": 106
-      },
-      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 535,
@@ -831,108 +607,6 @@
         "screen": "通常上映",
         "startMinutes": 1145,
         "durationMinutes": 135
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 540,
-        "durationMinutes": 99
-      },
-      {
-        "movieTitle": "ワンダンス",
-        "screen": "通常上映",
-        "startMinutes": 1145,
-        "durationMinutes": 126
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 545,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 600,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 670,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 790,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 910,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1030,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1090,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1210,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 750,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 990,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 655,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "楽園追放　心のレゾナンス",
-        "screen": "通常上映",
-        "startMinutes": 1165,
-        "durationMinutes": 128
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "通常上映",
-        "startMinutes": 540,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "通常上映",
-        "startMinutes": 850,
-        "durationMinutes": 124
       },
       {
         "movieTitle": "ビリーと魔法のはじまり",
@@ -959,10 +633,76 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "ガス人間第一号",
-        "screen": "通常上映",
-        "startMinutes": 695,
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 540,
         "durationMinutes": 91
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 960,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1235,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 655,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 1140,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "通常上映",
+        "startMinutes": 540,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "通常上映",
+        "startMinutes": 850,
+        "durationMinutes": 124
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "通常上映",
+        "startMinutes": 540,
+        "durationMinutes": 99
+      },
+      {
+        "movieTitle": "ワンダンス",
+        "screen": "通常上映",
+        "startMinutes": 1145,
+        "durationMinutes": 126
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 750,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 990,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "羊の皮を着たケモノ",
+        "screen": "通常上映",
+        "startMinutes": 1010,
+        "durationMinutes": 106
       },
       {
         "movieTitle": "タコピーの原罪　ありがとう、また明日",
@@ -971,30 +711,72 @@
         "durationMinutes": 153
       },
       {
-        "movieTitle": "タコピーの原罪　ありがとう、また明日",
+        "movieTitle": "楽園追放　心のレゾナンス",
+        "screen": "通常上映",
+        "startMinutes": 1165,
+        "durationMinutes": 128
+      },
+      {
+        "movieTitle": "ガス人間第一号",
+        "screen": "通常上映",
+        "startMinutes": 695,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "ガス人間第一号",
         "screen": "通常上映",
         "startMinutes": 720,
-        "durationMinutes": 153
+        "durationMinutes": 91
       }
     ],
     "2026-12-17": [
       {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 540,
-        "durationMinutes": 91
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 545,
+        "durationMinutes": 148
       },
       {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 960,
-        "durationMinutes": 91
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 600,
+        "durationMinutes": 148
       },
       {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1235,
-        "durationMinutes": 91
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 670,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 790,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 910,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1030,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1090,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1210,
+        "durationMinutes": 148
       },
       {
         "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
@@ -1045,12 +827,6 @@
         "durationMinutes": 119
       },
       {
-        "movieTitle": "羊の皮を着たケモノ",
-        "screen": "通常上映",
-        "startMinutes": 1010,
-        "durationMinutes": 106
-      },
-      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 535,
@@ -1067,108 +843,6 @@
         "screen": "通常上映",
         "startMinutes": 1145,
         "durationMinutes": 135
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 540,
-        "durationMinutes": 99
-      },
-      {
-        "movieTitle": "ワンダンス",
-        "screen": "通常上映",
-        "startMinutes": 1145,
-        "durationMinutes": 126
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 545,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 600,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 670,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 790,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 910,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1030,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1090,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1210,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 750,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 990,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 655,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "楽園追放　心のレゾナンス",
-        "screen": "通常上映",
-        "startMinutes": 1165,
-        "durationMinutes": 128
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "通常上映",
-        "startMinutes": 540,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "通常上映",
-        "startMinutes": 850,
-        "durationMinutes": 124
       },
       {
         "movieTitle": "ビリーと魔法のはじまり",
@@ -1195,10 +869,76 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "ガス人間第一号",
-        "screen": "通常上映",
-        "startMinutes": 695,
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 540,
         "durationMinutes": 91
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 960,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1235,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 655,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 1140,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "通常上映",
+        "startMinutes": 540,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "通常上映",
+        "startMinutes": 850,
+        "durationMinutes": 124
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "通常上映",
+        "startMinutes": 540,
+        "durationMinutes": 99
+      },
+      {
+        "movieTitle": "ワンダンス",
+        "screen": "通常上映",
+        "startMinutes": 1145,
+        "durationMinutes": 126
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 750,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "通常上映",
+        "startMinutes": 990,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "羊の皮を着たケモノ",
+        "screen": "通常上映",
+        "startMinutes": 1010,
+        "durationMinutes": 106
       },
       {
         "movieTitle": "タコピーの原罪　ありがとう、また明日",
@@ -1207,116 +947,26 @@
         "durationMinutes": 153
       },
       {
-        "movieTitle": "タコピーの原罪　ありがとう、また明日",
+        "movieTitle": "楽園追放　心のレゾナンス",
+        "screen": "通常上映",
+        "startMinutes": 1165,
+        "durationMinutes": 128
+      },
+      {
+        "movieTitle": "ガス人間第一号",
+        "screen": "通常上映",
+        "startMinutes": 695,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "ガス人間第一号",
         "screen": "通常上映",
         "startMinutes": 720,
-        "durationMinutes": 153
+        "durationMinutes": 91
       }
     ]
   },
   "showtimes": [
-    {
-      "movieTitle": "NORMAL ノーマル",
-      "screen": "字幕",
-      "startMinutes": 540,
-      "durationMinutes": 91
-    },
-    {
-      "movieTitle": "NORMAL ノーマル",
-      "screen": "字幕",
-      "startMinutes": 960,
-      "durationMinutes": 91
-    },
-    {
-      "movieTitle": "NORMAL ノーマル",
-      "screen": "字幕",
-      "startMinutes": 1235,
-      "durationMinutes": 91
-    },
-    {
-      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "通常上映",
-      "startMinutes": 555,
-      "durationMinutes": 119
-    },
-    {
-      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "通常上映",
-      "startMinutes": 655,
-      "durationMinutes": 119
-    },
-    {
-      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "通常上映",
-      "startMinutes": 710,
-      "durationMinutes": 119
-    },
-    {
-      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "通常上映",
-      "startMinutes": 810,
-      "durationMinutes": 119
-    },
-    {
-      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "通常上映",
-      "startMinutes": 865,
-      "durationMinutes": 119
-    },
-    {
-      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "通常上映",
-      "startMinutes": 950,
-      "durationMinutes": 119
-    },
-    {
-      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "通常上映",
-      "startMinutes": 1015,
-      "durationMinutes": 119
-    },
-    {
-      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "通常上映",
-      "startMinutes": 1080,
-      "durationMinutes": 119
-    },
-    {
-      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "通常上映",
-      "startMinutes": 1230,
-      "durationMinutes": 119
-    },
-    {
-      "movieTitle": "羊の皮を着たケモノ",
-      "screen": "通常上映",
-      "startMinutes": 700,
-      "durationMinutes": 106
-    },
-    {
-      "movieTitle": "ゴジラ－0.0",
-      "screen": "通常上映",
-      "startMinutes": 535,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "ゴジラ－0.0",
-      "screen": "通常上映",
-      "startMinutes": 830,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "ゴジラ－0.0",
-      "screen": "通常上映",
-      "startMinutes": 1145,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-      "screen": "通常上映",
-      "startMinutes": 540,
-      "durationMinutes": 99
-    },
     {
       "movieTitle": "VIVANT",
       "screen": "通常上映",
@@ -1374,56 +1024,80 @@
     {
       "movieTitle": "VIVANT",
       "screen": "通常上映",
-      "startMinutes": 1150,
-      "durationMinutes": 148
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "通常上映",
       "startMinutes": 1210,
       "durationMinutes": 148
     },
     {
-      "movieTitle": "魔法使いの夜",
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "通常上映",
-      "startMinutes": 535,
-      "durationMinutes": 130
+      "startMinutes": 555,
+      "durationMinutes": 119
     },
     {
-      "movieTitle": "魔法使いの夜",
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "通常上映",
-      "startMinutes": 990,
-      "durationMinutes": 130
+      "startMinutes": 655,
+      "durationMinutes": 119
     },
     {
-      "movieTitle": "お姉ちゃんの翠くん",
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "通常上映",
+      "startMinutes": 710,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "通常上映",
       "startMinutes": 810,
-      "durationMinutes": 114
+      "durationMinutes": 119
     },
     {
-      "movieTitle": "お姉ちゃんの翠くん",
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "通常上映",
-      "startMinutes": 1240,
-      "durationMinutes": 114
+      "startMinutes": 865,
+      "durationMinutes": 119
     },
     {
-      "movieTitle": "楽園追放　心のレゾナンス",
-      "screen": "通常上映",
-      "startMinutes": 1165,
-      "durationMinutes": 128
-    },
-    {
-      "movieTitle": "君の話",
-      "screen": "通常上映",
-      "startMinutes": 1100,
-      "durationMinutes": 120
-    },
-    {
-      "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "通常上映",
       "startMinutes": 950,
-      "durationMinutes": 124
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "通常上映",
+      "startMinutes": 1015,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "通常上映",
+      "startMinutes": 1080,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+      "screen": "通常上映",
+      "startMinutes": 1230,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "ゴジラ－0.0",
+      "screen": "通常上映",
+      "startMinutes": 535,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "ゴジラ－0.0",
+      "screen": "通常上映",
+      "startMinutes": 830,
+      "durationMinutes": 135
+    },
+    {
+      "movieTitle": "ゴジラ－0.0",
+      "screen": "通常上映",
+      "startMinutes": 1145,
+      "durationMinutes": 135
     },
     {
       "movieTitle": "ビリーと魔法のはじまり",
@@ -1450,16 +1124,94 @@
       "durationMinutes": 101
     },
     {
-      "movieTitle": "ガス人間第一号",
-      "screen": "通常上映",
-      "startMinutes": 695,
+      "movieTitle": "NORMAL ノーマル",
+      "screen": "字幕",
+      "startMinutes": 540,
       "durationMinutes": 91
+    },
+    {
+      "movieTitle": "NORMAL ノーマル",
+      "screen": "字幕",
+      "startMinutes": 960,
+      "durationMinutes": 91
+    },
+    {
+      "movieTitle": "NORMAL ノーマル",
+      "screen": "字幕",
+      "startMinutes": 1235,
+      "durationMinutes": 91
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "通常上映",
+      "startMinutes": 810,
+      "durationMinutes": 114
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "通常上映",
+      "startMinutes": 1240,
+      "durationMinutes": 114
+    },
+    {
+      "movieTitle": "君の話",
+      "screen": "通常上映",
+      "startMinutes": 1100,
+      "durationMinutes": 120
+    },
+    {
+      "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+      "screen": "通常上映",
+      "startMinutes": 950,
+      "durationMinutes": 124
+    },
+    {
+      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+      "screen": "通常上映",
+      "startMinutes": 540,
+      "durationMinutes": 99
+    },
+    {
+      "movieTitle": "ワンダンス",
+      "screen": "通常上映",
+      "startMinutes": 1145,
+      "durationMinutes": 126
+    },
+    {
+      "movieTitle": "魔法使いの夜",
+      "screen": "通常上映",
+      "startMinutes": 535,
+      "durationMinutes": 130
+    },
+    {
+      "movieTitle": "魔法使いの夜",
+      "screen": "通常上映",
+      "startMinutes": 990,
+      "durationMinutes": 130
+    },
+    {
+      "movieTitle": "羊の皮を着たケモノ",
+      "screen": "通常上映",
+      "startMinutes": 700,
+      "durationMinutes": 106
     },
     {
       "movieTitle": "タコピーの原罪　ありがとう、また明日",
       "screen": "通常上映",
       "startMinutes": 970,
       "durationMinutes": 153
+    },
+    {
+      "movieTitle": "楽園追放　心のレゾナンス",
+      "screen": "通常上映",
+      "startMinutes": 1165,
+      "durationMinutes": 128
+    },
+    {
+      "movieTitle": "ガス人間第一号",
+      "screen": "通常上映",
+      "startMinutes": 695,
+      "durationMinutes": 91
     }
   ]
 }

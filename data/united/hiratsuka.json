@@ -1,28 +1,8 @@
 {
   "theater": "シネプレックス平塚",
   "area": "神奈川",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "dates": {
-    "2026-12-13": [
-      {
-        "movieTitle": "キンスキー、我が最愛の敵",
-        "screen": "字幕",
-        "startMinutes": 780,
-        "durationMinutes": 95
-      },
-      {
-        "movieTitle": "キンスキー、我が最愛の敵",
-        "screen": "字幕",
-        "startMinutes": 960,
-        "durationMinutes": 95
-      },
-      {
-        "movieTitle": "キンスキー、我が最愛の敵",
-        "screen": "字幕",
-        "startMinutes": 1140,
-        "durationMinutes": 95
-      }
-    ],
     "2026-12-14": [
       {
         "movieTitle": "キンスキー、我が最愛の敵",
@@ -104,6 +84,46 @@
       }
     ],
     "2026-12-18": [
+      {
+        "movieTitle": "キンスキー、我が最愛の敵",
+        "screen": "字幕",
+        "startMinutes": 780,
+        "durationMinutes": 95
+      },
+      {
+        "movieTitle": "キンスキー、我が最愛の敵",
+        "screen": "字幕",
+        "startMinutes": 960,
+        "durationMinutes": 95
+      },
+      {
+        "movieTitle": "キンスキー、我が最愛の敵",
+        "screen": "字幕",
+        "startMinutes": 1140,
+        "durationMinutes": 95
+      }
+    ],
+    "2026-12-19": [
+      {
+        "movieTitle": "キンスキー、我が最愛の敵",
+        "screen": "字幕",
+        "startMinutes": 780,
+        "durationMinutes": 95
+      },
+      {
+        "movieTitle": "キンスキー、我が最愛の敵",
+        "screen": "字幕",
+        "startMinutes": 960,
+        "durationMinutes": 95
+      },
+      {
+        "movieTitle": "キンスキー、我が最愛の敵",
+        "screen": "字幕",
+        "startMinutes": 1140,
+        "durationMinutes": 95
+      }
+    ],
+    "2026-12-20": [
       {
         "movieTitle": "キンスキー、我が最愛の敵",
         "screen": "字幕",

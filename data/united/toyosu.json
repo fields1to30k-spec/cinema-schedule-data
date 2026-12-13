@@ -1,7 +1,7 @@
 {
   "theater": "ユナイテッド・シネマ 豊洲",
   "area": "東京",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "dates": {
     "2026-12-16": [
       {
@@ -99,42 +99,68 @@
         "durationMinutes": 86
       }
     ],
-    "2026-12-13": [
+    "2026-12-19": [
       {
-        "movieTitle": "赤い水",
+        "movieTitle": "砂の器",
         "screen": "通常上映",
-        "startMinutes": 630,
-        "durationMinutes": 99
-      },
-      {
-        "movieTitle": "おはなはん 第二部",
-        "screen": "通常上映",
-        "startMinutes": 770,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "影の車",
-        "screen": "通常上映",
-        "startMinutes": 890,
-        "durationMinutes": 98
+        "startMinutes": 1050,
+        "durationMinutes": 143
       },
       {
         "movieTitle": "コント55号水前寺清子の大勝負",
         "screen": "通常上映",
-        "startMinutes": 1240,
+        "startMinutes": 930,
         "durationMinutes": 85
       },
       {
         "movieTitle": "三度笠だよ人生は",
         "screen": "通常上映",
-        "startMinutes": 1130,
+        "startMinutes": 810,
         "durationMinutes": 85
       },
       {
-        "movieTitle": "やるぞみておれ為五郎",
+        "movieTitle": "荷車の歌",
         "screen": "通常上映",
-        "startMinutes": 1020,
-        "durationMinutes": 85
+        "startMinutes": 630,
+        "durationMinutes": 145
+      },
+      {
+        "movieTitle": "花も実もある為五郎",
+        "screen": "通常上映",
+        "startMinutes": 1220,
+        "durationMinutes": 86
+      }
+    ],
+    "2026-12-20": [
+      {
+        "movieTitle": "砂の器",
+        "screen": "通常上映",
+        "startMinutes": 810,
+        "durationMinutes": 143
+      },
+      {
+        "movieTitle": "コント55号とミーコの絶体絶命",
+        "screen": "通常上映",
+        "startMinutes": 1230,
+        "durationMinutes": 88
+      },
+      {
+        "movieTitle": "ダメおやじ",
+        "screen": "通常上映",
+        "startMinutes": 1110,
+        "durationMinutes": 87
+      },
+      {
+        "movieTitle": "荷車の歌",
+        "screen": "通常上映",
+        "startMinutes": 630,
+        "durationMinutes": 145
+      },
+      {
+        "movieTitle": "花も実もある為五郎",
+        "screen": "通常上映",
+        "startMinutes": 990,
+        "durationMinutes": 86
       }
     ],
     "2026-12-14": [

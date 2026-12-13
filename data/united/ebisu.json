@@ -1,58 +1,8 @@
 {
   "theater": "YEBISU GARDEN CINEMA",
   "area": "東京",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "dates": {
-    "2026-12-13": [
-      {
-        "movieTitle": "わたしの知らない子どもたち",
-        "screen": "通常上映",
-        "startMinutes": 810,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "男ともだち",
-        "screen": "通常上映",
-        "startMinutes": 1170,
-        "durationMinutes": 131
-      },
-      {
-        "movieTitle": "急に具合が悪くなる",
-        "screen": "字幕",
-        "startMinutes": 915,
-        "durationMinutes": 196
-      },
-      {
-        "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
-        "screen": "字幕",
-        "startMinutes": 600,
-        "durationMinutes": 105
-      },
-      {
-        "movieTitle": "あなたの息子ひき出します！",
-        "screen": "通常上映",
-        "startMinutes": 735,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "ギャング",
-        "screen": "字幕",
-        "startMinutes": 630,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "ギャング",
-        "screen": "字幕",
-        "startMinutes": 990,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "進行曲　マーチングボーイズ",
-        "screen": "字幕",
-        "startMinutes": 1135,
-        "durationMinutes": 117
-      }
-    ],
     "2026-12-14": [
       {
         "movieTitle": "わたしの知らない子どもたち",
@@ -79,12 +29,6 @@
         "durationMinutes": 105
       },
       {
-        "movieTitle": "あなたの息子ひき出します！",
-        "screen": "通常上映",
-        "startMinutes": 735,
-        "durationMinutes": 114
-      },
-      {
         "movieTitle": "ギャング",
         "screen": "字幕",
         "startMinutes": 630,
@@ -95,6 +39,12 @@
         "screen": "字幕",
         "startMinutes": 990,
         "durationMinutes": 150
+      },
+      {
+        "movieTitle": "あなたの息子ひき出します！",
+        "screen": "通常上映",
+        "startMinutes": 735,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "進行曲　マーチングボーイズ",
@@ -129,12 +79,6 @@
         "durationMinutes": 105
       },
       {
-        "movieTitle": "あなたの息子ひき出します！",
-        "screen": "通常上映",
-        "startMinutes": 735,
-        "durationMinutes": 114
-      },
-      {
         "movieTitle": "ギャング",
         "screen": "字幕",
         "startMinutes": 630,
@@ -145,6 +89,12 @@
         "screen": "字幕",
         "startMinutes": 990,
         "durationMinutes": 150
+      },
+      {
+        "movieTitle": "あなたの息子ひき出します！",
+        "screen": "通常上映",
+        "startMinutes": 735,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "進行曲　マーチングボーイズ",
@@ -179,12 +129,6 @@
         "durationMinutes": 105
       },
       {
-        "movieTitle": "あなたの息子ひき出します！",
-        "screen": "通常上映",
-        "startMinutes": 735,
-        "durationMinutes": 114
-      },
-      {
         "movieTitle": "ギャング",
         "screen": "字幕",
         "startMinutes": 630,
@@ -195,6 +139,12 @@
         "screen": "字幕",
         "startMinutes": 990,
         "durationMinutes": 150
+      },
+      {
+        "movieTitle": "あなたの息子ひき出します！",
+        "screen": "通常上映",
+        "startMinutes": 735,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "進行曲　マーチングボーイズ",
@@ -229,12 +179,6 @@
         "durationMinutes": 105
       },
       {
-        "movieTitle": "あなたの息子ひき出します！",
-        "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 114
-      },
-      {
         "movieTitle": "ギャング",
         "screen": "字幕",
         "startMinutes": 630,
@@ -245,6 +189,12 @@
         "screen": "字幕",
         "startMinutes": 990,
         "durationMinutes": 150
+      },
+      {
+        "movieTitle": "あなたの息子ひき出します！",
+        "screen": "通常上映",
+        "startMinutes": 1140,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "進行曲　マーチングボーイズ",
@@ -280,12 +230,6 @@
       "durationMinutes": 105
     },
     {
-      "movieTitle": "あなたの息子ひき出します！",
-      "screen": "通常上映",
-      "startMinutes": 735,
-      "durationMinutes": 114
-    },
-    {
       "movieTitle": "ギャング",
       "screen": "字幕",
       "startMinutes": 630,
@@ -296,6 +240,12 @@
       "screen": "字幕",
       "startMinutes": 990,
       "durationMinutes": 150
+    },
+    {
+      "movieTitle": "あなたの息子ひき出します！",
+      "screen": "通常上映",
+      "startMinutes": 735,
+      "durationMinutes": 114
     },
     {
       "movieTitle": "進行曲　マーチングボーイズ",

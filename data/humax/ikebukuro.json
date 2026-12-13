@@ -1,125 +1,45 @@
 {
   "theater": "池袋HUMAXシネマズ",
   "area": "東京",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "dates": {
-    "2026-12-13": [
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 525,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 760,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 910,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1070,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1230,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "恋する地球人　劇場特別版",
-        "screen": "通常上映",
-        "startMinutes": 930,
-        "durationMinutes": 102
-      },
-      {
-        "movieTitle": "恋する地球人　劇場特別版",
-        "screen": "通常上映",
-        "startMinutes": 1060,
-        "durationMinutes": 102
-      },
-      {
-        "movieTitle": "レニン　復讐の血戦",
-        "screen": "字幕",
-        "startMinutes": 555,
-        "durationMinutes": 159
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 570,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 1120,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 990,
-        "durationMinutes": 99
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 495,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 680,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 745,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 865,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1050,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1235,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "NOFX：40 Years of Fuckin’ Up",
-        "screen": "字幕",
-        "startMinutes": 1200,
-        "durationMinutes": 126
-      },
-      {
-        "movieTitle": "ラブル＆クルー IN シアター 2026",
-        "screen": "吹替",
-        "startMinutes": 670,
-        "durationMinutes": 55
-      }
-    ],
     "2026-12-14": [
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 585,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 615,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 800,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 925,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 985,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1200,
+        "durationMinutes": 148
+      },
       {
         "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
         "screen": "通常上映",
@@ -149,6 +69,24 @@
         "screen": "通常上映",
         "startMinutes": 1245,
         "durationMinutes": 119
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 590,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 890,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "通常上映",
+        "startMinutes": 1120,
+        "durationMinutes": 99
       },
       {
         "movieTitle": "恋する地球人　劇場特別版",
@@ -169,23 +107,19 @@
         "durationMinutes": 159
       },
       {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 590,
-        "durationMinutes": 135
+        "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
+        "screen": "字幕",
+        "startMinutes": 1070,
+        "durationMinutes": 105
       },
       {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 890,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 1120,
-        "durationMinutes": 99
-      },
+        "movieTitle": "NOFX：40 Years of Fuckin’ Up",
+        "screen": "字幕",
+        "startMinutes": 770,
+        "durationMinutes": 126
+      }
+    ],
+    "2026-12-15": [
       {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
@@ -222,20 +156,6 @@
         "startMinutes": 1200,
         "durationMinutes": 148
       },
-      {
-        "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
-        "screen": "字幕",
-        "startMinutes": 1070,
-        "durationMinutes": 105
-      },
-      {
-        "movieTitle": "NOFX：40 Years of Fuckin’ Up",
-        "screen": "字幕",
-        "startMinutes": 770,
-        "durationMinutes": 126
-      }
-    ],
-    "2026-12-15": [
       {
         "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
         "screen": "通常上映",
@@ -267,18 +187,6 @@
         "durationMinutes": 119
       },
       {
-        "movieTitle": "恋する地球人　劇場特別版",
-        "screen": "通常上映",
-        "startMinutes": 750,
-        "durationMinutes": 102
-      },
-      {
-        "movieTitle": "レニン　復讐の血戦",
-        "screen": "字幕",
-        "startMinutes": 1110,
-        "durationMinutes": 159
-      },
-      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 590,
@@ -297,40 +205,16 @@
         "durationMinutes": 99
       },
       {
-        "movieTitle": "VIVANT",
+        "movieTitle": "恋する地球人　劇場特別版",
         "screen": "通常上映",
-        "startMinutes": 585,
-        "durationMinutes": 148
+        "startMinutes": 750,
+        "durationMinutes": 102
       },
       {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 615,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 800,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 925,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 985,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1200,
-        "durationMinutes": 148
+        "movieTitle": "レニン　復讐の血戦",
+        "screen": "字幕",
+        "startMinutes": 1110,
+        "durationMinutes": 159
       },
       {
         "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
@@ -346,72 +230,6 @@
       }
     ],
     "2026-12-16": [
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 540,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 685,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 830,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 975,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1245,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "恋する地球人　劇場特別版",
-        "screen": "通常上映",
-        "startMinutes": 750,
-        "durationMinutes": 102
-      },
-      {
-        "movieTitle": "恋する地球人　劇場特別版",
-        "screen": "通常上映",
-        "startMinutes": 1255,
-        "durationMinutes": 102
-      },
-      {
-        "movieTitle": "レニン　復讐の血戦",
-        "screen": "字幕",
-        "startMinutes": 1070,
-        "durationMinutes": 159
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 590,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 890,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 1120,
-        "durationMinutes": 99
-      },
       {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
@@ -449,20 +267,6 @@
         "durationMinutes": 148
       },
       {
-        "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
-        "screen": "字幕",
-        "startMinutes": 1080,
-        "durationMinutes": 105
-      },
-      {
-        "movieTitle": "NOFX：40 Years of Fuckin’ Up",
-        "screen": "字幕",
-        "startMinutes": 740,
-        "durationMinutes": 126
-      }
-    ],
-    "2026-12-17": [
-      {
         "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
         "screen": "通常上映",
         "startMinutes": 540,
@@ -493,33 +297,15 @@
         "durationMinutes": 119
       },
       {
-        "movieTitle": "恋する地球人　劇場特別版",
-        "screen": "通常上映",
-        "startMinutes": 730,
-        "durationMinutes": 102
-      },
-      {
-        "movieTitle": "恋する地球人　劇場特別版",
-        "screen": "通常上映",
-        "startMinutes": 1020,
-        "durationMinutes": 102
-      },
-      {
-        "movieTitle": "レニン　復讐の血戦",
-        "screen": "字幕",
-        "startMinutes": 870,
-        "durationMinutes": 159
-      },
-      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
-        "startMinutes": 570,
+        "startMinutes": 590,
         "durationMinutes": 135
       },
       {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
-        "startMinutes": 860,
+        "startMinutes": 890,
         "durationMinutes": 135
       },
       {
@@ -528,6 +314,38 @@
         "startMinutes": 1120,
         "durationMinutes": 99
       },
+      {
+        "movieTitle": "恋する地球人　劇場特別版",
+        "screen": "通常上映",
+        "startMinutes": 750,
+        "durationMinutes": 102
+      },
+      {
+        "movieTitle": "恋する地球人　劇場特別版",
+        "screen": "通常上映",
+        "startMinutes": 1255,
+        "durationMinutes": 102
+      },
+      {
+        "movieTitle": "レニン　復讐の血戦",
+        "screen": "字幕",
+        "startMinutes": 1070,
+        "durationMinutes": 159
+      },
+      {
+        "movieTitle": "NOFX：40 Years of Fuckin’ Up",
+        "screen": "字幕",
+        "startMinutes": 740,
+        "durationMinutes": 126
+      },
+      {
+        "movieTitle": "NOFX：40 Years of Fuckin’ Up",
+        "screen": "字幕",
+        "startMinutes": 1080,
+        "durationMinutes": 126
+      }
+    ],
+    "2026-12-17": [
       {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
@@ -559,139 +377,205 @@
         "durationMinutes": 148
       },
       {
-        "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
-        "screen": "字幕",
-        "startMinutes": 1170,
-        "durationMinutes": 105
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 540,
+        "durationMinutes": 119
       },
       {
-        "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 685,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 830,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 975,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "通常上映",
+        "startMinutes": 1245,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 570,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ゴジラ－0.0",
+        "screen": "通常上映",
+        "startMinutes": 860,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "通常上映",
+        "startMinutes": 1120,
+        "durationMinutes": 99
+      },
+      {
+        "movieTitle": "恋する地球人　劇場特別版",
+        "screen": "通常上映",
+        "startMinutes": 730,
+        "durationMinutes": 102
+      },
+      {
+        "movieTitle": "恋する地球人　劇場特別版",
+        "screen": "通常上映",
+        "startMinutes": 1020,
+        "durationMinutes": 102
+      },
+      {
+        "movieTitle": "レニン　復讐の血戦",
         "screen": "字幕",
-        "startMinutes": 1080,
-        "durationMinutes": 105
+        "startMinutes": 870,
+        "durationMinutes": 159
       },
       {
         "movieTitle": "NOFX：40 Years of Fuckin’ Up",
         "screen": "字幕",
         "startMinutes": 530,
         "durationMinutes": 126
+      },
+      {
+        "movieTitle": "NOFX：40 Years of Fuckin’ Up",
+        "screen": "字幕",
+        "startMinutes": 1170,
+        "durationMinutes": 126
+      },
+      {
+        "movieTitle": "NOFX：40 Years of Fuckin’ Up",
+        "screen": "字幕",
+        "startMinutes": 1080,
+        "durationMinutes": 126
       }
     ]
   },
   "showtimes": [
     {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 585,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 615,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 800,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 925,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 985,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 1200,
+      "durationMinutes": 148
+    },
+    {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "通常上映",
-      "startMinutes": 525,
+      "startMinutes": 540,
       "durationMinutes": 119
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "通常上映",
-      "startMinutes": 760,
+      "startMinutes": 685,
       "durationMinutes": 119
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "通常上映",
-      "startMinutes": 910,
+      "startMinutes": 830,
       "durationMinutes": 119
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "通常上映",
-      "startMinutes": 1070,
+      "startMinutes": 975,
       "durationMinutes": 119
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "通常上映",
-      "startMinutes": 1230,
+      "startMinutes": 1245,
       "durationMinutes": 119
-    },
-    {
-      "movieTitle": "恋する地球人　劇場特別版",
-      "screen": "通常上映",
-      "startMinutes": 930,
-      "durationMinutes": 102
-    },
-    {
-      "movieTitle": "恋する地球人　劇場特別版",
-      "screen": "通常上映",
-      "startMinutes": 1060,
-      "durationMinutes": 102
-    },
-    {
-      "movieTitle": "レニン　復讐の血戦",
-      "screen": "字幕",
-      "startMinutes": 555,
-      "durationMinutes": 159
     },
     {
       "movieTitle": "ゴジラ－0.0",
       "screen": "通常上映",
-      "startMinutes": 570,
+      "startMinutes": 590,
       "durationMinutes": 135
     },
     {
       "movieTitle": "ゴジラ－0.0",
       "screen": "通常上映",
-      "startMinutes": 1120,
+      "startMinutes": 890,
       "durationMinutes": 135
     },
     {
       "movieTitle": "映画ちいかわ　人魚の島のひみつ",
       "screen": "通常上映",
-      "startMinutes": 990,
+      "startMinutes": 1120,
       "durationMinutes": 99
     },
     {
-      "movieTitle": "VIVANT",
+      "movieTitle": "恋する地球人　劇場特別版",
       "screen": "通常上映",
-      "startMinutes": 495,
-      "durationMinutes": 148
+      "startMinutes": 750,
+      "durationMinutes": 102
     },
     {
-      "movieTitle": "VIVANT",
+      "movieTitle": "恋する地球人　劇場特別版",
       "screen": "通常上映",
-      "startMinutes": 680,
-      "durationMinutes": 148
+      "startMinutes": 1220,
+      "durationMinutes": 102
     },
     {
-      "movieTitle": "VIVANT",
-      "screen": "通常上映",
-      "startMinutes": 745,
-      "durationMinutes": 148
+      "movieTitle": "レニン　復讐の血戦",
+      "screen": "字幕",
+      "startMinutes": 1110,
+      "durationMinutes": 159
     },
     {
-      "movieTitle": "VIVANT",
-      "screen": "通常上映",
-      "startMinutes": 865,
-      "durationMinutes": 148
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "通常上映",
-      "startMinutes": 1050,
-      "durationMinutes": 148
-    },
-    {
-      "movieTitle": "VIVANT",
-      "screen": "通常上映",
-      "startMinutes": 1235,
-      "durationMinutes": 148
+      "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
+      "screen": "字幕",
+      "startMinutes": 1070,
+      "durationMinutes": 105
     },
     {
       "movieTitle": "NOFX：40 Years of Fuckin’ Up",
       "screen": "字幕",
-      "startMinutes": 1200,
+      "startMinutes": 770,
       "durationMinutes": 126
-    },
-    {
-      "movieTitle": "ラブル＆クルー IN シアター 2026",
-      "screen": "吹替",
-      "startMinutes": 670,
-      "durationMinutes": 55
     }
   ]
 }
