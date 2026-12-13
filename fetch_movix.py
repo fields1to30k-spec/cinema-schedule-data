@@ -134,9 +134,8 @@ def main():
                 page.wait_for_timeout(4500)
                 print("Final URL:", page.url)
                 body_text = page.inner_text("body")
-                print("Body sample:", body_text[:600])
-                break # 1劇場だけで止める
-
+                print("Body sample:", body_text[:1500])
+                break
 
                 available_tabs = page.evaluate("""() => {
                     const results = [];
