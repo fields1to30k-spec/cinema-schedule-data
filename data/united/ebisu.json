@@ -1,31 +1,289 @@
 {
   "theater": "YEBISU GARDEN CINEMA",
   "area": "東京",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
+  "dates": {
+    "2026-12-13": [
+      {
+        "movieTitle": "わたしの知らない子どもたち",
+        "screen": "通常上映",
+        "startMinutes": 810,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "男ともだち",
+        "screen": "通常上映",
+        "startMinutes": 1170,
+        "durationMinutes": 131
+      },
+      {
+        "movieTitle": "急に具合が悪くなる",
+        "screen": "字幕",
+        "startMinutes": 915,
+        "durationMinutes": 196
+      },
+      {
+        "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
+        "screen": "字幕",
+        "startMinutes": 600,
+        "durationMinutes": 105
+      },
+      {
+        "movieTitle": "あなたの息子ひき出します！",
+        "screen": "通常上映",
+        "startMinutes": 735,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "ギャング",
+        "screen": "字幕",
+        "startMinutes": 630,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ギャング",
+        "screen": "字幕",
+        "startMinutes": 990,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "進行曲　マーチングボーイズ",
+        "screen": "字幕",
+        "startMinutes": 1135,
+        "durationMinutes": 117
+      }
+    ],
+    "2026-12-14": [
+      {
+        "movieTitle": "わたしの知らない子どもたち",
+        "screen": "通常上映",
+        "startMinutes": 810,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "男ともだち",
+        "screen": "通常上映",
+        "startMinutes": 1170,
+        "durationMinutes": 131
+      },
+      {
+        "movieTitle": "急に具合が悪くなる",
+        "screen": "字幕",
+        "startMinutes": 915,
+        "durationMinutes": 196
+      },
+      {
+        "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
+        "screen": "字幕",
+        "startMinutes": 600,
+        "durationMinutes": 105
+      },
+      {
+        "movieTitle": "あなたの息子ひき出します！",
+        "screen": "通常上映",
+        "startMinutes": 735,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "ギャング",
+        "screen": "字幕",
+        "startMinutes": 630,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ギャング",
+        "screen": "字幕",
+        "startMinutes": 990,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "進行曲　マーチングボーイズ",
+        "screen": "字幕",
+        "startMinutes": 1135,
+        "durationMinutes": 117
+      }
+    ],
+    "2026-12-15": [
+      {
+        "movieTitle": "わたしの知らない子どもたち",
+        "screen": "通常上映",
+        "startMinutes": 810,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "男ともだち",
+        "screen": "通常上映",
+        "startMinutes": 1170,
+        "durationMinutes": 131
+      },
+      {
+        "movieTitle": "急に具合が悪くなる",
+        "screen": "字幕",
+        "startMinutes": 915,
+        "durationMinutes": 196
+      },
+      {
+        "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
+        "screen": "字幕",
+        "startMinutes": 600,
+        "durationMinutes": 105
+      },
+      {
+        "movieTitle": "あなたの息子ひき出します！",
+        "screen": "通常上映",
+        "startMinutes": 735,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "ギャング",
+        "screen": "字幕",
+        "startMinutes": 630,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ギャング",
+        "screen": "字幕",
+        "startMinutes": 990,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "進行曲　マーチングボーイズ",
+        "screen": "字幕",
+        "startMinutes": 1135,
+        "durationMinutes": 117
+      }
+    ],
+    "2026-12-16": [
+      {
+        "movieTitle": "わたしの知らない子どもたち",
+        "screen": "通常上映",
+        "startMinutes": 810,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "男ともだち",
+        "screen": "通常上映",
+        "startMinutes": 1170,
+        "durationMinutes": 131
+      },
+      {
+        "movieTitle": "急に具合が悪くなる",
+        "screen": "字幕",
+        "startMinutes": 915,
+        "durationMinutes": 196
+      },
+      {
+        "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
+        "screen": "字幕",
+        "startMinutes": 600,
+        "durationMinutes": 105
+      },
+      {
+        "movieTitle": "あなたの息子ひき出します！",
+        "screen": "通常上映",
+        "startMinutes": 735,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "ギャング",
+        "screen": "字幕",
+        "startMinutes": 630,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ギャング",
+        "screen": "字幕",
+        "startMinutes": 990,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "進行曲　マーチングボーイズ",
+        "screen": "字幕",
+        "startMinutes": 1135,
+        "durationMinutes": 117
+      }
+    ],
+    "2026-12-17": [
+      {
+        "movieTitle": "わたしの知らない子どもたち",
+        "screen": "通常上映",
+        "startMinutes": 810,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "男ともだち",
+        "screen": "通常上映",
+        "startMinutes": 1170,
+        "durationMinutes": 131
+      },
+      {
+        "movieTitle": "急に具合が悪くなる",
+        "screen": "字幕",
+        "startMinutes": 915,
+        "durationMinutes": 196
+      },
+      {
+        "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
+        "screen": "字幕",
+        "startMinutes": 600,
+        "durationMinutes": 105
+      },
+      {
+        "movieTitle": "あなたの息子ひき出します！",
+        "screen": "通常上映",
+        "startMinutes": 1140,
+        "durationMinutes": 114
+      },
+      {
+        "movieTitle": "ギャング",
+        "screen": "字幕",
+        "startMinutes": 630,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ギャング",
+        "screen": "字幕",
+        "startMinutes": 990,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "進行曲　マーチングボーイズ",
+        "screen": "字幕",
+        "startMinutes": 735,
+        "durationMinutes": 117
+      }
+    ]
+  },
   "showtimes": [
     {
       "movieTitle": "わたしの知らない子どもたち",
-      "screen": "上映回",
+      "screen": "通常上映",
       "startMinutes": 810,
-      "durationMinutes": 160
+      "durationMinutes": 150
     },
     {
       "movieTitle": "男ともだち",
-      "screen": "上映回",
+      "screen": "通常上映",
       "startMinutes": 1170,
-      "durationMinutes": 140
-    },
-    {
-      "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
-      "screen": "字幕",
-      "startMinutes": 600,
-      "durationMinutes": 115
+      "durationMinutes": 131
     },
     {
       "movieTitle": "急に具合が悪くなる",
       "screen": "字幕",
       "startMinutes": 915,
-      "durationMinutes": 200
+      "durationMinutes": 196
+    },
+    {
+      "movieTitle": "あなたが母親の手料理を食べられる回数は、あとどれくらい残ってますか？",
+      "screen": "字幕",
+      "startMinutes": 600,
+      "durationMinutes": 105
+    },
+    {
+      "movieTitle": "あなたの息子ひき出します！",
+      "screen": "通常上映",
+      "startMinutes": 735,
+      "durationMinutes": 114
     },
     {
       "movieTitle": "ギャング",
@@ -37,19 +295,13 @@
       "movieTitle": "ギャング",
       "screen": "字幕",
       "startMinutes": 990,
-      "durationMinutes": 160
-    },
-    {
-      "movieTitle": "あなたの息子ひき出します！",
-      "screen": "上映回",
-      "startMinutes": 735,
-      "durationMinutes": 125
+      "durationMinutes": 150
     },
     {
       "movieTitle": "進行曲　マーチングボーイズ",
       "screen": "字幕",
       "startMinutes": 1135,
-      "durationMinutes": 125
+      "durationMinutes": 117
     }
   ]
 }
