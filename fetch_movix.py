@@ -104,17 +104,20 @@ def parse_movix_schedule(body_text):
     return showtimes
 
 def build_movix_url(slug):
-    base = "https://smt-cinema.com"
+    base = "https://www.smt-cinema.com"
     folder = "/site/"
-    return base + folder + slug + "/day.html"
-
+    return base + folder + slug + "/"
 
 def main():
     os.makedirs("data/movix", exist_ok=True)
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
-            user_agent="Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1",
+        context = browser.new_context(
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+            locale="ja-JP"
+        )
+
             locale="ja-JP"
         )
 
