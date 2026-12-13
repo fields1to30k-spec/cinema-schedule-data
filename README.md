@@ -1,1 +1,1 @@
-# toho-schedule-data
+# cinema-schedule-data
