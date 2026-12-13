@@ -104,7 +104,10 @@ def parse_movix_schedule(body_text):
     return showtimes
 
 def build_movix_url(slug):
-    return f"https://smt-cinema.com{slug}/day.html"
+    base = "https://smt-cinema.com"
+    folder = "/site/"
+    return base + folder + slug + "/day.html"
+
 
 def main():
     os.makedirs("data/movix", exist_ok=True)
