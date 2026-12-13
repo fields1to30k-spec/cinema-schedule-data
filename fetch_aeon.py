@@ -11,24 +11,25 @@ TODAY_STR = NOW_JST.strftime("%Y-%m-%d")
 
 AEON_THEATERS = [
     # 千葉県
-    {"url": "https://eiga.com", "id": "makuhari", "name": "イオンシネマ 幕張新都心", "area": "千葉"},
-    {"url": "https://eiga.com", "id": "ichikawa", "name": "イオンシネマ 市川妙典", "area": "千葉"},
-    {"url": "https://eiga.com", "id": "tsudanuma", "name": "イオンシネマ 津田沼South", "area": "千葉"},
-    {"url": "https://eiga.com", "id": "chiba", "name": "イオンシネマ 千葉ニュータウン", "area": "千葉"},
-    {"url": "https://eiga.com", "id": "choshi", "name": "イオンシネマ 銚子", "area": "千葉"},
+    {"path": "/theater/12/120102/3257/", "id": "makuhari", "name": "イオンシネマ 幕張新都心", "area": "千葉"},
+    {"path": "/theater/12/120206/3169/", "id": "ichikawa", "name": "イオンシネマ 市川妙典", "area": "千葉"},
+    {"path": "/theater/12/120109/3336/", "id": "tsudanuma", "name": "イオンシネマ 津田沼South", "area": "千葉"},
+    {"path": "/theater/12/120202/3168/", "id": "chiba", "name": "イオンシネマ 千葉ニュータウン", "area": "千葉"},
+    {"path": "/theater/12/120302/3241/", "id": "choshi", "name": "イオンシネマ 銚子", "area": "千葉"},
     # 東京都
-    {"url": "https://eiga.com", "id": "itabashi", "name": "イオンシネマ 板橋", "area": "東京"},
-    {"url": "https://eiga.com", "id": "chofu", "name": "イオンシネマ シアタス調布", "area": "東京"},
-    {"url": "https://eiga.com", "id": "tama", "name": "イオンシネマ 多摩センター", "area": "東京"},
-    {"url": "https://eiga.com", "id": "musashino", "name": "イオンシネマ むさし村山", "area": "東京"},
-    {"url": "https://eiga.com", "id": "hinode", "name": "イオンシネマ 日の出", "area": "東京"},
+    {"path": "/theater/13/130603/3058/", "id": "itabashi", "name": "イオンシネマ 板橋", "area": "東京"},
+    {"path": "/theater/13/130811/3275/", "id": "chofu", "name": "イオンシネマ シアタス調布", "area": "東京"},
+    {"path": "/theater/13/130806/3106/", "id": "tama", "name": "イオンシネマ 多摩センター", "area": "東京"},
+    {"path": "/theater/13/130808/3108/", "id": "musashino", "name": "イオンシネマ むさし村山", "area": "東京"},
+    {"path": "/theater/13/130813/3107/", "id": "hinode", "name": "イオンシネマ 日の出", "area": "東京"},
     # 神奈川・埼玉
-    {"url": "https://eiga.com", "id": "minatomirai", "name": "イオンシネマ みなとみらい", "area": "神奈川"},
-    {"url": "https://eiga.com", "id": "kohoku", "name": "イオンシネマ 港北ニュータウン", "area": "神奈川"},
-    {"url": "https://eiga.com", "id": "shinyurigaoka", "name": "イオンシネマ 新百合ヶ丘", "area": "神奈川"},
-    {"url": "https://eiga.com", "id": "koshigaya", "name": "イオンシネマ 越谷レイクタウン", "area": "埼玉"},
-    {"url": "https://eiga.com", "id": "urawa", "name": "イオンシネマ 浦和美園", "area": "埼玉"},
+    {"path": "/theater/14/140102/3124/", "id": "minatomirai", "name": "イオンシネマ みなとみらい", "area": "神奈川"},
+    {"path": "/theater/14/140101/3123/", "id": "kohoku", "name": "イオンシネマ 港北ニュータウン", "area": "神奈川"},
+    {"path": "/theater/14/140202/3136/", "id": "shinyurigaoka", "name": "イオンシネマ 新百合ヶ丘", "area": "神奈川"},
+    {"path": "/theater/11/110303/3196/", "id": "koshigaya", "name": "イオンシネマ 越谷レイクタウン", "area": "埼玉"},
+    {"path": "/theater/11/110104/3182/", "id": "urawa", "name": "イオンシネマ 浦和美園", "area": "埼玉"},
 ]
+
 
 
 
