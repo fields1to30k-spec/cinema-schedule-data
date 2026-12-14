@@ -83,79 +83,85 @@ def expand_all_movies(page):
 def extract_all_dates_from_page(page):
     expand_all_movies(page)
 
-    # 1. ページ内の /movie/ リンクから実際の作品タイトル一覧を先に収集
-    movie_titles = set()
-    all_links = page.locator("a[href*='/movie/']")
-    ignore_texts = {"作品情報", "詳細を見る", "予告編", "レビュー", "動画", "フォトギャラリー", "ニュース"}
+    # DOM構造（見出しタグ h2/h3 やセクション単位）から各作品ブロックを直接分離抽出する
+    # テキスト行スキャンと違い、タイトル行が見落とされて前作品に吸い込まれるのを防ぐ
+    blocks = page.evaluate("""() => {
+        const results = [];
+        const headings = Array.from(document.querySelectorAll('h2, h3'));
+        for (const h of headings) {
+            const title = (h.innerText || '').trim().split('\n')[0].trim();
+            if (!title || title.length > 100) continue;
+            if (['上映スケジュール', '鑑賞料金', 'アクセス', '劇場情報', '施設案内', '近くの映画館', '映画館情報', '注目作品', 'ランキング'].includes(title)) continue;
 
-    for idx in range(all_links.count()):
-        link = all_links.nth(idx)
-        href = link.get_attribute("href") or ""
-        if not re.search(r"/movie/\d+", href):
-            continue
-        txt = link.inner_text().strip()
-        if txt and txt not in ignore_texts and len(txt) <= 100:
-            movie_titles.add(txt)
-
-    # 2. body全体のテキストを走査し、作品タイトルの一致を起点にスケジュールを抽出
-    body_text = page.inner_text("body")
-    lines = [line.strip() for line in body_text.splitlines() if line.strip()]
+            // 見出しの親要素を辿り、日付表記(MM/DD)を含み、かつ次の見出しを含まない最小のコンテナを探す
+            let container = h.parentElement;
+            let foundText = null;
+            for (let depth = 0; depth < 6 && container; depth++) {
+                const txt = container.innerText || '';
+                const innerHeadings = container.querySelectorAll('h2, h3').length;
+                if (innerHeadings > 1) break;
+                if (/\d{1,2}\/\d{1,2}\s*[（(][月火水木金土日][）)]/.test(txt)) {
+                    foundText = txt;
+                    break;
+                }
+                container = container.parentElement;
+            }
+            if (foundText) {
+                results.push({ title, text: foundText });
+            }
+        }
+        return results;
+    }""")
 
     dates_map = {}
     seen = set()
     extracted_movies = set()
 
-    current_title = None
-    current_duration = 120
-    current_screen = "通常上映"
-    current_date = None
+    for block in blocks:
+        title = block["title"]
+        lines = [line.strip() for line in block["text"].splitlines() if line.strip()]
 
-    for line in lines:
-        if line in movie_titles:
-            current_title = line
-            current_duration = 120
-            current_screen = "通常上映"
-            current_date = None
-            continue
+        duration = 120
+        for line in lines[:10]:
+            if len(line) <= 60:
+                dur_m = re.search(r"(\d{2,3})\s*分", line)
+                if dur_m:
+                    duration = int(dur_m.group(1))
+                    break
 
-        if not current_title:
-            continue
+        current_screen = "通常上映"
+        current_date = None
 
-        # 上映時間（〇〇分）の抽出
-        if len(line) <= 60:
-            dur_m = re.search(r"(\d{2,3})\s*分", line)
-            if dur_m and ("公開" in line or line.endswith("分") or "G" in line or "PG" in line or "R1" in line):
-                current_duration = int(dur_m.group(1))
+        for line in lines:
+            if line == title:
+                continue
 
-        # スクリーン・上映方式の判定
-        if re.match(r"^(IMAX|4DX|MX4D|Dolby.*|3D|字幕|吹替|ScreenX|ULTRA 4DX)$", line, re.IGNORECASE):
-            current_screen = line
-            continue
+            if re.match(r"^(IMAX|4DX|MX4D|Dolby.*|3D|字幕|吹替|ScreenX|ULTRA 4DX)$", line, re.IGNORECASE):
+                current_screen = line
+                continue
 
-        # 日付行（MM/DD(曜)）の判定
-        date_m = re.match(r"^(\d{1,2})/(\d{1,2})\s*[（(][月火水木金土日][）)]$", line)
-        if date_m:
-            current_date = resolve_date_str(int(date_m.group(1)), int(date_m.group(2)))
-            continue
+            date_m = re.match(r"^(\d{1,2})/(\d{1,2})\s*[（(][月火水木金土日][）)]$", line)
+            if date_m:
+                current_date = resolve_date_str(int(date_m.group(1)), int(date_m.group(2)))
+                continue
 
-        # 上映時刻の抽出
-        if current_date:
-            cleaned_line = re.sub(r"[～〜-]\s*\d{1,2}:\d{2}", "", line)
-            start_times = re.findall(r"\b(\d{1,2}:\d{2})\b", cleaned_line)
-            if start_times and ("～" in line or "〜" in line or re.match(r"^\d{1,2}:\d{2}", line)):
-                for t in start_times:
-                    hh, mm = map(int, t.split(":"))
-                    s_min = hh * 60 + mm
-                    key = (current_date, current_title, current_screen, s_min)
-                    if key not in seen:
-                        seen.add(key)
-                        extracted_movies.add(current_title)
-                        dates_map.setdefault(current_date, []).append({
-                            "movieTitle": current_title,
-                            "screen": current_screen,
-                            "startMinutes": s_min,
-                            "durationMinutes": current_duration
-                        })
+            if current_date:
+                cleaned_line = re.sub(r"[～〜-]\s*\d{1,2}:\d{2}", "", line)
+                start_times = re.findall(r"\b(\d{1,2}:\d{2})\b", cleaned_line)
+                if start_times and ("～" in line or "〜" in line or re.match(r"^\d{1,2}:\d{2}", line)):
+                    for t in start_times:
+                        hh, mm = map(int, t.split(":"))
+                        s_min = hh * 60 + mm
+                        key = (current_date, title, current_screen, s_min)
+                        if key not in seen:
+                            seen.add(key)
+                            extracted_movies.add(title)
+                            dates_map.setdefault(current_date, []).append({
+                                "movieTitle": title,
+                                "screen": current_screen,
+                                "startMinutes": s_min,
+                                "durationMinutes": duration
+                            })
 
     print(f"   (Debug) Extracted {len(extracted_movies)} distinct movies.", flush=True)
     return dates_map
@@ -174,7 +180,6 @@ def fetch_single_theater(browser, th):
         page.goto(url, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(3000)
 
-        # リダイレクトされて劇場個別ページが開けなかった場合は最新URLを自動検索
         if "映画館検索" in page.title():
             latest_url = find_latest_theater_url(page, th)
             if latest_url:
