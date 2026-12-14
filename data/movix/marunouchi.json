@@ -1,94 +1,8 @@
 {
   "theater": "丸の内ピカデリー",
   "area": "東京",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "dates": {
-    "2026-12-14": [
-      {
-        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-        "screen": "シアター１",
-        "startMinutes": 1000,
-        "durationMinutes": 100
-      },
-      {
-        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-        "screen": "シアター１",
-        "startMinutes": 1250,
-        "durationMinutes": 100
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "シアター２",
-        "startMinutes": 550,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "シアター１",
-        "startMinutes": 1140,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "【DolbyCinema】機動戦士ｶﾞﾝﾀﾞﾑ 閃光のﾊｻｳｪｲ ｷﾙｹｰの魔女<再上映>",
-        "screen": "DolbyCinema",
-        "startMinutes": 1195,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "【DolbyCinema吹替】ビリーと魔法のはじまり",
-        "screen": "DolbyCinema",
-        "startMinutes": 540,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "シアター２",
-        "startMinutes": 660,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "シアター２",
-        "startMinutes": 965,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "【Dolbyｼｱﾀｰ字幕】セブン＜4K版＞",
-        "screen": "DolbyCinema",
-        "startMinutes": 690,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "シアター２",
-        "startMinutes": 810,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "【字幕】ハウスメイド",
-        "screen": "シアター２",
-        "startMinutes": 1120,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "タコピーの原罪　ありがとう、また明日",
-        "screen": "シアター１",
-        "startMinutes": 530,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "【DolbyCinema】楽園追放　心のレゾナンス",
-        "screen": "DolbyCinema",
-        "startMinutes": 855,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "【DolbyCinema】映画『聲の形』＜10周年記念再上映＞",
-        "screen": "DolbyCinema",
-        "startMinutes": 1025,
-        "durationMinutes": 140
-      }
-    ],
     "2026-12-15": [
       {
         "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
@@ -829,87 +743,81 @@
   "showtimes": [
     {
       "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-      "screen": "シアター１",
-      "startMinutes": 1000,
+      "screen": "シアター２",
+      "startMinutes": 970,
       "durationMinutes": 100
     },
     {
       "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-      "screen": "シアター１",
-      "startMinutes": 1250,
+      "screen": "シアター２",
+      "startMinutes": 1100,
       "durationMinutes": 100
     },
     {
       "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-      "screen": "シアター２",
-      "startMinutes": 550,
+      "screen": "シアター１",
+      "startMinutes": 530,
       "durationMinutes": 80
     },
     {
       "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-      "screen": "シアター１",
-      "startMinutes": 1140,
+      "screen": "シアター２",
+      "startMinutes": 865,
       "durationMinutes": 80
     },
     {
       "movieTitle": "【DolbyCinema】機動戦士ｶﾞﾝﾀﾞﾑ 閃光のﾊｻｳｪｲ ｷﾙｹｰの魔女<再上映>",
       "screen": "DolbyCinema",
-      "startMinutes": 1195,
+      "startMinutes": 510,
       "durationMinutes": 120
     },
     {
       "movieTitle": "【DolbyCinema吹替】ビリーと魔法のはじまり",
       "screen": "DolbyCinema",
-      "startMinutes": 540,
+      "startMinutes": 1040,
       "durationMinutes": 120
     },
     {
-      "movieTitle": "お姉ちゃんの翠くん",
+      "movieTitle": "【字幕】セブン＜4K版＞",
       "screen": "シアター２",
-      "startMinutes": 660,
-      "durationMinutes": 125
-    },
-    {
-      "movieTitle": "お姉ちゃんの翠くん",
-      "screen": "シアター２",
-      "startMinutes": 965,
-      "durationMinutes": 125
-    },
-    {
-      "movieTitle": "【Dolbyｼｱﾀｰ字幕】セブン＜4K版＞",
-      "screen": "DolbyCinema",
-      "startMinutes": 690,
+      "startMinutes": 705,
       "durationMinutes": 135
     },
     {
       "movieTitle": "君の話",
-      "screen": "シアター２",
-      "startMinutes": 810,
+      "screen": "シアター１",
+      "startMinutes": 635,
       "durationMinutes": 130
     },
     {
       "movieTitle": "【字幕】ハウスメイド",
-      "screen": "シアター２",
-      "startMinutes": 1120,
+      "screen": "シアター１",
+      "startMinutes": 1200,
       "durationMinutes": 140
     },
     {
       "movieTitle": "タコピーの原罪　ありがとう、また明日",
-      "screen": "シアター１",
-      "startMinutes": 530,
+      "screen": "シアター２",
+      "startMinutes": 510,
       "durationMinutes": 165
     },
     {
       "movieTitle": "【DolbyCinema】楽園追放　心のレゾナンス",
       "screen": "DolbyCinema",
-      "startMinutes": 855,
+      "startMinutes": 675,
       "durationMinutes": 140
     },
     {
       "movieTitle": "【DolbyCinema】映画『聲の形』＜10周年記念再上映＞",
       "screen": "DolbyCinema",
-      "startMinutes": 1025,
+      "startMinutes": 1185,
       "durationMinutes": 140
+    },
+    {
+      "movieTitle": "【DolbyCinema字幕】Michael／マイケル",
+      "screen": "DolbyCinema",
+      "startMinutes": 840,
+      "durationMinutes": 145
     }
   ]
 }
