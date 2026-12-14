@@ -49,20 +49,24 @@ def find_theater_url_by_keyword(page, pref_code, keyword):
     return None
 
 def extract_all_dates_from_page(page):
-    # ページ内のすべてのリンクテキスト（劇場・ナビ以外）から作品候補を収集
+    ignore_exact = {
+        "作品情報", "作品情報を見る", "詳細を見る", "予告編", "レビュー", "動画",
+        "コピー 印刷 すべてのスケジュールを見る", "すべてのスケジュールを見る"
+    }
+
     link_titles = set(page.evaluate("""() => {
         const res = [];
-        for (const a of document.querySelectorAll("a")) {
+        for (const a of document.querySelectorAll("a[href*='/movie/']")) {
             const href = a.getAttribute('href') || '';
-            if (href.includes('/movie/') || href.includes('/news/') === false) {
+            if (/\/movie\/\d+/.test(href)) {
                 const t = (a.innerText || '').trim();
-                if (t && t.length >= 2 && t.length <= 80 && href.includes('/movie/')) {
+                if (t && t.length >= 2 && t.length <= 80) {
                     res.push(t);
                 }
             }
         }
         return res;
-    }"""))
+    }""")) - ignore_exact
 
     body_text = page.inner_text("body")
     lines = [line.strip() for line in body_text.splitlines() if line.strip()]
@@ -78,11 +82,15 @@ def extract_all_dates_from_page(page):
     noise_re = re.compile(
         r"^(上映スケジュール|鑑賞料金|アクセス|地図|劇場情報|施設案内|近くの映画館|映画館情報|"
         r"すべて|字幕|吹替|3D|IMAX|4DX|MX4D|Dolby.*|ScreenX|ULTRA 4DX|絞り込み|"
+        r"作品情報.*|.*すべてのスケジュールを見る.*|"
         r".*HUMAX.*|.*T・ジョイ.*|.*バルト.*|.*ブルク.*|.*ユナイテッド.*|.*こうのす.*|.*エミテラス.*|.*シネマ.*)$"
     )
 
     for i, line in enumerate(lines):
-        # 1. /movie/ リンクテキストと一致
+        if line in ignore_exact:
+            continue
+
+        # 1. /movie/ リンクテキスト（作品タイトル）と一致したら即切り替え
         if line in link_titles and not noise_re.match(line):
             current_title = line
             current_duration = 120
@@ -90,18 +98,19 @@ def extract_all_dates_from_page(page):
             current_date = None
             continue
 
-        # 2. 「〇〇分」を含む行を広く検出（例: "118分", "118分 / G", "2026年...公開 118分"）
+        # 2. 「〇〇分」を含むメタ行（例: '12月4日公開148分G', '118分'）を起点に上4行からタイトルを検出
         dur_m = re.search(r"(\d{2,3})\s*分", line)
         if dur_m and len(line) <= 60 and not re.search(r"\d{1,2}:\d{2}", line):
-            for back in range(1, 6):
+            for back in range(1, 5):
                 if i - back >= 0:
                     cand = lines[i - back]
                     if (
-                        not re.match(r"^[\d.]+$|^－$|^作品情報|^\[|^\(|^（", cand)
+                        cand not in ignore_exact
+                        and not re.match(r"^[\d.]+$|^－$|^\[|^\(|^（", cand)
                         and not re.match(r"^\d{1,2}/\d{1,2}", cand)
                         and not re.search(r"\d{1,2}:\d{2}", cand)
                         and not noise_re.match(cand)
-                        and 2 <= len(cand) <= 80
+                        and 1 <= len(cand) <= 80
                     ):
                         current_title = cand
                         current_screen = "通常上映"
@@ -113,15 +122,18 @@ def extract_all_dates_from_page(page):
         if not current_title:
             continue
 
+        # 上映方式（Dolby Cinema, IMAX, 4DX など）
         if re.match(r"^(IMAX|4DX|MX4D|Dolby.*|3D|字幕|吹替|ScreenX|ULTRA 4DX)$", line, re.IGNORECASE):
             current_screen = line
             continue
 
+        # 日付行（例: 12/15（火））
         date_m = re.match(r"^(\d{1,2})/(\d{1,2})\s*[（(][月火水木金土日][）)]$", line)
         if date_m:
             current_date = resolve_date_str(int(date_m.group(1)), int(date_m.group(2)))
             continue
 
+        # 上映開始時刻リスト
         if current_date:
             cleaned_line = re.sub(r"[～〜-]\s*\d{1,2}:\d{2}", "", line)
             start_times = re.findall(r"\b(\d{1,2}:\d{2})\b", cleaned_line)
@@ -141,10 +153,6 @@ def extract_all_dates_from_page(page):
                         })
 
     print(f"   (Debug) Extracted {len(extracted_movies)} movies: {list(extracted_movies)[:5]}", flush=True)
-    # もし1作品しか取れなかった場合、原因特定用にテキスト行サンプルを出力
-    if len(extracted_movies) <= 2:
-        print("   (Debug Sample Lines):", lines[25:65], flush=True)
-
     return dates_map
 
 def fetch_single_theater(browser, th):
