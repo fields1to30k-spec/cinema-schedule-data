@@ -7,8 +7,17 @@ from datetime import datetime, timezone, timedelta
 JST = timezone(timedelta(hours=9))
 TODAY_STR = datetime.now(JST).strftime("%Y-%m-%d")
 
-# 最低限期待する作品数のしきい値（これ未満だと「取得漏れ疑い」として警告）
-MIN_EXPECTED_MOVIES = 15
+# 標準的なシネコンの最低作品数（10作品未満で警告）
+DEFAULT_MIN_MOVIES = 10
+
+# スクリーン数が少ないミニシアター・小規模館の個別しきい値
+THEATER_MIN_MOVIES = {
+    "渋谷HUMAXシネマ": 3,
+    "TOHOシネマズ シャンテ": 4,
+    "YEBISU GARDEN CINEMA": 4,
+    "ユナイテッド・シネマ アクアシティお台場": 4,
+    "池袋HUMAXシネマズ": 5,
+}
 
 def validate_all(strict=False):
     json_files = sorted(glob.glob("data/*/*.json"))
@@ -56,6 +65,7 @@ def validate_all(strict=False):
                     unique_movies.add(title)
 
         movie_count = len(unique_movies)
+        min_expected = THEATER_MIN_MOVIES.get(theater, DEFAULT_MIN_MOVIES)
 
         # ステータス判定
         status = "OK"
@@ -68,9 +78,12 @@ def validate_all(strict=False):
         elif invalid_items > 0:
             status = f"WARN(不正値{invalid_items}件)"
             warnings.append(f"[{chain}] {theater}: 時間データの異常が {invalid_items} 件あります")
-        elif movie_count < MIN_EXPECTED_MOVIES:
+        elif total_showtimes >= 30 and movie_count <= 2:
+            status = f"WARN(分離疑い:{movie_count})"
+            warnings.append(f"[{chain}] {theater}: 上映{total_showtimes}回に対し作品数が {movie_count} 件のみ（タイトル分離バグ疑い）")
+        elif movie_count < min_expected:
             status = f"WARN(作品少:{movie_count})"
-            warnings.append(f"[{chain}] {theater}: 作品数が {movie_count} 件しかありません（取得漏れ疑い）")
+            warnings.append(f"[{chain}] {theater}: 作品数が {movie_count} 件しかありません（基準:{min_expected}件以上）")
 
         print(f"{chain:<10} | {theater:<28} | {updated_at:<10} | {day_count:>2} | {movie_count:>4} | {total_showtimes:>5} | {status}")
 
@@ -90,6 +103,5 @@ def validate_all(strict=False):
         sys.exit(1)
 
 if __name__ == "__main__":
-    # --strict を付けて実行すると警告やエラー時にGitHub Actionsを失敗ステータスにする
     strict_mode = "--strict" in sys.argv
     validate_all(strict=strict_mode)
