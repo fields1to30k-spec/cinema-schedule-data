@@ -27,7 +27,6 @@ def resolve_date_str(month, day):
     return f"{year}-{month:02d}-{day:02d}"
 
 def extract_all_dates_from_page(page):
-    # 「もっと見る」などの折りたたみボタンがあればすべてクリックして展開
     more_buttons = page.locator("button:has-text('もっと見る'), a:has-text('もっと見る'), .js-more-btn")
     for idx in range(more_buttons.count()):
         try:
@@ -38,17 +37,15 @@ def extract_all_dates_from_page(page):
         except Exception:
             pass
 
-    # 最下部までスクロールして遅延要素を確実に描画
     page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
     page.wait_for_timeout(1000)
 
     dates_map = {}
     seen = set()
 
-    # 映画.comの各作品ブロック（h2/h3見出しを持つセクション）ごとに解析
-    # 映画タイトルリンク (/movie/xxxxx/) を起点に親ブロックを取得する
     movie_links = page.locator("h2 a[href*='/movie/'], h3 a[href*='/movie/']")
     count = movie_links.count()
+    print(f"   (Debug) Found {count} movie title links on page.", flush=True)
 
     for idx in range(count):
         link = movie_links.nth(idx)
@@ -56,7 +53,6 @@ def extract_all_dates_from_page(page):
         if not title:
             continue
 
-        # タイトルを含む親コンテナ（section や div）を取得
         container = link.locator("xpath=ancestor::*[self::section or contains(@class, 'schedule') or contains(@class, 'item')][1]")
         if container.count() == 0:
             container = link.locator("xpath=../..")
@@ -64,7 +60,6 @@ def extract_all_dates_from_page(page):
         block_text = container.inner_text()
         lines = [l.strip() for l in block_text.splitlines() if l.strip()]
 
-        # 上映時間（〇〇分）をブロック内から検索（見つからない場合はデフォルト120分）
         duration = 120
         for l in lines[:8]:
             dur_m = re.search(r"(\d{2,3})\s*分", l)
@@ -79,18 +74,15 @@ def extract_all_dates_from_page(page):
             if line == title:
                 continue
 
-            # スクリーン・上映方式の判定
             if re.match(r"^(IMAX|4DX|MX4D|Dolby.*|3D|字幕|吹替|ScreenX|ULTRA 4DX)$", line, re.IGNORECASE):
                 current_screen = line
                 continue
 
-            # 日付行の判定
             date_m = re.match(r"^(\d{1,2})/(\d{1,2})\s*[（(][月火水木金土日][）)]$", line)
             if date_m:
                 current_date = resolve_date_str(int(date_m.group(1)), int(date_m.group(2)))
                 continue
 
-            # 上映時間の抽出
             if current_date:
                 cleaned_line = re.sub(r"[～〜-]\s*\d{1,2}:\d{2}", "", line)
                 start_times = re.findall(r"\b(\d{1,2}:\d{2})\b", cleaned_line)
@@ -109,3 +101,51 @@ def extract_all_dates_from_page(page):
                             })
 
     return dates_map
+
+def main():
+    os.makedirs("data/tjoy", exist_ok=True)
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+            locale="ja-JP"
+        )
+
+        for th in TJOY_THEATERS:
+            url = th["url"]
+            print(f"Fetching {th['name']} ({url})...", flush=True)
+            page = context.new_page()
+            page.route("**/*", lambda route: route.abort()
+                       if route.request.resource_type in ["image", "media", "font", "stylesheet"]
+                       else route.continue_())
+            try:
+                page.goto(url, wait_until="domcontentloaded", timeout=60000)
+                page.wait_for_timeout(3000)
+
+                dates_map = extract_all_dates_from_page(page)
+                total_count = sum(len(v) for v in dates_map.values())
+                print(f" -> Parsed {len(dates_map)} days ({total_count} showtimes total).", flush=True)
+
+                if dates_map:
+                    first_key = sorted(dates_map.keys())[0]
+                    output = {
+                        "theater": th["name"],
+                        "area": th["area"],
+                        "updated_at": TODAY_STR,
+                        "dates": dates_map,
+                        "showtimes": dates_map[first_key]
+                    }
+                    filepath = f"data/tjoy/{th['id']}.json"
+                    with open(filepath, "w", encoding="utf-8") as f:
+                        json.dump(output, f, ensure_ascii=False, indent=2)
+            except Exception as e:
+                print(f" -> Error for {th['name']}: {e}", flush=True)
+            finally:
+                page.close()
+
+            time.sleep(2)
+
+        browser.close()
+
+if __name__ == "__main__":
+    main()
