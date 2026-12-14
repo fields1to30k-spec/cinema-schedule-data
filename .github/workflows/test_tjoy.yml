@@ -36,16 +36,6 @@ jobs:
           path: data/tjoy/${{ matrix.theater_id }}.json
           if-no-files-found: ignore
 
-      - name: Validate Schedule JSONs
-        run: python -u validate_schedules.py
-
-      - name: Commit and push JSON files
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update Kanto cinema schedules" && git push)
-
   commit-tjoy:
     needs: fetch-tjoy
     runs-on: ubuntu-latest
@@ -57,17 +47,17 @@ jobs:
         with:
           path: data/tjoy
           merge-multiple: true
-          
+
       - name: Validate Schedule JSONs
         run: python -u validate_schedules.py
 
-      - name: Commit and push JSON files
+      - name: Commit and push Tjoy JSON files
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
+          git add data/tjoy/
           if ! git diff --staged --quiet; then
-            git commit -m "Update Kanto cinema schedules"
+            git commit -m "Test update Tjoy schedules (all 8 theaters)"
             git pull --rebase origin main
             git push
           fi
