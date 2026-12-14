@@ -49,14 +49,14 @@ def find_theater_url_by_keyword(page, pref_code, keyword):
     return None
 
 def extract_all_dates_from_page(page):
-    # ページ内の /movie/数字/ リンクから作品タイトル集合を補完用に取得
+    # ページ内のすべてのリンクテキスト（劇場・ナビ以外）から作品候補を収集
     link_titles = set(page.evaluate("""() => {
         const res = [];
-        for (const a of document.querySelectorAll("a[href*='/movie/']")) {
+        for (const a of document.querySelectorAll("a")) {
             const href = a.getAttribute('href') || '';
-            if (/\/movie\/\d+/.test(href)) {
+            if (href.includes('/movie/') || href.includes('/news/') === false) {
                 const t = (a.innerText || '').trim();
-                if (t && t.length <= 100 && !['作品情報', '詳細を見る', '予告編', 'レビュー', '動画'].includes(t)) {
+                if (t && t.length >= 2 && t.length <= 80 && href.includes('/movie/')) {
                     res.push(t);
                 }
             }
@@ -74,24 +74,35 @@ def extract_all_dates_from_page(page):
     current_duration = 120
     current_screen = "通常上映"
     current_date = None
-    noise_re = re.compile(r"^(上映スケジュール|鑑賞料金|アクセス|地図|劇場情報|施設案内|近くの映画館|映画館情報|.*HUMAX.*|.*T・ジョイ.*|.*バルト.*|.*ブルク.*|.*ユナイテッド.*|.*こうのす.*)$")
+
+    noise_re = re.compile(
+        r"^(上映スケジュール|鑑賞料金|アクセス|地図|劇場情報|施設案内|近くの映画館|映画館情報|"
+        r"すべて|字幕|吹替|3D|IMAX|4DX|MX4D|Dolby.*|ScreenX|ULTRA 4DX|絞り込み|"
+        r".*HUMAX.*|.*T・ジョイ.*|.*バルト.*|.*ブルク.*|.*ユナイテッド.*|.*こうのす.*|.*エミテラス.*|.*シネマ.*)$"
+    )
 
     for i, line in enumerate(lines):
-        # 1. リンクから判明している作品タイトルと完全一致したら即切り替え
-        if line in link_titles:
+        # 1. /movie/ リンクテキストと一致
+        if line in link_titles and not noise_re.match(line):
             current_title = line
             current_duration = 120
             current_screen = "通常上映"
             current_date = None
             continue
 
-        # 2. 「〇〇分」行を起点に上4行から作品タイトルを検出
+        # 2. 「〇〇分」を含む行を広く検出（例: "118分", "118分 / G", "2026年...公開 118分"）
         dur_m = re.search(r"(\d{2,3})\s*分", line)
-        if dur_m and ("公開" in line or line.endswith("分") or "G" in line or "PG" in line or "R1" in line):
-            for back in range(1, 5):
+        if dur_m and len(line) <= 60 and not re.search(r"\d{1,2}:\d{2}", line):
+            for back in range(1, 6):
                 if i - back >= 0:
                     cand = lines[i - back]
-                    if not re.match(r"^[\d.]+$|^－$|^作品情報", cand) and not noise_re.match(cand) and len(cand) <= 80:
+                    if (
+                        not re.match(r"^[\d.]+$|^－$|^作品情報|^\[|^\(|^（", cand)
+                        and not re.match(r"^\d{1,2}/\d{1,2}", cand)
+                        and not re.search(r"\d{1,2}:\d{2}", cand)
+                        and not noise_re.match(cand)
+                        and 2 <= len(cand) <= 80
+                    ):
                         current_title = cand
                         current_screen = "通常上映"
                         current_date = None
@@ -129,7 +140,11 @@ def extract_all_dates_from_page(page):
                             "durationMinutes": current_duration
                         })
 
-    print(f"   (Debug) Page='{page.title()[:25]}...' -> {len(extracted_movies)} movies.", flush=True)
+    print(f"   (Debug) Extracted {len(extracted_movies)} movies: {list(extracted_movies)[:5]}", flush=True)
+    # もし1作品しか取れなかった場合、原因特定用にテキスト行サンプルを出力
+    if len(extracted_movies) <= 2:
+        print("   (Debug Sample Lines):", lines[25:65], flush=True)
+
     return dates_map
 
 def fetch_single_theater(browser, th):
