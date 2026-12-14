@@ -10,18 +10,14 @@ NOW_JST = datetime.now(JST)
 TODAY_STR = NOW_JST.strftime("%Y-%m-%d")
 
 TJOY_THEATERS = [
-    # 千葉県
-    {"path": "/theater/12/120102/3204/", "id": "soga", "name": "T・ジョイ蘇我", "area": "千葉"},
-    # 東京都
-    {"path": "/theater/13/130201/3016/", "id": "wald9", "name": "新宿バルト9", "area": "東京"},
-    {"path": "/theater/13/130703/3080/", "id": "shinagawa", "name": "T・ジョイ PRINCE 品川", "area": "東京"},
-    {"path": "/theater/13/130601/3074/", "id": "oizumi", "name": "T・ジョイ SEIBU 大泉", "area": "東京"},
-    # 神奈川県
-    {"path": "/theater/14/140102/3242/", "id": "burg13", "name": "横浜ブルク13", "area": "神奈川"},
-    {"path": "/theater/14/140105/3304/", "id": "yokohama", "name": "T・ジョイ横浜", "area": "神奈川"},
-    # 埼玉県
-    {"path": "/theater/11/110208/3254/", "id": "kounosu", "name": "こうのすシネマ", "area": "埼玉"},
-    {"path": "/theater/11/110313/3327/", "id": "tokorozawa", "name": "T・ジョイ エミテラス所沢", "area": "埼玉"},
+    {"url": "https://eiga.com/theater/12/120102/3204/", "id": "soga", "name": "T・ジョイ蘇我", "area": "千葉"},
+    {"url": "https://eiga.com/theater/13/130401/3207/", "id": "shinjuku", "name": "新宿バルト9", "area": "東京"},
+    {"url": "https://eiga.com/theater/13/130302/3209/", "id": "shinagawa", "name": "T・ジョイ PRINCE 品川", "area": "東京"},
+    {"url": "https://eiga.com/theater/13/130503/3213/", "id": "oizumi", "name": "T・ジョイ SEIBU 大泉", "area": "東京"},
+    {"url": "https://eiga.com/theater/14/140101/3206/", "id": "yokohama", "name": "横浜ブルク13", "area": "神奈川"},
+    {"url": "https://eiga.com/theater/14/140102/3215/", "id": "totsuka", "name": "T・ジョイ横浜", "area": "神奈川"},
+    {"url": "https://eiga.com/theater/11/110101/3211/", "id": "saitama", "name": "こうのすシネマ", "area": "埼玉"},
+    {"url": "https://eiga.com/theater/11/110202/3216/", "id": "emi", "name": "T・ジョイ エミテラス所沢", "area": "埼玉"},
 ]
 
 def resolve_date_str(month, day):
@@ -31,106 +27,85 @@ def resolve_date_str(month, day):
     return f"{year}-{month:02d}-{day:02d}"
 
 def extract_all_dates_from_page(page):
-    body_text = page.inner_text("body")
-    lines = [line.strip() for line in body_text.splitlines() if line.strip()]
+    # 「もっと見る」などの折りたたみボタンがあればすべてクリックして展開
+    more_buttons = page.locator("button:has-text('もっと見る'), a:has-text('もっと見る'), .js-more-btn")
+    for idx in range(more_buttons.count()):
+        try:
+            btn = more_buttons.nth(idx)
+            if btn.is_visible():
+                btn.click()
+                page.wait_for_timeout(500)
+        except Exception:
+            pass
+
+    # 最下部までスクロールして遅延要素を確実に描画
+    page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+    page.wait_for_timeout(1000)
+
     dates_map = {}
     seen = set()
 
-    current_title = None
-    current_duration = 120
-    current_screen = "通常上映"
-    current_date = None
-    noise_re = re.compile(r"^(上映スケジュール|鑑賞料金|アクセス|地図|劇場情報|施設案内|近くの映画館|映画館情報|.*HUMAX.*|.*T・ジョイ.*|.*バルト.*|.*ブルク.*|.*ユナイテッド.*)$")
+    # 映画.comの各作品ブロック（h2/h3見出しを持つセクション）ごとに解析
+    # 映画タイトルリンク (/movie/xxxxx/) を起点に親ブロックを取得する
+    movie_links = page.locator("h2 a[href*='/movie/'], h3 a[href*='/movie/']")
+    count = movie_links.count()
 
-    for i, line in enumerate(lines):
-        dur_m = re.search(r"(\d{2,3})\s*分", line)
-        if dur_m and ("公開" in line or line.endswith("分") or "G" in line or "PG" in line or "R1" in line):
-            for back in range(1, 5):
-                if i - back >= 0:
-                    cand = lines[i - back]
-                    if not re.match(r"^[\d.]+$|^－$|^作品情報", cand) and not noise_re.match(cand) and len(cand) <= 80:
-                        current_title = cand
-                        current_screen = "通常上映"
-                        current_date = None
-                        break
-            current_duration = int(dur_m.group(1))
+    for idx in range(count):
+        link = movie_links.nth(idx)
+        title = link.inner_text().strip()
+        if not title:
             continue
 
-        if not current_title:
-            continue
+        # タイトルを含む親コンテナ（section や div）を取得
+        container = link.locator("xpath=ancestor::*[self::section or contains(@class, 'schedule') or contains(@class, 'item')][1]")
+        if container.count() == 0:
+            container = link.locator("xpath=../..")
 
-        if re.match(r"^(IMAX|4DX|MX4D|Dolby.*|3D|字幕|吹替)$", line):
-            current_screen = line
-            continue
+        block_text = container.inner_text()
+        lines = [l.strip() for l in block_text.splitlines() if l.strip()]
 
-        date_m = re.match(r"^(\d{1,2})/(\d{1,2})\s*[（(][月火水木金土日][）)]$", line)
-        if date_m:
-            current_date = resolve_date_str(int(date_m.group(1)), int(date_m.group(2)))
-            continue
+        # 上映時間（〇〇分）をブロック内から検索（見つからない場合はデフォルト120分）
+        duration = 120
+        for l in lines[:8]:
+            dur_m = re.search(r"(\d{2,3})\s*分", l)
+            if dur_m:
+                duration = int(dur_m.group(1))
+                break
 
-        if current_date:
-            cleaned_line = re.sub(r"[～〜-]\s*\d{1,2}:\d{2}", "", line)
-            start_times = re.findall(r"\b(\d{1,2}:\d{2})\b", cleaned_line)
-            if start_times and ("～" in line or "〜" in line or re.match(r"^\d{1,2}:\d{2}", line)):
-                for t in start_times:
-                    hh, mm = map(int, t.split(":"))
-                    s_min = hh * 60 + mm
-                    key = (current_date, current_title, current_screen, s_min)
-                    if key not in seen:
-                        seen.add(key)
-                        dates_map.setdefault(current_date, []).append({
-                            "movieTitle": current_title,
-                            "screen": current_screen,
-                            "startMinutes": s_min,
-                            "durationMinutes": current_duration
-                        })
+        current_screen = "通常上映"
+        current_date = None
+
+        for line in lines:
+            if line == title:
+                continue
+
+            # スクリーン・上映方式の判定
+            if re.match(r"^(IMAX|4DX|MX4D|Dolby.*|3D|字幕|吹替|ScreenX|ULTRA 4DX)$", line, re.IGNORECASE):
+                current_screen = line
+                continue
+
+            # 日付行の判定
+            date_m = re.match(r"^(\d{1,2})/(\d{1,2})\s*[（(][月火水木金土日][）)]$", line)
+            if date_m:
+                current_date = resolve_date_str(int(date_m.group(1)), int(date_m.group(2)))
+                continue
+
+            # 上映時間の抽出
+            if current_date:
+                cleaned_line = re.sub(r"[～〜-]\s*\d{1,2}:\d{2}", "", line)
+                start_times = re.findall(r"\b(\d{1,2}:\d{2})\b", cleaned_line)
+                if start_times and ("～" in line or "〜" in line or re.match(r"^\d{1,2}:\d{2}", line)):
+                    for t in start_times:
+                        hh, mm = map(int, t.split(":"))
+                        s_min = hh * 60 + mm
+                        key = (current_date, title, current_screen, s_min)
+                        if key not in seen:
+                            seen.add(key)
+                            dates_map.setdefault(current_date, []).append({
+                                "movieTitle": title,
+                                "screen": current_screen,
+                                "startMinutes": s_min,
+                                "durationMinutes": duration
+                            })
 
     return dates_map
-
-def main():
-    os.makedirs("data/tjoy", exist_ok=True)
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        context = browser.new_context(
-            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-            locale="ja-JP"
-        )
-
-        for th in TJOY_THEATERS:
-            url = "https://" + "eiga.com" + th["path"]
-            print(f"Fetching {th['name']} ({url})...", flush=True)
-            page = context.new_page()
-            page.route("**/*", lambda route: route.abort()
-                       if route.request.resource_type in ["image", "media", "font", "stylesheet"]
-                       else route.continue_())
-            try:
-                page.goto(url, wait_until="domcontentloaded", timeout=60000)
-                page.wait_for_timeout(3000)
-
-                dates_map = extract_all_dates_from_page(page)
-                total_count = sum(len(v) for v in dates_map.values())
-                print(f" -> Parsed {len(dates_map)} days ({total_count} showtimes total).", flush=True)
-
-                if dates_map:
-                    first_key = sorted(dates_map.keys())[0]
-                    output = {
-                        "theater": th["name"],
-                        "area": th["area"],
-                        "updated_at": TODAY_STR,
-                        "dates": dates_map,
-                        "showtimes": dates_map[first_key]
-                    }
-                    filepath = f"data/tjoy/{th['id']}.json"
-                    with open(filepath, "w", encoding="utf-8") as f:
-                        json.dump(output, f, ensure_ascii=False, indent=2)
-            except Exception as e:
-                print(f" -> Error for {th['name']}: {e}", flush=True)
-            finally:
-                page.close()
-
-            time.sleep(2)
-
-        browser.close()
-
-if __name__ == "__main__":
-    main()
