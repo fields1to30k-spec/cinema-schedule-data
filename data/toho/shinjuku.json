@@ -239,12 +239,6 @@
         "durationMinutes": 165
       },
       {
-        "movieTitle": "ビリーと魔法のはじまり（ＭＸ４Ｄ・吹替版）",
-        "screen": "スクリーン２",
-        "startMinutes": 890,
-        "durationMinutes": 125
-      },
-      {
         "movieTitle": "ビリーと魔法のはじまり（字幕版）",
         "screen": "スクリーン１",
         "startMinutes": 1270,
@@ -263,12 +257,6 @@
         "durationMinutes": 125
       },
       {
-        "movieTitle": "魔法使いの夜（ＭＸ４Ｄ）",
-        "screen": "スクリーン２",
-        "startMinutes": 705,
-        "durationMinutes": 140
-      },
-      {
         "movieTitle": "魔法使いの夜",
         "screen": "スクリーン６",
         "startMinutes": 520,
@@ -279,18 +267,6 @@
         "screen": "スクリーン６",
         "startMinutes": 960,
         "durationMinutes": 145
-      },
-      {
-        "movieTitle": "ゴジラ－０．０（ＭＸ４Ｄ）",
-        "screen": "スクリーン２",
-        "startMinutes": 1060,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "ゴジラ－０．０（ＭＸ４Ｄ）",
-        "screen": "スクリーン２",
-        "startMinutes": 1240,
-        "durationMinutes": 150
       },
       {
         "movieTitle": "ゴジラ－０．０",
@@ -1596,12 +1572,6 @@
       "durationMinutes": 165
     },
     {
-      "movieTitle": "ビリーと魔法のはじまり（ＭＸ４Ｄ・吹替版）",
-      "screen": "スクリーン２",
-      "startMinutes": 890,
-      "durationMinutes": 125
-    },
-    {
       "movieTitle": "ビリーと魔法のはじまり（字幕版）",
       "screen": "スクリーン１",
       "startMinutes": 1270,
@@ -1620,12 +1590,6 @@
       "durationMinutes": 125
     },
     {
-      "movieTitle": "魔法使いの夜（ＭＸ４Ｄ）",
-      "screen": "スクリーン２",
-      "startMinutes": 705,
-      "durationMinutes": 140
-    },
-    {
       "movieTitle": "魔法使いの夜",
       "screen": "スクリーン６",
       "startMinutes": 520,
@@ -1636,18 +1600,6 @@
       "screen": "スクリーン６",
       "startMinutes": 960,
       "durationMinutes": 145
-    },
-    {
-      "movieTitle": "ゴジラ－０．０（ＭＸ４Ｄ）",
-      "screen": "スクリーン２",
-      "startMinutes": 1060,
-      "durationMinutes": 150
-    },
-    {
-      "movieTitle": "ゴジラ－０．０（ＭＸ４Ｄ）",
-      "screen": "スクリーン２",
-      "startMinutes": 1240,
-      "durationMinutes": 150
     },
     {
       "movieTitle": "ゴジラ－０．０",
