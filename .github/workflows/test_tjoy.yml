@@ -7,8 +7,12 @@ permissions:
   contents: write
 
 jobs:
-  test-tjoy:
+  fetch-tjoy:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        theater_id: [soga, shinjuku, shinagawa, oizumi, yokohama, totsuka, saitama, emi]
     steps:
       - uses: actions/checkout@v4
 
@@ -22,12 +26,31 @@ jobs:
           pip install playwright
           playwright install chromium
 
-      - name: Fetch Tjoy Schedules (Test)
-        run: python -u fetch_tjoy.py
+      - name: Fetch Tjoy (${{ matrix.theater_id }})
+        run: python -u fetch_tjoy.py --id ${{ matrix.theater_id }}
+
+      - name: Upload JSON artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: tjoy-${{ matrix.theater_id }}
+          path: data/tjoy/${{ matrix.theater_id }}.json
+          if-no-files-found: ignore
+
+  commit-tjoy:
+    needs: fetch-tjoy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download all artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: data/tjoy
+          merge-multiple: true
 
       - name: Commit and push Tjoy JSON files
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/tjoy/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Test update Tjoy schedules" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Test update Tjoy schedules (all 8 theaters)" && git push)
