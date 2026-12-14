@@ -1,4 +1,5 @@
 import argparse
+import glob
 import json
 import os
 import random
@@ -12,14 +13,14 @@ NOW_JST = datetime.now(JST)
 TODAY_STR = NOW_JST.strftime("%Y-%m-%d")
 
 TJOY_THEATERS = [
-    {"url": "https://eiga.com/theater/12/120102/3204/", "id": "soga", "name": "T・ジョイ蘇我", "area": "千葉"},
-    {"url": "https://eiga.com/theater/13/130401/3207/", "id": "shinjuku", "name": "新宿バルト9", "area": "東京"},
-    {"url": "https://eiga.com/theater/13/130302/3209/", "id": "shinagawa", "name": "T・ジョイ PRINCE 品川", "area": "東京"},
-    {"url": "https://eiga.com/theater/13/130503/3213/", "id": "oizumi", "name": "T・ジョイ SEIBU 大泉", "area": "東京"},
-    {"url": "https://eiga.com/theater/14/140101/3206/", "id": "yokohama", "name": "横浜ブルク13", "area": "神奈川"},
-    {"url": "https://eiga.com/theater/14/140102/3215/", "id": "totsuka", "name": "T・ジョイ横浜", "area": "神奈川"},
-    {"url": "https://eiga.com/theater/11/110101/3211/", "id": "saitama", "name": "こうのすシネマ", "area": "埼玉"},
-    {"url": "https://eiga.com/theater/11/110202/3216/", "id": "emi", "name": "T・ジョイ エミテラス所沢", "area": "埼玉"},
+    {"url": "https://eiga.com/theater/12/120102/3204/", "id": "soga", "name": "T・ジョイ蘇我", "area": "千葉", "pref_code": "12"},
+    {"url": "https://eiga.com/theater/13/130401/3207/", "id": "shinjuku", "name": "新宿バルト9", "area": "東京", "pref_code": "13"},
+    {"url": "https://eiga.com/theater/13/130302/3209/", "id": "shinagawa", "name": "T・ジョイ PRINCE 品川", "area": "東京", "pref_code": "13"},
+    {"url": "https://eiga.com/theater/13/130503/3213/", "id": "oizumi", "name": "T・ジョイ SEIBU 大泉", "area": "東京", "pref_code": "13"},
+    {"url": "https://eiga.com/theater/14/140101/3206/", "id": "yokohama", "name": "横浜ブルク13", "area": "神奈川", "pref_code": "14"},
+    {"url": "https://eiga.com/theater/14/140102/3215/", "id": "totsuka", "name": "T・ジョイ横浜", "area": "神奈川", "pref_code": "14"},
+    {"url": "https://eiga.com/theater/11/110101/3211/", "id": "saitama", "name": "こうのすシネマ", "area": "埼玉", "pref_code": "11"},
+    {"url": "https://eiga.com/theater/11/110202/3216/", "id": "emi", "name": "T・ジョイ エミテラス所沢", "area": "埼玉", "pref_code": "11"},
 ]
 
 def resolve_date_str(month, day):
@@ -27,6 +28,30 @@ def resolve_date_str(month, day):
     if NOW_JST.month == 12 and month == 1:
         year += 1
     return f"{year}-{month:02d}-{day:02d}"
+
+def normalize_name(s):
+    return re.sub(r"[\s・．.－-]", "", s).lower()
+
+def find_latest_theater_url(page, th):
+    """映画館検索トップにリダイレクトされた場合、都道府県一覧から最新の劇場URLを検索する"""
+    pref_url = f"https://eiga.com/theater/{th['pref_code']}/"
+    print(f"   -> Redirected to search top. Searching latest URL in {pref_url}...", flush=True)
+    page.goto(pref_url, wait_until="domcontentloaded", timeout=60000)
+    page.wait_for_timeout(2000)
+
+    target_norm = normalize_name(th["name"])
+    links = page.locator("a[href*='/theater/']")
+    for i in range(links.count()):
+        link = links.nth(i)
+        href = link.get_attribute("href") or ""
+        if not re.search(r"/theater/\d+/\d+/\d+/?$", href):
+            continue
+        text = link.inner_text().strip()
+        if text and (target_norm in normalize_name(text) or normalize_name(text) in target_norm):
+            full_url = href if href.startswith("http") else f"https://eiga.com{href}"
+            print(f"   -> Found latest URL: {full_url} ({text})", flush=True)
+            return full_url
+    return None
 
 def expand_all_movies(page):
     selectors = [
@@ -57,27 +82,22 @@ def expand_all_movies(page):
 
 def extract_all_dates_from_page(page):
     expand_all_movies(page)
-    print(f"   (Debug) Page title: {page.title()}", flush=True)
 
-    # ページ内の /movie/ リンクから「映画ID -> 作品タイトル」の辞書を先に作成
-    movie_title_map = {}
+    # 1. ページ内の /movie/ リンクから実際の作品タイトル一覧を先に収集
+    movie_titles = set()
     all_links = page.locator("a[href*='/movie/']")
-    link_count = all_links.count()
-    print(f"   (Debug) Total /movie/ links: {link_count}", flush=True)
+    ignore_texts = {"作品情報", "詳細を見る", "予告編", "レビュー", "動画", "フォトギャラリー", "ニュース"}
 
-    for idx in range(link_count):
+    for idx in range(all_links.count()):
         link = all_links.nth(idx)
         href = link.get_attribute("href") or ""
-        m = re.search(r"/movie/(\d+)", href)
-        if not m:
+        if not re.search(r"/movie/\d+", href):
             continue
         txt = link.inner_text().strip()
-        if txt and txt not in ["作品情報", "詳細を見る", "予告編", "レビュー", "動画"] and len(txt) <= 100:
-            movie_title_map[txt] = True
+        if txt and txt not in ignore_texts and len(txt) <= 100:
+            movie_titles.add(txt)
 
-    print(f"   (Debug) Candidate movie titles found: {len(movie_title_map)}", flush=True)
-
-    # body全体のテキストから、上記の作品タイトル行をトリガーにして全スケジュールを抽出
+    # 2. body全体のテキストを走査し、作品タイトルの一致を起点にスケジュールを抽出
     body_text = page.inner_text("body")
     lines = [line.strip() for line in body_text.splitlines() if line.strip()]
 
@@ -91,8 +111,7 @@ def extract_all_dates_from_page(page):
     current_date = None
 
     for line in lines:
-        # ページ内で確認された映画タイトルと一致したら作品切り替え
-        if line in movie_title_map:
+        if line in movie_titles:
             current_title = line
             current_duration = 120
             current_screen = "通常上映"
@@ -102,21 +121,24 @@ def extract_all_dates_from_page(page):
         if not current_title:
             continue
 
-        # 上映時間（〇〇分）の取得（メタ行のみ）
-        if len(line) <= 50:
+        # 上映時間（〇〇分）の抽出
+        if len(line) <= 60:
             dur_m = re.search(r"(\d{2,3})\s*分", line)
-            if dur_m and ("公開" in line or "分" in line):
+            if dur_m and ("公開" in line or line.endswith("分") or "G" in line or "PG" in line or "R1" in line):
                 current_duration = int(dur_m.group(1))
 
+        # スクリーン・上映方式の判定
         if re.match(r"^(IMAX|4DX|MX4D|Dolby.*|3D|字幕|吹替|ScreenX|ULTRA 4DX)$", line, re.IGNORECASE):
             current_screen = line
             continue
 
+        # 日付行（MM/DD(曜)）の判定
         date_m = re.match(r"^(\d{1,2})/(\d{1,2})\s*[（(][月火水木金土日][）)]$", line)
         if date_m:
             current_date = resolve_date_str(int(date_m.group(1)), int(date_m.group(2)))
             continue
 
+        # 上映時刻の抽出
         if current_date:
             cleaned_line = re.sub(r"[～〜-]\s*\d{1,2}:\d{2}", "", line)
             start_times = re.findall(r"\b(\d{1,2}:\d{2})\b", cleaned_line)
@@ -151,6 +173,14 @@ def fetch_single_theater(browser, th):
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(3000)
+
+        # リダイレクトされて劇場個別ページが開けなかった場合は最新URLを自動検索
+        if "映画館検索" in page.title():
+            latest_url = find_latest_theater_url(page, th)
+            if latest_url:
+                page.goto(latest_url, wait_until="domcontentloaded", timeout=60000)
+                page.wait_for_timeout(3000)
+
         return extract_all_dates_from_page(page)
     except Exception as e:
         print(f"   -> Error for {th['name']}: {e}", flush=True)
@@ -162,14 +192,25 @@ def fetch_single_theater(browser, th):
         except Exception:
             pass
 
+def cleanup_stale_files():
+    """正規の8劇場ID以外の古い残骸JSONファイルを削除する"""
+    valid_files = {f"{th['id']}.json" for th in TJOY_THEATERS}
+    for path in glob.glob("data/tjoy/*.json"):
+        if os.path.basename(path) not in valid_files:
+            print(f"Removing stale file: {path}", flush=True)
+            os.remove(path)
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--id", type=str, default=None, help="Target theater id (e.g. shinjuku)")
     args = parser.parse_args()
 
+    os.makedirs("data/tjoy", exist_ok=True)
+    if not args.id:
+        cleanup_stale_files()
+
     targets = [t for t in TJOY_THEATERS if t["id"] == args.id] if args.id else TJOY_THEATERS
 
-    os.makedirs("data/tjoy", exist_ok=True)
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
 
@@ -193,7 +234,7 @@ def main():
                     json.dump(output, f, ensure_ascii=False, indent=2)
 
             if idx < len(targets) - 1:
-                time.sleep(random.uniform(5.0, 8.0))
+                time.sleep(random.uniform(4.0, 6.0))
 
         browser.close()
 
