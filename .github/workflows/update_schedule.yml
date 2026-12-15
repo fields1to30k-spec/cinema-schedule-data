@@ -44,9 +44,12 @@ jobs:
 
       - name: Fetch 109 Schedules
         run: python -u fetch_109.py
-        
+
       - name: Fetch Sunshine Schedules
         run: python -u fetch_sunshine.py
+
+      - name: Fetch Other Schedules
+        run: python -u fetch_other.py
 
       - name: Validate Schedule JSONs
         run: python -u validate_schedules.py
