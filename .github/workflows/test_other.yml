@@ -1,0 +1,63 @@
+name: Test Other Schedule Only
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-other:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        theater_id: [keiseirosa, uschiba, uskisarazu, asahi, cinemacity, cinecitta, movil, odawara_corona, ustsukuba, usinashiki, kasama]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          playwright install chromium
+
+      - name: Fetch Other (${{ matrix.theater_id }})
+        run: python -u fetch_other.py --id ${{ matrix.theater_id }}
+
+      - name: Upload JSON artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: other-${{ matrix.theater_id }}
+          path: data/other/${{ matrix.theater_id }}.json
+          if-no-files-found: ignore
+
+  commit-other:
+    needs: fetch-other
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download all artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: data/other
+          merge-multiple: true
+
+      - name: Validate Schedule JSONs
+        run: python -u validate_schedules.py
+
+      - name: Commit and push Other JSON files
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/other/
+          if ! git diff --staged --quiet; then
+            git commit -m "Test update Other schedules (all 11 theaters)"
+            git pull --rebase origin main
+            git push
+          fi
