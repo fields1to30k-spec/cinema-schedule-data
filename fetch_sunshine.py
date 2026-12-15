@@ -18,8 +18,8 @@ THEATERS_SUNSHINE = [
     {"url": "", "id": "heiwajima", "name": "シネマサンシャイン平和島", "area": "東京", "pref_code": "13", "keywords": ["サンシャイン", "平和島"]},
     # 千葉県
     {"url": "", "id": "yukarigaoka", "name": "シネマサンシャインユーカリが丘", "area": "千葉", "pref_code": "12", "keywords": ["サンシャイン", "ユーカリが丘"]},
-    # 茨城県
-    {"url": "", "id": "tsuchiura", "name": "シネマサンシャイン土浦", "area": "茨城", "pref_code": "08", "keywords": ["サンシャイン", "土浦"]},
+    # 茨城県（映画.comの都道府県コードは先頭ゼロなしの "8"）
+    {"url": "", "id": "tsuchiura", "name": "シネマサンシャイン土浦", "area": "茨城", "pref_code": "8", "keywords": ["サンシャイン", "土浦"]},
 ]
 
 
@@ -36,22 +36,30 @@ def matches_keywords(text, keywords):
 
 
 def find_theater_url_by_keywords(page, pref_code, keywords):
-    pref_url = f"https://eiga.com/theater/{pref_code}/"
-    print(f"   -> Searching {keywords} in {pref_url}...", flush=True)
-    page.goto(pref_url, wait_until="domcontentloaded", timeout=60000)
-    page.wait_for_timeout(2000)
+    clean_code = str(pref_code).lstrip("0") or str(pref_code)
+    candidate_urls = [f"https://eiga.com/theater/{clean_code}/"]
+    padded_code = clean_code.zfill(2)
+    if padded_code != clean_code:
+        candidate_urls.append(f"https://eiga.com/theater/{padded_code}/")
 
-    links = page.evaluate("""() => {
-        return Array.from(document.querySelectorAll("a[href*='/theater/']")).map(a => ({
-            href: a.getAttribute('href') || '',
-            text: (a.innerText || '').trim()
-        }));
-    }""")
-    for item in links:
-        if re.search(r"/theater/\d+/\d+/\d+/?$", item["href"]) and matches_keywords(item["text"], keywords):
-            full = item["href"] if item["href"].startswith("http") else f"https://eiga.com{item['href']}"
-            print(f"   -> Found URL: {full} ({item['text']})", flush=True)
-            return full
+    for pref_url in candidate_urls:
+        print(f"   -> Searching {keywords} in {pref_url}...", flush=True)
+        page.goto(pref_url, wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_timeout(2000)
+
+        links = page.evaluate("""() => {
+            return Array.from(document.querySelectorAll("a[href*='/theater/']")).map(a => ({
+                href: a.getAttribute('href') || '',
+                text: (a.innerText || '').trim()
+            }));
+        }""")
+        for item in links:
+            if re.search(r"/theater/\d+/\d+/\d+/?$", item["href"]) and matches_keywords(item["text"], keywords):
+                full = item["href"] if item["href"].startswith("http") else f"https://eiga.com{item['href']}"
+                print(f"   -> Found URL: {full} ({item['text']})", flush=True)
+                return full
+
+        print(f"   -> No match on {pref_url} (title='{page.title()}', links={len(links)})", flush=True)
     return None
 
 
