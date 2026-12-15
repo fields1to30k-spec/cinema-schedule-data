@@ -43,6 +43,9 @@ jobs:
         run: python -u fetch_movix.py
 
       - name: Validate Schedule JSONs
+        run: python -u fetch_109.py
+
+      - name: Validate Schedule JSONs
         run: python -u validate_schedules.py
 
       - name: Commit and push JSON files
