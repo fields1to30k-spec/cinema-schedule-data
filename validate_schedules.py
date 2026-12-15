@@ -1,3 +1,4 @@
+import argparse
 import glob
 import json
 import os
@@ -20,16 +21,19 @@ THEATER_MIN_MOVIES = {
     "109シネマズプレミアム新宿": 5,
 }
 
-def validate_all(strict=False):
-    json_files = sorted(glob.glob("data/*/*.json"))
+
+def validate_all(strict=False, target_chain=None, check_today=False):
+    pattern = f"data/{target_chain}/*.json" if target_chain else "data/*/*.json"
+    json_files = sorted(glob.glob(pattern))
     if not json_files:
-        print("ERROR: data/ 配下にJSONファイルが見つかりません。")
+        print(f"ERROR: {pattern} に一致するJSONファイルが見つかりません。")
         sys.exit(1)
 
     warnings = []
     errors = []
 
-    print(f"=== スケジュールデータ検証レポート ({TODAY_STR}) ===")
+    header_target = f" [{target_chain}]" if target_chain else ""
+    print(f"=== スケジュールデータ検証レポート ({TODAY_STR}){header_target} ===")
     print(f"{'チェーン':<10} | {'劇場名':<28} | {'更新日':<10} | {'日数':>2} | {'作品数':>4} | {'総回数':>5} | 判定")
     print("-" * 85)
 
@@ -70,7 +74,7 @@ def validate_all(strict=False):
 
         # ステータス判定
         status = "OK"
-        if updated_at != TODAY_STR:
+        if check_today and updated_at != TODAY_STR:
             status = "WARN(未更新)"
             warnings.append(f"[{chain}] {theater}: updated_at={updated_at} (本日分未反映)")
         elif day_count == 0 or total_showtimes == 0:
@@ -103,6 +107,12 @@ def validate_all(strict=False):
     if strict and (errors or warnings):
         sys.exit(1)
 
+
 if __name__ == "__main__":
-    strict_mode = "--strict" in sys.argv
-    validate_all(strict=strict_mode)
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--strict", action="store_true", help="エラーまたは警告があれば終了コード1を返す")
+    parser.add_argument("--chain", type=str, default=None, help="特定のチェーンのみ検証する (例: sunshine)")
+    parser.add_argument("--check-today", action="store_true", help="updated_atが本日でない場合にWARN(未更新)を出す")
+    args = parser.parse_args()
+
+    validate_all(strict=args.strict, target_chain=args.chain, check_today=args.check_today)
