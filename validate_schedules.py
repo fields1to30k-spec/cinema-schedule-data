@@ -17,6 +17,7 @@ THEATER_MIN_MOVIES = {
     "YEBISU GARDEN CINEMA": 4,
     "ユナイテッド・シネマ アクアシティお台場": 4,
     "池袋HUMAXシネマズ": 5,
+    "109シネマズプレミアム新宿": 5,
 }
 
 def validate_all(strict=False):
