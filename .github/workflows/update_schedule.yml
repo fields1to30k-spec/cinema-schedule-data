@@ -42,7 +42,7 @@ jobs:
       - name: Fetch MOVIX Schedules
         run: python -u fetch_movix.py
 
-      - name: Validate Schedule JSONs
+      - name: Fetch 109 Schedules
         run: python -u fetch_109.py
 
       - name: Validate Schedule JSONs
