@@ -1,546 +1,8 @@
 {
   "theater": "MOVIXつくば",
   "area": "茨城",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-17",
   "dates": {
-    "2026-12-15": [
-      {
-        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-        "screen": "シアター６",
-        "startMinutes": 940,
-        "durationMinutes": 105
-      },
-      {
-        "movieTitle": "【字幕】レニン　復讐の血戦",
-        "screen": "シアター５",
-        "startMinutes": 1055,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "シアター２",
-        "startMinutes": 585,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "シアター２",
-        "startMinutes": 690,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "シアター２",
-        "startMinutes": 955,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "シアター１",
-        "startMinutes": 600,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "シアター８",
-        "startMinutes": 660,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "シアター１",
-        "startMinutes": 760,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "シアター２",
-        "startMinutes": 800,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "シアター１",
-        "startMinutes": 920,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "シアター１",
-        "startMinutes": 1080,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "シアター１",
-        "startMinutes": 1245,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "機動戦士ｶﾞﾝﾀﾞﾑ 閃光のﾊｻｳｪｲ ｷﾙｹｰの魔女＜期間限定再上映＞",
-        "screen": "シアター５",
-        "startMinutes": 1260,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター９",
-        "startMinutes": 610,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター４",
-        "startMinutes": 720,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター９",
-        "startMinutes": 805,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター８",
-        "startMinutes": 840,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター４",
-        "startMinutes": 905,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター９",
-        "startMinutes": 1005,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター８",
-        "startMinutes": 1040,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター４",
-        "startMinutes": 1090,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター９",
-        "startMinutes": 1205,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "【字幕】レイ・ガン",
-        "screen": "シアター７",
-        "startMinutes": 595,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "【吹替】ビリーと魔法のはじまり",
-        "screen": "シアター３",
-        "startMinutes": 750,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "【吹替】ビリーと魔法のはじまり",
-        "screen": "シアター３",
-        "startMinutes": 895,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "【吹替】ビリーと魔法のはじまり",
-        "screen": "シアター２",
-        "startMinutes": 1250,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "シアター６",
-        "startMinutes": 630,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "シアター６",
-        "startMinutes": 780,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "シアター６",
-        "startMinutes": 1085,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "【字幕】セブン＜4K版＞",
-        "screen": "シアター４",
-        "startMinutes": 1280,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "シアター７",
-        "startMinutes": 880,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "【字幕】ハウスメイド",
-        "screen": "シアター７",
-        "startMinutes": 1030,
-        "durationMinutes": 145
-      },
-      {
-        "movieTitle": "ワンダンス",
-        "screen": "シアター８",
-        "startMinutes": 1240,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "タコピーの原罪　ありがとう、また明日",
-        "screen": "シアター５",
-        "startMinutes": 865,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "【吹替】ラブル＆クルー IN シアター 2026",
-        "screen": "シアター５",
-        "startMinutes": 605,
-        "durationMinutes": 70
-      },
-      {
-        "movieTitle": "装甲騎兵ボトムズ　灰色の魔女",
-        "screen": "シアター６",
-        "startMinutes": 1240,
-        "durationMinutes": 110
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "シアター５",
-        "startMinutes": 705,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "【字幕】クリスマス・キャロル／3人のゴーストたち",
-        "screen": "シアター７",
-        "startMinutes": 1200,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "呪いのスマホ",
-        "screen": "シアター７",
-        "startMinutes": 745,
-        "durationMinutes": 115
-      },
-      {
-        "movieTitle": "楽園追放　心のレゾナンス",
-        "screen": "シアター３",
-        "startMinutes": 590,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "ゴジラ－0．0",
-        "screen": "シアター３",
-        "startMinutes": 1050,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "ゴジラ－0．0",
-        "screen": "シアター３",
-        "startMinutes": 1220,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記＜舞台挨拶中継＞",
-        "screen": "シアター２",
-        "startMinutes": 1060,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "シアター４",
-        "startMinutes": 590,
-        "durationMinutes": 110
-      }
-    ],
-    "2026-12-16": [
-      {
-        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-        "screen": "シアター６",
-        "startMinutes": 940,
-        "durationMinutes": 105
-      },
-      {
-        "movieTitle": "【字幕】レニン　復讐の血戦",
-        "screen": "シアター５",
-        "startMinutes": 1055,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "シアター８",
-        "startMinutes": 595,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "シアター２",
-        "startMinutes": 740,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "シアター２",
-        "startMinutes": 1000,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "シアター１",
-        "startMinutes": 600,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "シアター８",
-        "startMinutes": 695,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "シアター１",
-        "startMinutes": 760,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "シアター２",
-        "startMinutes": 845,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "シアター１",
-        "startMinutes": 920,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "シアター１",
-        "startMinutes": 1080,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "シアター１",
-        "startMinutes": 1245,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "機動戦士ｶﾞﾝﾀﾞﾑ 閃光のﾊｻｳｪｲ ｷﾙｹｰの魔女＜期間限定再上映＞",
-        "screen": "シアター５",
-        "startMinutes": 1255,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター９",
-        "startMinutes": 585,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター４",
-        "startMinutes": 720,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター９",
-        "startMinutes": 785,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター８",
-        "startMinutes": 850,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター４",
-        "startMinutes": 905,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター９",
-        "startMinutes": 990,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター８",
-        "startMinutes": 1040,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター４",
-        "startMinutes": 1090,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "シアター９",
-        "startMinutes": 1200,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "【字幕】レイ・ガン",
-        "screen": "シアター７",
-        "startMinutes": 595,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "【吹替】ビリーと魔法のはじまり",
-        "screen": "シアター３",
-        "startMinutes": 750,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "【吹替】ビリーと魔法のはじまり",
-        "screen": "シアター３",
-        "startMinutes": 895,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "【吹替】ビリーと魔法のはじまり",
-        "screen": "シアター２",
-        "startMinutes": 1105,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "【吹替】ビリーと魔法のはじまり",
-        "screen": "シアター２",
-        "startMinutes": 1250,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "シアター６",
-        "startMinutes": 630,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "シアター６",
-        "startMinutes": 780,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "シアター６",
-        "startMinutes": 1085,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "【字幕】セブン＜4K版＞",
-        "screen": "シアター４",
-        "startMinutes": 1280,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "シアター７",
-        "startMinutes": 880,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "【字幕】ハウスメイド",
-        "screen": "シアター７",
-        "startMinutes": 1030,
-        "durationMinutes": 145
-      },
-      {
-        "movieTitle": "タコピーの原罪　ありがとう、また明日",
-        "screen": "シアター５",
-        "startMinutes": 865,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "【吹替】ラブル＆クルー IN シアター 2026",
-        "screen": "シアター５",
-        "startMinutes": 605,
-        "durationMinutes": 70
-      },
-      {
-        "movieTitle": "装甲騎兵ボトムズ　灰色の魔女",
-        "screen": "シアター６",
-        "startMinutes": 1240,
-        "durationMinutes": 110
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "シアター５",
-        "startMinutes": 705,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "【字幕】クリスマス・キャロル／3人のゴーストたち",
-        "screen": "シアター７",
-        "startMinutes": 1200,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "呪いのスマホ",
-        "screen": "シアター７",
-        "startMinutes": 745,
-        "durationMinutes": 115
-      },
-      {
-        "movieTitle": "楽園追放　心のレゾナンス",
-        "screen": "シアター３",
-        "startMinutes": 590,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "ゴジラ－0．0",
-        "screen": "シアター３",
-        "startMinutes": 1050,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "ゴジラ－0．0",
-        "screen": "シアター３",
-        "startMinutes": 1220,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-        "screen": "シアター８",
-        "startMinutes": 1225,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "シアター２",
-        "startMinutes": 585,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "シアター４",
-        "startMinutes": 585,
-        "durationMinutes": 110
-      }
-    ],
     "2026-12-17": [
       {
         "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
@@ -741,6 +203,12 @@
         "durationMinutes": 165
       },
       {
+        "movieTitle": "L’Arc－en－Ciel 35th L’Anniversary TOUR LIVE VIEWING",
+        "screen": "シアター５",
+        "startMinutes": 1110,
+        "durationMinutes": 210
+      },
+      {
         "movieTitle": "【吹替】ラブル＆クルー IN シアター 2026",
         "screen": "シアター８",
         "startMinutes": 595,
@@ -803,6 +271,60 @@
     ],
     "2026-12-18": [
       {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 530,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 785,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 1095,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 1250,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 720,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 1080,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 1260,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【吹替】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 540,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【吹替】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 900,
+        "durationMinutes": 160
+      },
+      {
         "movieTitle": "【吹替】アベンジャーズ／ドゥームズデイ",
         "screen": "シアター４",
         "startMinutes": 1210,
@@ -831,10 +353,262 @@
         "screen": "シアター９",
         "startMinutes": 810,
         "durationMinutes": 170
+      },
+      {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
+        "screen": "シアター６",
+        "startMinutes": 895,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
+        "screen": "シアター３",
+        "startMinutes": 1255,
+        "durationMinutes": 105
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター７",
+        "startMinutes": 680,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター５",
+        "startMinutes": 850,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 550,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 710,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 875,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター７",
+        "startMinutes": 935,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 1035,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 1200,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "機動戦士ｶﾞﾝﾀﾞﾑ 閃光のﾊｻｳｪｲ ｷﾙｹｰの魔女＜期間限定再上映＞",
+        "screen": "シアター５",
+        "startMinutes": 1100,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 630,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 690,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 820,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 885,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 1010,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 1070,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター８",
+        "startMinutes": 1230,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター８",
+        "startMinutes": 725,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター５",
+        "startMinutes": 955,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "シアター６",
+        "startMinutes": 735,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【字幕】セブン＜4K版＞",
+        "screen": "シアター６",
+        "startMinutes": 1060,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "シアター６",
+        "startMinutes": 575,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "【吹替】ラブル＆クルー IN シアター 2026",
+        "screen": "シアター４",
+        "startMinutes": 535,
+        "durationMinutes": 70
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "シアター６",
+        "startMinutes": 1225,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "楽園追放　心のレゾナンス",
+        "screen": "シアター５",
+        "startMinutes": 535,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 545,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 880,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 1055,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "シアター５",
+        "startMinutes": 1240,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "シアター５",
+        "startMinutes": 695,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "シアター３",
+        "startMinutes": 555,
+        "durationMinutes": 110
       }
     ],
     "2026-12-19": [
       {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 1120,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 1270,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント＜舞台挨拶中継＞",
+        "screen": "シアター７",
+        "startMinutes": 630,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "人生を変えたコント＜舞台挨拶中継＞",
+        "screen": "シアター７",
+        "startMinutes": 830,
+        "durationMinutes": 145
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 720,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 1080,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 1260,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【吹替】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 540,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【吹替】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 900,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター４",
+        "startMinutes": 580,
+        "durationMinutes": 170
+      },
+      {
         "movieTitle": "【吹替】アベンジャーズ／ドゥームズデイ",
         "screen": "シアター４",
         "startMinutes": 780,
@@ -851,10 +625,262 @@
         "screen": "シアター９",
         "startMinutes": 1240,
         "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【InfinityVision吹替】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター９",
+        "startMinutes": 825,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
+        "screen": "シアター６",
+        "startMinutes": 1040,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
+        "screen": "シアター３",
+        "startMinutes": 1255,
+        "durationMinutes": 105
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター７",
+        "startMinutes": 525,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター７",
+        "startMinutes": 1015,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 585,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 740,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 905,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 1070,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 1230,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "機動戦士ｶﾞﾝﾀﾞﾑ 閃光のﾊｻｳｪｲ ｷﾙｹｰの魔女＜期間限定再上映＞",
+        "screen": "シアター５",
+        "startMinutes": 1125,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 545,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター９",
+        "startMinutes": 600,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター６",
+        "startMinutes": 660,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 750,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター８",
+        "startMinutes": 865,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 990,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 1065,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 1215,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター５",
+        "startMinutes": 525,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター５",
+        "startMinutes": 675,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター５",
+        "startMinutes": 820,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "シアター６",
+        "startMinutes": 865,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【字幕】セブン＜4K版＞",
+        "screen": "シアター８",
+        "startMinutes": 705,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "シアター５",
+        "startMinutes": 1265,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "【吹替】ラブル＆クルー IN シアター 2026",
+        "screen": "シアター６",
+        "startMinutes": 570,
+        "durationMinutes": 70
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "シアター６",
+        "startMinutes": 1210,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 535,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 1050,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 1220,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "シアター５",
+        "startMinutes": 965,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "シアター３",
+        "startMinutes": 935,
+        "durationMinutes": 110
       }
     ],
     "2026-12-20": [
       {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 680,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 835,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 1090,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 1245,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 720,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 1080,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 1260,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【吹替】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 540,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【吹替】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 900,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター４",
+        "startMinutes": 580,
+        "durationMinutes": 170
+      },
+      {
         "movieTitle": "【吹替】アベンジャーズ／ドゥームズデイ",
         "screen": "シアター４",
         "startMinutes": 780,
@@ -871,26 +897,1238 @@
         "screen": "シアター９",
         "startMinutes": 1240,
         "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【InfinityVision吹替】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター９",
+        "startMinutes": 825,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
+        "screen": "シアター６",
+        "startMinutes": 770,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
+        "screen": "シアター３",
+        "startMinutes": 1255,
+        "durationMinutes": 105
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター７",
+        "startMinutes": 575,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター７",
+        "startMinutes": 985,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 585,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 740,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 905,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 1070,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 1230,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "機動戦士ｶﾞﾝﾀﾞﾑ 閃光のﾊｻｳｪｲ ｷﾙｹｰの魔女＜期間限定再上映＞",
+        "screen": "シアター５",
+        "startMinutes": 1145,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 545,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター９",
+        "startMinutes": 620,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター８",
+        "startMinutes": 755,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 880,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター６",
+        "startMinutes": 930,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 990,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 1065,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 1205,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター５",
+        "startMinutes": 525,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター５",
+        "startMinutes": 1000,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "シアター６",
+        "startMinutes": 625,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【字幕】セブン＜4K版＞",
+        "screen": "シアター５",
+        "startMinutes": 670,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "シアター５",
+        "startMinutes": 1285,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "【吹替】ラブル＆クルー IN シアター 2026",
+        "screen": "シアター６",
+        "startMinutes": 530,
+        "durationMinutes": 70
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "シアター６",
+        "startMinutes": 1275,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 565,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター５",
+        "startMinutes": 830,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 1200,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "シアター６",
+        "startMinutes": 1115,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "シアター３",
+        "startMinutes": 730,
+        "durationMinutes": 110
       }
     ],
     "2026-12-21": [
       {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 700,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 850,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 1110,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 1260,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 780,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター８",
+        "startMinutes": 1040,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 1200,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【吹替】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 595,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【吹替】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 975,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター３",
+        "startMinutes": 625,
+        "durationMinutes": 170
+      },
+      {
         "movieTitle": "【吹替】アベンジャーズ／ドゥームズデイ",
         "screen": "シアター４",
-        "startMinutes": 780,
+        "startMinutes": 910,
         "durationMinutes": 170
       },
       {
         "movieTitle": "【InfinityVision字幕】アベンジャーズ／ドゥームズデイ",
         "screen": "シアター９",
-        "startMinutes": 1030,
+        "startMinutes": 1000,
         "durationMinutes": 170
       },
       {
         "movieTitle": "【InfinityVision字幕】アベンジャーズ／ドゥームズデイ",
         "screen": "シアター９",
+        "startMinutes": 1210,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【InfinityVision吹替】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター９",
+        "startMinutes": 795,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
+        "screen": "シアター６",
+        "startMinutes": 930,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
+        "screen": "シアター４",
+        "startMinutes": 1285,
+        "durationMinutes": 105
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター７",
+        "startMinutes": 590,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター７",
+        "startMinutes": 1010,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 590,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 750,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 905,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 1060,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 1230,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "機動戦士ｶﾞﾝﾀﾞﾑ 閃光のﾊｻｳｪｲ ｷﾙｹｰの魔女＜期間限定再上映＞",
+        "screen": "シアター５",
+        "startMinutes": 1225,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター９",
+        "startMinutes": 600,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 720,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 820,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 1025,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 1100,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 1215,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター５",
+        "startMinutes": 925,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター５",
+        "startMinutes": 1080,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "シアター６",
+        "startMinutes": 1090,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【字幕】セブン＜4K版＞",
+        "screen": "シアター６",
+        "startMinutes": 770,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "シアター５",
+        "startMinutes": 590,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "【吹替】ラブル＆クルー IN シアター 2026",
+        "screen": "シアター８",
+        "startMinutes": 590,
+        "durationMinutes": 70
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "シアター６",
         "startMinutes": 1240,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 685,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 860,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 1220,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "シアター６",
+        "startMinutes": 610,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "シアター５",
+        "startMinutes": 755,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "シアター４",
+        "startMinutes": 585,
+        "durationMinutes": 110
+      }
+    ],
+    "2026-12-22": [
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 700,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 850,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 1105,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 1255,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 805,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター８",
+        "startMinutes": 1050,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 1200,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【吹替】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 605,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【吹替】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 1000,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター４",
+        "startMinutes": 910,
         "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【吹替】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター３",
+        "startMinutes": 630,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【InfinityVision字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター９",
+        "startMinutes": 1015,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【InfinityVision字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター９",
+        "startMinutes": 1210,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【InfinityVision吹替】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター９",
+        "startMinutes": 800,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
+        "screen": "シアター８",
+        "startMinutes": 1235,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
+        "screen": "シアター６",
+        "startMinutes": 1275,
+        "durationMinutes": 105
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター７",
+        "startMinutes": 590,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター７",
+        "startMinutes": 1005,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 590,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 750,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 905,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 1060,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 1230,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "機動戦士ｶﾞﾝﾀﾞﾑ 閃光のﾊｻｳｪｲ ｷﾙｹｰの魔女＜期間限定再上映＞",
+        "screen": "シアター５",
+        "startMinutes": 1250,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター９",
+        "startMinutes": 610,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 725,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 820,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 1010,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 1100,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 1215,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター５",
+        "startMinutes": 625,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター５",
+        "startMinutes": 945,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん＜公開記念舞台挨拶LV＞",
+        "screen": "シアター６",
+        "startMinutes": 915,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん＜公開記念舞台挨拶LV＞",
+        "screen": "シアター６",
+        "startMinutes": 1110,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "【字幕】セブン＜4K版＞",
+        "screen": "シアター５",
+        "startMinutes": 780,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "シアター６",
+        "startMinutes": 745,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "【吹替】ラブル＆クルー IN シアター 2026",
+        "screen": "シアター８",
+        "startMinutes": 615,
+        "durationMinutes": 70
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "シアター６",
+        "startMinutes": 585,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "楽園追放　心のレゾナンス",
+        "screen": "シアター４",
+        "startMinutes": 1285,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 710,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 880,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "シアター５",
+        "startMinutes": 1095,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "シアター４",
+        "startMinutes": 595,
+        "durationMinutes": 110
+      }
+    ],
+    "2026-12-23": [
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 700,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 850,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 1115,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 1265,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 765,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 945,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター８",
+        "startMinutes": 1220,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【吹替】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 585,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【吹替】デューン　砂の惑星PART3",
+        "screen": "シアター８",
+        "startMinutes": 860,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター３",
+        "startMinutes": 640,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【吹替】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター４",
+        "startMinutes": 910,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【InfinityVision字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター９",
+        "startMinutes": 1005,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【InfinityVision字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター９",
+        "startMinutes": 1200,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【InfinityVision吹替】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター９",
+        "startMinutes": 805,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
+        "screen": "シアター６",
+        "startMinutes": 760,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
+        "screen": "シアター４",
+        "startMinutes": 1285,
+        "durationMinutes": 105
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター７",
+        "startMinutes": 590,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター７",
+        "startMinutes": 1010,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 590,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 750,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 905,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 1060,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 1230,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "機動戦士ｶﾞﾝﾀﾞﾑ 閃光のﾊｻｳｪｲ ｷﾙｹｰの魔女＜期間限定再上映＞",
+        "screen": "シアター５",
+        "startMinutes": 1225,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター９",
+        "startMinutes": 605,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 720,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 840,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 1025,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 1100,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 1215,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター５",
+        "startMinutes": 755,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター５",
+        "startMinutes": 1080,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "シアター６",
+        "startMinutes": 930,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【字幕】セブン＜4K版＞",
+        "screen": "シアター６",
+        "startMinutes": 1075,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "シアター５",
+        "startMinutes": 600,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "【吹替】ラブル＆クルー IN シアター 2026",
+        "screen": "シアター８",
+        "startMinutes": 595,
+        "durationMinutes": 70
+      },
+      {
+        "movieTitle": "魔法使いの夜",
+        "screen": "シアター６",
+        "startMinutes": 1235,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 685,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 1050,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター１",
+        "startMinutes": 1260,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "純愛上等！＜再上映＞",
+        "screen": "シアター１",
+        "startMinutes": 1125,
+        "durationMinutes": 115
+      },
+      {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "シアター６",
+        "startMinutes": 600,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "シアター５",
+        "startMinutes": 915,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "シアター４",
+        "startMinutes": 585,
+        "durationMinutes": 110
+      }
+    ],
+    "2026-12-24": [
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 700,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 955,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 1110,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "シアター７",
+        "startMinutes": 1260,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 810,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 1005,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 1200,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【吹替】デューン　砂の惑星PART3",
+        "screen": "シアター１",
+        "startMinutes": 615,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【吹替】デューン　砂の惑星PART3",
+        "screen": "シアター８",
+        "startMinutes": 920,
+        "durationMinutes": 160
+      },
+      {
+        "movieTitle": "【字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター３",
+        "startMinutes": 620,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【吹替】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター４",
+        "startMinutes": 910,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【InfinityVision字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター９",
+        "startMinutes": 1015,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【InfinityVision字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター９",
+        "startMinutes": 1210,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "【InfinityVision吹替】アベンジャーズ／ドゥームズデイ",
+        "screen": "シアター９",
+        "startMinutes": 800,
+        "durationMinutes": 170
+      },
+      {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
+        "screen": "シアター６",
+        "startMinutes": 1200,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
+        "screen": "シアター４",
+        "startMinutes": 1290,
+        "durationMinutes": 105
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター７",
+        "startMinutes": 595,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター７",
+        "startMinutes": 850,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 600,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 755,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 915,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 1080,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
+        "screen": "シアター２",
+        "startMinutes": 1235,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "機動戦士ｶﾞﾝﾀﾞﾑ 閃光のﾊｻｳｪｲ ｷﾙｹｰの魔女＜期間限定再上映＞",
+        "screen": "シアター５",
+        "startMinutes": 1280,
+        "durationMinutes": 120
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター９",
+        "startMinutes": 605,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 715,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 825,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 1025,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター４",
+        "startMinutes": 1105,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "シアター３",
+        "startMinutes": 1215,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター５",
+        "startMinutes": 740,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【吹替】ビリーと魔法のはじまり",
+        "screen": "シアター５",
+        "startMinutes": 975,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "シアター６",
+        "startMinutes": 1050,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【字幕】セブン＜4K版＞",
+        "screen": "シアター６",
+        "startMinutes": 890,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "君の話",
+        "screen": "シアター５",
+        "startMinutes": 590,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "【吹替】ラブル＆クルー IN シアター 2026",
+        "screen": "シアター５",
+        "startMinutes": 885,
+        "durationMinutes": 70
+      },
+      {
+        "movieTitle": "『魔法使いの夜』公開御礼舞台挨拶　全国同時生中継",
+        "screen": "シアター６",
+        "startMinutes": 655,
+        "durationMinutes": 185
+      },
+      {
+        "movieTitle": "楽園追放　心のレゾナンス",
+        "screen": "シアター８",
+        "startMinutes": 590,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 750,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 1100,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ゴジラ－0．0",
+        "screen": "シアター８",
+        "startMinutes": 1270,
+        "durationMinutes": 150
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "シアター５",
+        "startMinutes": 1125,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "シアター４",
+        "startMinutes": 585,
+        "durationMinutes": 110
       }
     ]
   },
@@ -903,8 +2141,8 @@
     },
     {
       "movieTitle": "【字幕】レニン　復讐の血戦",
-      "screen": "シアター５",
-      "startMinutes": 1055,
+      "screen": "シアター８",
+      "startMinutes": 1230,
       "durationMinutes": 170
     },
     {
@@ -934,7 +2172,7 @@
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "シアター８",
-      "startMinutes": 660,
+      "startMinutes": 685,
       "durationMinutes": 135
     },
     {
@@ -970,7 +2208,7 @@
     {
       "movieTitle": "機動戦士ｶﾞﾝﾀﾞﾑ 閃光のﾊｻｳｪｲ ｷﾙｹｰの魔女＜期間限定再上映＞",
       "screen": "シアター５",
-      "startMinutes": 1260,
+      "startMinutes": 585,
       "durationMinutes": 120
     },
     {
@@ -1030,7 +2268,7 @@
     {
       "movieTitle": "【字幕】レイ・ガン",
       "screen": "シアター７",
-      "startMinutes": 595,
+      "startMinutes": 590,
       "durationMinutes": 130
     },
     {
@@ -1048,7 +2286,7 @@
     {
       "movieTitle": "【吹替】ビリーと魔法のはじまり",
       "screen": "シアター２",
-      "startMinutes": 1250,
+      "startMinutes": 1235,
       "durationMinutes": 125
     },
     {
@@ -1088,21 +2326,21 @@
       "durationMinutes": 145
     },
     {
-      "movieTitle": "ワンダンス",
-      "screen": "シアター８",
-      "startMinutes": 1240,
-      "durationMinutes": 140
-    },
-    {
       "movieTitle": "タコピーの原罪　ありがとう、また明日",
       "screen": "シアター５",
-      "startMinutes": 865,
+      "startMinutes": 890,
       "durationMinutes": 165
     },
     {
-      "movieTitle": "【吹替】ラブル＆クルー IN シアター 2026",
+      "movieTitle": "L’Arc－en－Ciel 35th L’Anniversary TOUR LIVE VIEWING",
       "screen": "シアター５",
-      "startMinutes": 605,
+      "startMinutes": 1110,
+      "durationMinutes": 210
+    },
+    {
+      "movieTitle": "【吹替】ラブル＆クルー IN シアター 2026",
+      "screen": "シアター８",
+      "startMinutes": 595,
       "durationMinutes": 70
     },
     {
@@ -1114,7 +2352,7 @@
     {
       "movieTitle": "魔法使いの夜",
       "screen": "シアター５",
-      "startMinutes": 705,
+      "startMinutes": 730,
       "durationMinutes": 140
     },
     {
@@ -1130,12 +2368,6 @@
       "durationMinutes": 115
     },
     {
-      "movieTitle": "楽園追放　心のレゾナンス",
-      "screen": "シアター３",
-      "startMinutes": 590,
-      "durationMinutes": 140
-    },
-    {
       "movieTitle": "ゴジラ－0．0",
       "screen": "シアター３",
       "startMinutes": 1050,
@@ -1144,14 +2376,20 @@
     {
       "movieTitle": "ゴジラ－0．0",
       "screen": "シアター３",
-      "startMinutes": 1220,
+      "startMinutes": 1225,
       "durationMinutes": 150
     },
     {
-      "movieTitle": "ママがもうこの世界にいなくても　私の命の日記＜舞台挨拶中継＞",
+      "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+      "screen": "シアター３",
+      "startMinutes": 595,
+      "durationMinutes": 130
+    },
+    {
+      "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
       "screen": "シアター２",
       "startMinutes": 1060,
-      "durationMinutes": 170
+      "durationMinutes": 135
     },
     {
       "movieTitle": "映画ちいかわ　人魚の島のひみつ",
