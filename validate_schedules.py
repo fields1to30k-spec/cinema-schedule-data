@@ -58,6 +58,7 @@ def validate_all(strict=False, target_chain=None, check_today=False):
         unique_movies = set()
         total_showtimes = 0
         invalid_items = 0
+        invalid_details = []
 
         for date_str, shows in dates.items():
             total_showtimes += len(shows)
@@ -65,10 +66,9 @@ def validate_all(strict=False, target_chain=None, check_today=False):
                 title = s.get("movieTitle", "")
                 s_min = s.get("startMinutes", -1)
                 dur = s.get("durationMinutes", -1)
-if not title or not (0 <= s_min <= 1800) or not (1 <= dur <= 480):
-    invalid_items += 1
-    warnings.append(f"    詳細: {date_str} / {title} / start={s_min}, dur={dur}")
-
+                if not title or not (0 <= s_min <= 1800) or not (1 <= dur <= 480):
+                    invalid_items += 1
+                    invalid_details.append(f"    詳細: {date_str} / {title} / start={s_min}, dur={dur}")
                 else:
                     unique_movies.add(title)
 
@@ -86,6 +86,7 @@ if not title or not (0 <= s_min <= 1800) or not (1 <= dur <= 480):
         elif invalid_items > 0:
             status = f"WARN(不正値{invalid_items}件)"
             warnings.append(f"[{chain}] {theater}: 時間データの異常が {invalid_items} 件あります")
+            warnings.extend(invalid_details)
         elif total_showtimes >= 30 and movie_count <= 2:
             status = f"WARN(分離疑い:{movie_count})"
             warnings.append(f"[{chain}] {theater}: 上映{total_showtimes}回に対し作品数が {movie_count} 件のみ（タイトル分離バグ疑い）")
@@ -105,7 +106,7 @@ if not title or not (0 <= s_min <= 1800) or not (1 <= dur <= 480):
     if warnings:
         print("【警告詳細】")
         for w in warnings:
-            print(f"  - {w}")
+            print(w if w.startswith(" ") else f"  - {w}")
 
     if strict and (errors or warnings):
         sys.exit(1)
