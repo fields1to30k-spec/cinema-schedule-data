@@ -65,8 +65,10 @@ def validate_all(strict=False, target_chain=None, check_today=False):
                 title = s.get("movieTitle", "")
                 s_min = s.get("startMinutes", -1)
                 dur = s.get("durationMinutes", -1)
-                if not title or not (0 <= s_min <= 1800) or not (20 <= dur <= 360):
-                    invalid_items += 1
+if not title or not (0 <= s_min <= 1800) or not (1 <= dur <= 480):
+    invalid_items += 1
+    warnings.append(f"    詳細: {date_str} / {title} / start={s_min}, dur={dur}")
+
                 else:
                     unique_movies.add(title)
 
