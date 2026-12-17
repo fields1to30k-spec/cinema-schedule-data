@@ -51,6 +51,29 @@ jobs:
       - name: Fetch Other Schedules
         run: python -u fetch_other.py
 
+      - name: Stamp Updated Times
+        run: |
+          python -u - <<'EOF'
+          import glob, json, os
+          from datetime import datetime, timezone, timedelta
+
+          JST = timezone(timedelta(hours=9))
+          today = datetime.now(JST).strftime("%Y-%m-%d")
+          count = 0
+
+          for path in sorted(glob.glob("data/*/*.json")):
+              with open(path, "r", encoding="utf-8") as f:
+                  data = json.load(f)
+              if data.get("updated_at") == today:
+                  mtime = datetime.fromtimestamp(os.path.getmtime(path), JST)
+                  data["updated_at"] = mtime.strftime("%Y-%m-%d %H:%M")
+                  with open(path, "w", encoding="utf-8") as f:
+                      json.dump(data, f, ensure_ascii=False, indent=2)
+                  count += 1
+
+          print(f"Stamped updated_at time on {count} JSON files.")
+          EOF
+
       - name: Validate Schedule JSONs
         run: python -u validate_schedules.py
 
