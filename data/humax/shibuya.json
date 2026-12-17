@@ -1,7 +1,7 @@
 {
   "theater": "渋谷HUMAXシネマ",
   "area": "東京",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "dates": {
     "2026-12-18": [
       {
@@ -213,81 +213,81 @@
         "durationMinutes": 116
       }
     ],
-    "2026-12-17": [
+    "2026-12-24": [
       {
-        "movieTitle": "お姉ちゃんの翠くん",
+        "movieTitle": "人生を変えたコント",
         "screen": "通常上映",
-        "startMinutes": 820,
-        "durationMinutes": 114
+        "startMinutes": 530,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 810,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1240,
+        "durationMinutes": 116
       },
       {
         "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
-        "startMinutes": 960,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 1100,
+        "startMinutes": 950,
         "durationMinutes": 114
       },
       {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
-        "startMinutes": 1240,
+        "startMinutes": 1090,
         "durationMinutes": 124
       },
       {
         "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
         "screen": "字幕",
-        "startMinutes": 680,
+        "startMinutes": 670,
         "durationMinutes": 116
-      },
-      {
-        "movieTitle": "このごにおよんで愛など",
-        "screen": "通常上映",
-        "startMinutes": 525,
-        "durationMinutes": 128
       }
     ]
   },
   "showtimes": [
     {
-      "movieTitle": "お姉ちゃんの翠くん",
+      "movieTitle": "人生を変えたコント",
       "screen": "通常上映",
-      "startMinutes": 820,
-      "durationMinutes": 114
+      "startMinutes": 530,
+      "durationMinutes": 116
+    },
+    {
+      "movieTitle": "人生を変えたコント",
+      "screen": "通常上映",
+      "startMinutes": 810,
+      "durationMinutes": 116
+    },
+    {
+      "movieTitle": "人生を変えたコント",
+      "screen": "通常上映",
+      "startMinutes": 1240,
+      "durationMinutes": 116
     },
     {
       "movieTitle": "お姉ちゃんの翠くん",
       "screen": "通常上映",
-      "startMinutes": 960,
-      "durationMinutes": 114
-    },
-    {
-      "movieTitle": "お姉ちゃんの翠くん",
-      "screen": "通常上映",
-      "startMinutes": 1100,
+      "startMinutes": 950,
       "durationMinutes": 114
     },
     {
       "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
       "screen": "通常上映",
-      "startMinutes": 1240,
+      "startMinutes": 1090,
       "durationMinutes": 124
     },
     {
       "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
       "screen": "字幕",
-      "startMinutes": 680,
+      "startMinutes": 670,
       "durationMinutes": 116
-    },
-    {
-      "movieTitle": "このごにおよんで愛など",
-      "screen": "通常上映",
-      "startMinutes": 525,
-      "durationMinutes": 128
     }
   ]
 }

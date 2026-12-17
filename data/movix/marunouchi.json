@@ -1,100 +1,8 @@
 {
   "theater": "丸の内ピカデリー",
   "area": "東京",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "dates": {
-    "2026-12-17": [
-      {
-        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-        "screen": "シアター１",
-        "startMinutes": 960,
-        "durationMinutes": 100
-      },
-      {
-        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-        "screen": "シアター１",
-        "startMinutes": 1090,
-        "durationMinutes": 100
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "シアター１",
-        "startMinutes": 510,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "シアター１",
-        "startMinutes": 1220,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "【DolbyCinema】機動戦士ｶﾞﾝﾀﾞﾑ 閃光のﾊｻｳｪｲ ｷﾙｹｰの魔女<再上映>",
-        "screen": "DolbyCinema",
-        "startMinutes": 1035,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "【DolbyCinema吹替】ビリーと魔法のはじまり",
-        "screen": "DolbyCinema",
-        "startMinutes": 710,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "シアター１",
-        "startMinutes": 620,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "【字幕】セブン＜4K版＞",
-        "screen": "シアター２",
-        "startMinutes": 1065,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "シアター２",
-        "startMinutes": 900,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "【字幕】ハウスメイド",
-        "screen": "シアター２",
-        "startMinutes": 725,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "タコピーの原罪　ありがとう、また明日",
-        "screen": "シアター２",
-        "startMinutes": 530,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "【DolbyCinema】楽園追放　心のレゾナンス",
-        "screen": "DolbyCinema",
-        "startMinutes": 540,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "【DolbyCinema】映画『聲の形』＜10周年記念再上映＞",
-        "screen": "DolbyCinema",
-        "startMinutes": 1185,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "白鳥とコウモリ",
-        "screen": "シアター１",
-        "startMinutes": 775,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "【DolbyCinema字幕】Michael／マイケル",
-        "screen": "DolbyCinema",
-        "startMinutes": 860,
-        "durationMinutes": 145
-      }
-    ],
     "2026-12-18": [
       {
         "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
@@ -864,94 +772,64 @@
   },
   "showtimes": [
     {
-      "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-      "screen": "シアター１",
-      "startMinutes": 960,
-      "durationMinutes": 100
+      "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
+      "screen": "DolbyCinema",
+      "startMinutes": 570,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
+      "screen": "DolbyCinema",
+      "startMinutes": 770,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
+      "screen": "DolbyCinema",
+      "startMinutes": 970,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
+      "screen": "DolbyCinema",
+      "startMinutes": 1170,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
+      "screen": "シアター２",
+      "startMinutes": 1040,
+      "durationMinutes": 140
     },
     {
       "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-      "screen": "シアター１",
-      "startMinutes": 1090,
+      "screen": "シアター２",
+      "startMinutes": 605,
       "durationMinutes": 100
     },
     {
       "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-      "screen": "シアター１",
-      "startMinutes": 510,
+      "screen": "シアター２",
+      "startMinutes": 500,
       "durationMinutes": 80
-    },
-    {
-      "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-      "screen": "シアター１",
-      "startMinutes": 1220,
-      "durationMinutes": 80
-    },
-    {
-      "movieTitle": "【DolbyCinema】機動戦士ｶﾞﾝﾀﾞﾑ 閃光のﾊｻｳｪｲ ｷﾙｹｰの魔女<再上映>",
-      "screen": "DolbyCinema",
-      "startMinutes": 1035,
-      "durationMinutes": 120
-    },
-    {
-      "movieTitle": "【DolbyCinema吹替】ビリーと魔法のはじまり",
-      "screen": "DolbyCinema",
-      "startMinutes": 710,
-      "durationMinutes": 120
     },
     {
       "movieTitle": "お姉ちゃんの翠くん",
-      "screen": "シアター１",
-      "startMinutes": 620,
+      "screen": "シアター２",
+      "startMinutes": 730,
       "durationMinutes": 125
     },
     {
       "movieTitle": "【字幕】セブン＜4K版＞",
       "screen": "シアター２",
-      "startMinutes": 1065,
+      "startMinutes": 1210,
       "durationMinutes": 135
     },
     {
       "movieTitle": "君の話",
       "screen": "シアター２",
-      "startMinutes": 900,
+      "startMinutes": 880,
       "durationMinutes": 130
-    },
-    {
-      "movieTitle": "【字幕】ハウスメイド",
-      "screen": "シアター２",
-      "startMinutes": 725,
-      "durationMinutes": 140
-    },
-    {
-      "movieTitle": "タコピーの原罪　ありがとう、また明日",
-      "screen": "シアター２",
-      "startMinutes": 530,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "【DolbyCinema】楽園追放　心のレゾナンス",
-      "screen": "DolbyCinema",
-      "startMinutes": 540,
-      "durationMinutes": 140
-    },
-    {
-      "movieTitle": "【DolbyCinema】映画『聲の形』＜10周年記念再上映＞",
-      "screen": "DolbyCinema",
-      "startMinutes": 1185,
-      "durationMinutes": 140
-    },
-    {
-      "movieTitle": "白鳥とコウモリ",
-      "screen": "シアター１",
-      "startMinutes": 775,
-      "durationMinutes": 155
-    },
-    {
-      "movieTitle": "【DolbyCinema字幕】Michael／マイケル",
-      "screen": "DolbyCinema",
-      "startMinutes": 860,
-      "durationMinutes": 145
     }
   ]
 }

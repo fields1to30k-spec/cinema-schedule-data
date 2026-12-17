@@ -1,7 +1,7 @@
 {
   "theater": "池袋HUMAXシネマズ",
   "area": "東京",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "dates": {
     "2026-12-18": [
       {
@@ -15,6 +15,12 @@
         "screen": "通常上映",
         "startMinutes": 1255,
         "durationMinutes": 119
+      },
+      {
+        "movieTitle": "フェイスレス",
+        "screen": "字幕",
+        "startMinutes": 1245,
+        "durationMinutes": 100
       },
       {
         "movieTitle": "VIVANT",
@@ -127,6 +133,12 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "フェイスレス",
+        "screen": "字幕",
+        "startMinutes": 1105,
+        "durationMinutes": 100
+      },
+      {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
         "startMinutes": 570,
@@ -217,6 +229,12 @@
         "durationMinutes": 55
       },
       {
+        "movieTitle": "銀河鉄道999（1979）",
+        "screen": "通常上映",
+        "startMinutes": 585,
+        "durationMinutes": 129
+      },
+      {
         "movieTitle": "ガタカ",
         "screen": "字幕",
         "startMinutes": 1110,
@@ -227,12 +245,6 @@
         "screen": "通常上映",
         "startMinutes": 750,
         "durationMinutes": 120
-      },
-      {
-        "movieTitle": "銀河鉄道999（1979）",
-        "screen": "通常上映",
-        "startMinutes": 585,
-        "durationMinutes": 129
       },
       {
         "movieTitle": "未知との遭遇　ファイナル・カット版",
@@ -247,6 +259,12 @@
         "screen": "通常上映",
         "startMinutes": 755,
         "durationMinutes": 119
+      },
+      {
+        "movieTitle": "フェイスレス",
+        "screen": "字幕",
+        "startMinutes": 1120,
+        "durationMinutes": 100
       },
       {
         "movieTitle": "VIVANT",
@@ -351,6 +369,12 @@
         "screen": "通常上映",
         "startMinutes": 1230,
         "durationMinutes": 119
+      },
+      {
+        "movieTitle": "フェイスレス",
+        "screen": "字幕",
+        "startMinutes": 1245,
+        "durationMinutes": 100
       },
       {
         "movieTitle": "VIVANT",
@@ -469,6 +493,12 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "フェイスレス",
+        "screen": "字幕",
+        "startMinutes": 1245,
+        "durationMinutes": 100
+      },
+      {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
         "startMinutes": 615,
@@ -579,6 +609,12 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "フェイスレス",
+        "screen": "字幕",
+        "startMinutes": 1245,
+        "durationMinutes": 100
+      },
+      {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
         "startMinutes": 615,
@@ -681,7 +717,25 @@
         "durationMinutes": 159
       }
     ],
-    "2026-12-17": [
+    "2026-12-24": [
+      {
+        "movieTitle": "HAWKS THE MOVIE 2026",
+        "screen": "通常上映",
+        "startMinutes": 920,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "HAWKS THE MOVIE 2026",
+        "screen": "通常上映",
+        "startMinutes": 1245,
+        "durationMinutes": 119
+      },
+      {
+        "movieTitle": "フェイスレス",
+        "screen": "字幕",
+        "startMinutes": 1260,
+        "durationMinutes": 100
+      },
       {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
@@ -691,7 +745,7 @@
       {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
-        "startMinutes": 685,
+        "startMinutes": 740,
         "durationMinutes": 148
       },
       {
@@ -704,6 +758,12 @@
         "movieTitle": "VIVANT",
         "screen": "通常上映",
         "startMinutes": 985,
+        "durationMinutes": 148
+      },
+      {
+        "movieTitle": "VIVANT",
+        "screen": "通常上映",
+        "startMinutes": 1065,
         "durationMinutes": 148
       },
       {
@@ -749,12 +809,6 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 860,
-        "durationMinutes": 135
-      },
-      {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "通常上映",
         "startMinutes": 1120,
@@ -769,36 +823,48 @@
       {
         "movieTitle": "恋する地球人　劇場特別版",
         "screen": "通常上映",
-        "startMinutes": 1020,
+        "startMinutes": 860,
+        "durationMinutes": 102
+      },
+      {
+        "movieTitle": "恋する地球人　劇場特別版",
+        "screen": "通常上映",
+        "startMinutes": 990,
         "durationMinutes": 102
       },
       {
         "movieTitle": "レニン　復讐の血戦",
         "screen": "字幕",
-        "startMinutes": 870,
+        "startMinutes": 555,
         "durationMinutes": 159
       },
       {
-        "movieTitle": "NOFX：40 Years of Fuckin’ Up",
-        "screen": "字幕",
-        "startMinutes": 530,
-        "durationMinutes": 126
-      },
-      {
-        "movieTitle": "地獄の木馬3",
+        "movieTitle": "少年ハリウッド「HOLLY STAGE FOR YOU」完全版",
         "screen": "通常上映",
-        "startMinutes": 1170,
-        "durationMinutes": 69
-      },
-      {
-        "movieTitle": "地獄の木馬3",
-        "screen": "通常上映",
-        "startMinutes": 1080,
-        "durationMinutes": 69
+        "startMinutes": 1140,
+        "durationMinutes": 58
       }
     ]
   },
   "showtimes": [
+    {
+      "movieTitle": "HAWKS THE MOVIE 2026",
+      "screen": "通常上映",
+      "startMinutes": 880,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "HAWKS THE MOVIE 2026",
+      "screen": "通常上映",
+      "startMinutes": 1255,
+      "durationMinutes": 119
+    },
+    {
+      "movieTitle": "フェイスレス",
+      "screen": "字幕",
+      "startMinutes": 1245,
+      "durationMinutes": 100
+    },
     {
       "movieTitle": "VIVANT",
       "screen": "通常上映",
@@ -808,7 +874,7 @@
     {
       "movieTitle": "VIVANT",
       "screen": "通常上映",
-      "startMinutes": 685,
+      "startMinutes": 755,
       "durationMinutes": 148
     },
     {
@@ -821,6 +887,12 @@
       "movieTitle": "VIVANT",
       "screen": "通常上映",
       "startMinutes": 985,
+      "durationMinutes": 148
+    },
+    {
+      "movieTitle": "VIVANT",
+      "screen": "通常上映",
+      "startMinutes": 1065,
       "durationMinutes": 148
     },
     {
@@ -862,13 +934,7 @@
     {
       "movieTitle": "ゴジラ－0.0",
       "screen": "通常上映",
-      "startMinutes": 570,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "ゴジラ－0.0",
-      "screen": "通常上映",
-      "startMinutes": 860,
+      "startMinutes": 590,
       "durationMinutes": 135
     },
     {
@@ -880,38 +946,26 @@
     {
       "movieTitle": "恋する地球人　劇場特別版",
       "screen": "通常上映",
-      "startMinutes": 730,
+      "startMinutes": 750,
       "durationMinutes": 102
     },
     {
       "movieTitle": "恋する地球人　劇場特別版",
       "screen": "通常上映",
-      "startMinutes": 1020,
+      "startMinutes": 935,
+      "durationMinutes": 102
+    },
+    {
+      "movieTitle": "恋する地球人　劇場特別版",
+      "screen": "通常上映",
+      "startMinutes": 1080,
       "durationMinutes": 102
     },
     {
       "movieTitle": "レニン　復讐の血戦",
       "screen": "字幕",
-      "startMinutes": 870,
+      "startMinutes": 570,
       "durationMinutes": 159
-    },
-    {
-      "movieTitle": "NOFX：40 Years of Fuckin’ Up",
-      "screen": "字幕",
-      "startMinutes": 530,
-      "durationMinutes": 126
-    },
-    {
-      "movieTitle": "地獄の木馬3",
-      "screen": "通常上映",
-      "startMinutes": 1170,
-      "durationMinutes": 69
-    },
-    {
-      "movieTitle": "地獄の木馬3",
-      "screen": "通常上映",
-      "startMinutes": 1080,
-      "durationMinutes": 69
     }
   ]
 }
