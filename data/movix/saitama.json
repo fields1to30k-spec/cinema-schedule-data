@@ -1,7 +1,7 @@
 {
   "theater": "MOVIXさいたま",
   "area": "埼玉",
-  "updated_at": "2026-12-18 09:33",
+  "updated_at": "2026-12-18 21:07",
   "dates": {
     "2026-12-18": [
       {
@@ -378,6 +378,18 @@
       }
     ],
     "2026-12-19": [
+      {
+        "movieTitle": "「2026-2027 ＆TEAM CONCERT TOUR ’Mark on You‘」LV",
+        "screen": "シアター１０",
+        "startMinutes": 1080,
+        "durationMinutes": 195
+      },
+      {
+        "movieTitle": "「2026-2027 ＆TEAM CONCERT TOUR ’Mark on You‘」LV",
+        "screen": "シアター１２",
+        "startMinutes": 1080,
+        "durationMinutes": 195
+      },
       {
         "movieTitle": "阪神タイガース THE OFFICIAL MOVIE 2026 ～熱覇の記憶～",
         "screen": "シアター５",

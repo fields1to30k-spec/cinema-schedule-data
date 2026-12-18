@@ -1,7 +1,7 @@
 {
   "theater": "ユナイテッド・シネマ テラスモール松戸",
   "area": "千葉",
-  "updated_at": "2026-12-18 09:25",
+  "updated_at": "2026-12-18 21:01",
   "dates": {
     "2026-12-18": [
       {
@@ -1026,6 +1026,12 @@
         "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
         "screen": "通常上映",
         "startMinutes": 1200,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
+        "screen": "通常上映",
+        "startMinutes": 960,
         "durationMinutes": 130
       }
     ],

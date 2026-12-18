@@ -1,7 +1,7 @@
 {
   "theater": "TOHOシネマズ 池袋",
   "area": "東京",
-  "updated_at": "2026-12-18 09:19",
+  "updated_at": "2026-12-18 20:55",
   "dates": {
     "2026-12-18": [
       {
@@ -391,6 +391,12 @@
     ],
     "2026-12-19": [
       {
+        "movieTitle": "すとろべりーめもりー　Ｖｏｌ．１０ｔｈ　ａｎｎｉｖｅｒｓａｒｙ　～すとぷり　ＡＲＥＮＡ（発声ＯＫ）",
+        "screen": "スクリーン７",
+        "startMinutes": 900,
+        "durationMinutes": 180
+      },
+      {
         "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・ＳｃｒｅｅｎＸ・ＡＴＭＯＳ・字幕版）",
         "screen": "スクリーン１０",
         "startMinutes": 480,
@@ -515,6 +521,18 @@
         "screen": "スクリーン２",
         "startMinutes": 630,
         "durationMinutes": 160
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "スクリーン６",
+        "startMinutes": 835,
+        "durationMinutes": 155
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "スクリーン６",
+        "startMinutes": 1030,
+        "durationMinutes": 141
       },
       {
         "movieTitle": "人生を変えたコント",
@@ -752,6 +770,12 @@
       }
     ],
     "2026-12-20": [
+      {
+        "movieTitle": "すとろべりーめもりー　Ｖｏｌ．１０ｔｈ　ａｎｎｉｖｅｒｓａｒｙ　～すとぷり　ＡＲＥＮＡ（発声ＯＫ）",
+        "screen": "スクリーン７",
+        "startMinutes": 720,
+        "durationMinutes": 180
+      },
       {
         "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・ＳｃｒｅｅｎＸ・ＡＴＭＯＳ・字幕版）",
         "screen": "スクリーン１０",
@@ -1997,7 +2021,7 @@
       {
         "movieTitle": "薔薇の鎖",
         "screen": "スクリーン５",
-        "startMinutes": 515,
+        "startMinutes": 520,
         "durationMinutes": 95
       },
       {

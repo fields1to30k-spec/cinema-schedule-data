@@ -1,7 +1,7 @@
 {
   "theater": "109シネマズ川崎",
   "area": "神奈川",
-  "updated_at": "2026-12-18 09:35",
+  "updated_at": "2026-12-18 21:09",
   "dates": {
     "2026-12-18": [
       {
@@ -966,6 +966,12 @@
         "movieTitle": "ラブル＆クルー IN シアター 2026",
         "screen": "吹替",
         "startMinutes": 540,
+        "durationMinutes": 55
+      },
+      {
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
+        "startMinutes": 960,
         "durationMinutes": 55
       }
     ],

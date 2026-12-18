@@ -1,7 +1,7 @@
 {
   "theater": "新宿バルト9",
   "area": "東京",
-  "updated_at": "2026-12-18 09:24",
+  "updated_at": "2026-12-18 21:00",
   "dates": {
     "2026-12-18": [
       {
@@ -772,6 +772,12 @@
         "movieTitle": "NOFX：40 Years of Fuckin’ Up",
         "screen": "字幕",
         "startMinutes": 480,
+        "durationMinutes": 126
+      },
+      {
+        "movieTitle": "NOFX：40 Years of Fuckin’ Up",
+        "screen": "字幕",
+        "startMinutes": 1080,
         "durationMinutes": 126
       }
     ],

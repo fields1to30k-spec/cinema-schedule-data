@@ -1,7 +1,7 @@
 {
   "theater": "横浜ブルク13",
   "area": "神奈川",
-  "updated_at": "2026-12-18 09:24",
+  "updated_at": "2026-12-18 21:00",
   "dates": {
     "2026-12-18": [
       {
@@ -857,6 +857,12 @@
         "screen": "通常上映",
         "startMinutes": 1170,
         "durationMinutes": 69
+      },
+      {
+        "movieTitle": "バイオレント・ナイト2",
+        "screen": "字幕",
+        "startMinutes": 1080,
+        "durationMinutes": 111
       }
     ],
     "2026-12-20": [

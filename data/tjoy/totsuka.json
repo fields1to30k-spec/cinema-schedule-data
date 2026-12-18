@@ -1,7 +1,7 @@
 {
   "theater": "T・ジョイ横浜",
   "area": "神奈川",
-  "updated_at": "2026-12-18 09:24",
+  "updated_at": "2026-12-18 21:00",
   "dates": {
     "2026-12-18": [
       {
@@ -683,6 +683,12 @@
         "screen": "通常上映",
         "startMinutes": 390,
         "durationMinutes": 130
+      },
+      {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "通常上映",
+        "startMinutes": 1080,
+        "durationMinutes": 118
       }
     ],
     "2026-12-20": [

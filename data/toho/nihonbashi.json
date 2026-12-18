@@ -1,7 +1,7 @@
 {
   "theater": "TOHOシネマズ 日本橋",
   "area": "東京",
-  "updated_at": "2026-12-18 09:19",
+  "updated_at": "2026-12-18 20:55",
   "dates": {
     "2026-12-18": [
       {
@@ -617,6 +617,12 @@
         "screen": "スクリーン２",
         "startMinutes": 440,
         "durationMinutes": 115
+      },
+      {
+        "movieTitle": "２０２６－２０２７　＆ＴＥＡＭ　ＣＯＮＣＥＲＴ　ＴＯＵＲ　Ｍａｒｋ　ｏｎ　Ｙｏｕ　ライブビューイング",
+        "screen": "スクリーン５",
+        "startMinutes": 1080,
+        "durationMinutes": 210
       }
     ],
     "2026-12-20": [

@@ -1,7 +1,7 @@
 {
   "theater": "こうのすシネマ",
   "area": "埼玉",
-  "updated_at": "2026-12-18 09:25",
+  "updated_at": "2026-12-18 21:00",
   "dates": {
     "2026-12-18": [
       {
@@ -478,6 +478,12 @@
         "movieTitle": "ガス人間第一号",
         "screen": "通常上映",
         "startMinutes": 655,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "ガス人間第一号",
+        "screen": "通常上映",
+        "startMinutes": 1080,
         "durationMinutes": 91
       }
     ],

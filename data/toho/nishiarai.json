@@ -1,7 +1,7 @@
 {
   "theater": "TOHOシネマズ 西新井",
   "area": "東京",
-  "updated_at": "2026-12-18 09:21",
+  "updated_at": "2026-12-18 20:56",
   "dates": {
     "2026-12-18": [
       {
@@ -1308,6 +1308,12 @@
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "スクリーン３",
+        "startMinutes": 705,
+        "durationMinutes": 110
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "スクリーン２",
         "startMinutes": 975,
         "durationMinutes": 110
@@ -1618,6 +1624,12 @@
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "スクリーン９",
         "startMinutes": 545,
+        "durationMinutes": 110
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "スクリーン３",
+        "startMinutes": 705,
         "durationMinutes": 110
       },
       {
@@ -1936,6 +1948,12 @@
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "スクリーン３",
+        "startMinutes": 705,
+        "durationMinutes": 110
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "スクリーン２",
         "startMinutes": 975,
         "durationMinutes": 110
@@ -2246,6 +2264,12 @@
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "スクリーン９",
         "startMinutes": 520,
+        "durationMinutes": 110
+      },
+      {
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "screen": "スクリーン３",
+        "startMinutes": 705,
         "durationMinutes": 110
       },
       {

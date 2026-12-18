@@ -1,7 +1,7 @@
 {
   "theater": "丸の内ピカデリー",
   "area": "東京",
-  "updated_at": "2026-12-18 09:31",
+  "updated_at": "2026-12-18 21:06",
   "dates": {
     "2026-12-18": [
       {
@@ -66,6 +66,12 @@
       }
     ],
     "2026-12-19": [
+      {
+        "movieTitle": "すとろべりーめもりー Vol．10th anniversary ﾃﾞｨﾚｲﾋﾞｭｰｲﾝｸﾞ",
+        "screen": "シアター１",
+        "startMinutes": 900,
+        "durationMinutes": 180
+      },
       {
         "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
         "screen": "DolbyCinema",
@@ -140,6 +146,12 @@
       }
     ],
     "2026-12-20": [
+      {
+        "movieTitle": "すとろべりーめもりー Vol．10th anniversary ﾃﾞｨﾚｲﾋﾞｭｰｲﾝｸﾞ",
+        "screen": "シアター１",
+        "startMinutes": 720,
+        "durationMinutes": 180
+      },
       {
         "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
         "screen": "DolbyCinema",
