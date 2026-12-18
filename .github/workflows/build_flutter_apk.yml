@@ -1,0 +1,66 @@
+name: Build Android APK (Manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_mode:
+        description: 'ビルドモード'
+        required: true
+        type: choice
+        options:
+          - release
+          - debug
+        default: release
+      flutter_channel:
+        description: 'Flutter チャンネル'
+        required: false
+        type: choice
+        options:
+          - stable
+          - beta
+        default: stable
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: リポジトリをチェックアウト
+        uses: actions/checkout@v4
+
+      - name: Java (JDK 17) をセットアップ
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Flutter をセットアップ
+        uses: subosito/flutter-action@v2
+        with:
+          channel: ${{ inputs.flutter_channel }}
+          cache: true
+
+      - name: バージョン確認
+        run: flutter --version
+
+      - name: 依存パッケージを取得
+        run: flutter pub get
+
+      - name: APK をビルド
+        env:
+          BUILD_MODE: ${{ inputs.build_mode }}
+        run: |
+          if [ "$BUILD_MODE" = "release" ]; then
+            flutter build apk --release
+          else
+            flutter build apk --debug
+          fi
+
+      - name: APK をアーティファクトとしてアップロード
+        uses: actions/upload-artifact@v4
+        with:
+          name: movie_hashigo-${{ inputs.build_mode }}-apk
+          path: build/app/outputs/flutter-apk/app-${{ inputs.build_mode }}.apk
+          if-no-files-found: error
+          retention-days: 14

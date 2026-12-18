@@ -1,0 +1,70 @@
+name: Test Cinema Schedule (Manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: '取得・検証する対象'
+        required: true
+        type: choice
+        options:
+          - tjoy
+          - '109'
+          - movix
+          - toho
+          - all
+        default: tjoy
+      dry_run:
+        description: 'データ保存・commit を行わず検証のみ実行'
+        required: false
+        type: boolean
+        default: true
+
+jobs:
+  test-schedule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: リポジトリをチェックアウト
+        uses: actions/checkout@v4
+
+      - name: Python をセットアップ
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          # requirements.txt がある場合は以下を有効化すると高速化できます
+          # cache: pip
+
+      - name: 依存パッケージをインストール
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then
+            pip install -r requirements.txt
+          else
+            pip install playwright
+          fi
+
+      - name: Playwright ブラウザをインストール
+        run: python -m playwright install --with-deps chromium
+
+      - name: スケジュール取得・検証を実行
+        env:
+          TARGET: ${{ inputs.target }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          echo "対象: $TARGET (dry_run=$DRY_RUN)"
+          # 以下のコマンドは実際のリポジトリ内のスクリプト名・引数に合わせて書き換えてください
+          # python fetch_schedule.py --target "$TARGET"
+
+      - name: 検証用ログ・出力ファイルを保存（任意）
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: schedule-test-${{ inputs.target }}
+          # 実際の出力フォルダ・ファイル名に合わせて調整してください
+          path: |
+            output/
+            *.log
+          if-no-files-found: warn
+          retention-days: 7
