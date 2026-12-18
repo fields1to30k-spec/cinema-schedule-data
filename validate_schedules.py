@@ -35,7 +35,7 @@ def validate_all(strict=False, target_chain=None, check_today=False):
 
     header_target = f" [{target_chain}]" if target_chain else ""
     print(f"=== スケジュールデータ検証レポート ({TODAY_STR}){header_target} ===")
-    print(f"{'チェーン':<10} | {'劇場名':<28} | {'更新日':<10} | {'日数':>2} | {'作品数':>4} | {'総回数':>5} | 判定")
+    print(f"{'チェーン':<10} | {'劇場名':<28} | {'更新日':<16} | {'日数':>2} | {'作品数':>4} | {'総回数':>5} | 判定")
     print("-" * 85)
 
     for path in json_files:
@@ -77,7 +77,7 @@ def validate_all(strict=False, target_chain=None, check_today=False):
 
         # ステータス判定
         status = "OK"
-        if check_today and updated_at != TODAY_STR:
+        if check_today and not str(updated_at).startswith(TODAY_STR):
             status = "WARN(未更新)"
             warnings.append(f"[{chain}] {theater}: updated_at={updated_at} (本日分未反映)")
         elif day_count == 0 or total_showtimes == 0:
@@ -94,7 +94,7 @@ def validate_all(strict=False, target_chain=None, check_today=False):
             status = f"WARN(作品少:{movie_count})"
             warnings.append(f"[{chain}] {theater}: 作品数が {movie_count} 件しかありません（基準:{min_expected}件以上）")
 
-        print(f"{chain:<10} | {theater:<28} | {updated_at:<10} | {day_count:>2} | {movie_count:>4} | {total_showtimes:>5} | {status}")
+        print(f"{chain:<10} | {theater:<28} | {updated_at:<16} | {day_count:>2} | {movie_count:>4} | {total_showtimes:>5} | {status}")
 
     print("-" * 85)
     print(f"検証完了: 全 {len(json_files)} 館 / エラー {len(errors)} 件 / 警告 {len(warnings)} 件\n")
