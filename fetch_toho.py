@@ -14,7 +14,7 @@ THEATERS = [
     {"code": "003", "id": "ichikawa", "name": "TOHOシネマズ 市川コルトンプラザ", "area": "千葉"},
     {"code": "028", "id": "yachiyo", "name": "TOHOシネマズ 八千代緑が丘", "area": "千葉"},
     {"code": "035", "id": "nagareyama", "name": "TOHOシネマズ 流山おおたかの森", "area": "千葉"},
-    {"code": "077", "id": "kashiwa", "name": "TOHOシネマズ 柏", "area": "千葉"},
+    {"code": "077", "id": "kashiwa", "name": "TOHOシネマズ 柏", "area": "千葉"},  # TODO: config.dart は 075（要確認）
     {"code": "081", "id": "hibiya", "name": "TOHOシネマズ 日比谷", "area": "東京"},
     {"code": "041", "id": "chanter", "name": "TOHOシネマズ シャンテ", "area": "東京"},
     {"code": "076", "id": "shinjuku", "name": "TOHOシネマズ 新宿", "area": "東京"},
@@ -24,9 +24,9 @@ THEATERS = [
     {"code": "090", "id": "oimachi", "name": "TOHOシネマズ 大井町", "area": "東京"},
     {"code": "040", "id": "nishiarai", "name": "TOHOシネマズ 西新井", "area": "東京"},
     {"code": "036", "id": "yokohama", "name": "TOHOシネマズ ららぽーと横浜", "area": "神奈川"},
-    {"code": "007", "id": "ebina", "name": "TOHOシネマズ 海老名", "area": "神奈川"},
+    {"code": "007", "id": "ebina", "name": "TOHOシネマズ 海老名", "area": "神奈川"},  # TODO: config.dart は 006（要確認）
     {"code": "066", "id": "kamiooka", "name": "TOHOシネマズ 上大岡", "area": "神奈川"},
-    {"code": "075", "id": "fujimi", "name": "TOHOシネマズ ららぽーと富士見", "area": "埼玉"},
+    {"code": "075", "id": "fujimi", "name": "TOHOシネマズ ららぽーと富士見", "area": "埼玉"},  # TODO: config.dart は 077（要確認）
 ]
 
 def time_to_minutes(t_str):
@@ -49,7 +49,7 @@ def parse_visible_schedule(body_text, target_month, target_day):
     target_header = f"{target_month}月{target_day}日"
 
     for line in lines:
-        if target_header in line and "日(" in line:
+        if re.search(rf"(?<!\d){re.escape(target_header)}\([月火水木金土日]\)", line):
             started_target = True
             continue
 
@@ -109,12 +109,13 @@ def main():
 
         for th in THEATERS:
             url = build_theater_url(th["code"])
-            print(f"Fetching {th['name']} ({th['code']})...")
+            print(f"Fetching {th['name']} ({th['code']})...", flush=True)
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=60000)
                 page.wait_for_timeout(3000)
+                print(f"   (Debug) Title='{page.title()[:40]}'", flush=True)
 
-                available_tabs = page.evaluate("""() => {
+                available_tabs = page.evaluate(r"""() => {
                     const results = [];
                     const seen = new Set();
                     const all = Array.from(document.querySelectorAll('*'));
@@ -151,11 +152,12 @@ def main():
                     d_num = tab["day"]
                     date_str = resolve_date_str(m_num, d_num)
 
-                    page.evaluate("""(targetMd) => {
+                    page.evaluate(r"""(targetMd) => {
+                        const re = new RegExp('^' + targetMd + '\\s*\\([月火水木金土日]\\)');
                         const all = Array.from(document.querySelectorAll('*'));
                         const target = all.reverse().find(el => {
                             const t = (el.innerText || '').trim();
-                            return t.startsWith(targetMd) && t.length <= 20 && el.offsetParent !== null;
+                            return re.test(t) && t.length <= 20 && el.offsetParent !== null;
                         });
                         if (target) target.click();
                     }""", md)
@@ -165,7 +167,7 @@ def main():
                     day_showtimes = parse_visible_schedule(body_text, m_num, d_num)
                     if day_showtimes:
                         dates_map[date_str] = day_showtimes
-                    print(f"   - {date_str}: {len(day_showtimes)} showtimes")
+                    print(f"   - {date_str}: {len(day_showtimes)} showtimes", flush=True)
 
                 if dates_map:
                     first_key = sorted(dates_map.keys())[0]
@@ -180,7 +182,7 @@ def main():
                     with open(filepath, "w", encoding="utf-8") as f:
                         json.dump(output, f, ensure_ascii=False, indent=2)
             except Exception as e:
-                print(f" -> Error for {th['name']}: {e}")
+                print(f" -> Error for {th['name']}: {e}", flush=True)
 
             time.sleep(2)
 
