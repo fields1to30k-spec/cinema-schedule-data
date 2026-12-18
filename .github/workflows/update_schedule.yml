@@ -30,30 +30,48 @@ jobs:
           playwright install chromium
 
       - name: Fetch TOHO Schedules
-        run: python fetch_toho.py
+      　id: toho
+        continue-on-error: true
+        run: python -u fetch_toho.py
 
       - name: Fetch AEON Schedules
+        id: aeon
+        continue-on-error: true
         run: python -u fetch_aeon.py
 
       - name: Fetch Tjoy Schedules
+        id: tjoy
+        continue-on-error: true
         run: python -u fetch_tjoy.py
 
       - name: Fetch United Schedules
+        id: united
+        continue-on-error: true
         run: python fetch_united.py
 
       - name: Fetch Humax Schedules
+        id: humax
+        continue-on-error: true
         run: python fetch_humax.py
 
       - name: Fetch MOVIX Schedules
+        id: movix
+        continue-on-error: true
         run: python -u fetch_movix.py
 
       - name: Fetch 109 Schedules
+        id: 109
+        continue-on-error: true
         run: python -u fetch_109.py
 
       - name: Fetch Sunshine Schedules
+        id: sunshine
+        continue-on-error: true
         run: python -u fetch_sunshine.py
 
       - name: Fetch Other Schedules
+        id: other
+        continue-on-error: true
         run: python -u fetch_other.py
 
       - name: Stamp Updated Times
@@ -91,4 +109,19 @@ jobs:
             git commit -m "Update Kanto cinema schedules"
             git pull --rebase origin main
             git push
+
+            - name: Fail job if any chain failed
+        if: |
+          steps.toho.outcome == 'failure' ||
+          steps.aeon.outcome == 'failure' ||
+          steps.tjoy.outcome == 'failure' ||
+          steps.united.outcome == 'failure' ||
+          steps.humax.outcome == 'failure' ||
+          steps.movix.outcome == 'failure' ||
+          steps.cinema109.outcome == 'failure' ||
+          steps.sunshine.outcome == 'failure' ||
+          steps.other.outcome == 'failure'
+        run: |
+          echo "1つ以上のチェーンで取得に失敗しました（成功分はコミット済み）。"
+          exit 1
           fi
