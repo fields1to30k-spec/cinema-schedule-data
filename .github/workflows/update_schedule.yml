@@ -30,7 +30,7 @@ jobs:
           playwright install chromium
 
       - name: Fetch TOHO Schedules
-      　id: toho
+        id: toho
         continue-on-error: true
         run: python -u fetch_toho.py
 
@@ -60,7 +60,7 @@ jobs:
         run: python -u fetch_movix.py
 
       - name: Fetch 109 Schedules
-        id: 109
+        id: cinema109
         continue-on-error: true
         run: python -u fetch_109.py
 
@@ -109,8 +109,9 @@ jobs:
             git commit -m "Update Kanto cinema schedules"
             git pull --rebase origin main
             git push
+          fi
 
-            - name: Fail job if any chain failed
+      - name: Fail job if any chain failed
         if: |
           steps.toho.outcome == 'failure' ||
           steps.aeon.outcome == 'failure' ||
@@ -124,4 +125,3 @@ jobs:
         run: |
           echo "1つ以上のチェーンで取得に失敗しました（成功分はコミット済み）。"
           exit 1
-          fi
