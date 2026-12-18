@@ -1,13 +1,14 @@
 name: Update Cinema Kanto Schedules
 
 on:
-group: update-cinema-schedules
-cancel-in-progress: false
-
   schedule:
     - cron: '15 22 * * *'
-  workflow_dispatch:
+  workflow_dispatch: null
 
+concurrency:
+  group: update-cinema-schedules
+  cancel-in-progress: false
+  
 permissions:
   contents: write
 
