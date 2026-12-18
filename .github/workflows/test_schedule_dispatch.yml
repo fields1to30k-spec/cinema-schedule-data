@@ -21,7 +21,7 @@ on:
           - skip
         default: tjoy
       theater_id:
-        description: '特定劇場のみテスト時のID（例: shinjuku）。※ fetch_toho.py は非対応'
+        description: '特定劇場のみテスト時のID（109 / tjoy / united / sunshine / other のみ対応）'
         required: false
         type: string
         default: ''
@@ -94,12 +94,12 @@ jobs:
                 run_script "$script"
               done
               ;;
-            toho)
+            toho|aeon|humax|movix)
               if [ -n "$THEATER_ID" ]; then
-                echo "::error::fetch_toho.py は --id 引数に非対応です（theater_id を空にして実行してください）"
+                echo "::error::fetch_${TARGET}.py は --id 引数に非対応です（theater_id を空にして実行してください）"
                 exit 1
               fi
-              run_script "fetch_toho.py"
+              run_script "fetch_${TARGET}.py"
               ;;
             *)
               run_script "fetch_${TARGET}.py"
