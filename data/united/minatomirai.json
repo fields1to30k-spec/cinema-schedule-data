@@ -1,7 +1,7 @@
 {
   "theater": "ローソン・ユナイテッドシネマ STYLE-S みなとみらい",
   "area": "神奈川",
-  "updated_at": "2026-12-19 02:12",
+  "updated_at": "2026-12-19 07:50",
   "dates": {
     "2026-12-19": [
       {
@@ -341,12 +341,6 @@
         "durationMinutes": 126
       },
       {
-        "movieTitle": "もっともあぶない刑事",
-        "screen": "通常上映",
-        "startMinutes": 1010,
-        "durationMinutes": 104
-      },
-      {
         "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
         "screen": "通常上映",
         "startMinutes": 825,
@@ -357,6 +351,12 @@
         "screen": "通常上映",
         "startMinutes": 1070,
         "durationMinutes": 130
+      },
+      {
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 1010,
+        "durationMinutes": 104
       },
       {
         "movieTitle": "トランスフォーマー　ザ・ムービー",
@@ -715,12 +715,6 @@
         "durationMinutes": 126
       },
       {
-        "movieTitle": "もっともあぶない刑事",
-        "screen": "通常上映",
-        "startMinutes": 925,
-        "durationMinutes": 104
-      },
-      {
         "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
         "screen": "通常上映",
         "startMinutes": 825,
@@ -731,6 +725,12 @@
         "screen": "通常上映",
         "startMinutes": 1070,
         "durationMinutes": 130
+      },
+      {
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 925,
+        "durationMinutes": 104
       },
       {
         "movieTitle": "トランスフォーマー　ザ・ムービー",
@@ -1059,18 +1059,6 @@
         "durationMinutes": 126
       },
       {
-        "movieTitle": "ないものねだりの君に光の花束を",
-        "screen": "通常上映",
-        "startMinutes": 550,
-        "durationMinutes": 106
-      },
-      {
-        "movieTitle": "もっともあぶない刑事",
-        "screen": "通常上映",
-        "startMinutes": 750,
-        "durationMinutes": 104
-      },
-      {
         "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
         "screen": "通常上映",
         "startMinutes": 735,
@@ -1081,6 +1069,18 @@
         "screen": "通常上映",
         "startMinutes": 1215,
         "durationMinutes": 130
+      },
+      {
+        "movieTitle": "ないものねだりの君に光の花束を",
+        "screen": "通常上映",
+        "startMinutes": 550,
+        "durationMinutes": 106
+      },
+      {
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 750,
+        "durationMinutes": 104
       },
       {
         "movieTitle": "トランスフォーマー　ザ・ムービー",
@@ -1409,18 +1409,6 @@
         "durationMinutes": 126
       },
       {
-        "movieTitle": "ないものねだりの君に光の花束を",
-        "screen": "通常上映",
-        "startMinutes": 550,
-        "durationMinutes": 106
-      },
-      {
-        "movieTitle": "もっともあぶない刑事",
-        "screen": "通常上映",
-        "startMinutes": 750,
-        "durationMinutes": 104
-      },
-      {
         "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
         "screen": "通常上映",
         "startMinutes": 735,
@@ -1431,6 +1419,18 @@
         "screen": "通常上映",
         "startMinutes": 1215,
         "durationMinutes": 130
+      },
+      {
+        "movieTitle": "ないものねだりの君に光の花束を",
+        "screen": "通常上映",
+        "startMinutes": 550,
+        "durationMinutes": 106
+      },
+      {
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 750,
+        "durationMinutes": 104
       },
       {
         "movieTitle": "トランスフォーマー　ザ・ムービー",
@@ -1759,18 +1759,6 @@
         "durationMinutes": 126
       },
       {
-        "movieTitle": "ないものねだりの君に光の花束を",
-        "screen": "通常上映",
-        "startMinutes": 550,
-        "durationMinutes": 106
-      },
-      {
-        "movieTitle": "もっともあぶない刑事",
-        "screen": "通常上映",
-        "startMinutes": 750,
-        "durationMinutes": 104
-      },
-      {
         "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
         "screen": "通常上映",
         "startMinutes": 735,
@@ -1781,6 +1769,18 @@
         "screen": "通常上映",
         "startMinutes": 1215,
         "durationMinutes": 130
+      },
+      {
+        "movieTitle": "ないものねだりの君に光の花束を",
+        "screen": "通常上映",
+        "startMinutes": 550,
+        "durationMinutes": 106
+      },
+      {
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 750,
+        "durationMinutes": 104
       },
       {
         "movieTitle": "トランスフォーマー　ザ・ムービー",
@@ -2103,18 +2103,6 @@
         "durationMinutes": 126
       },
       {
-        "movieTitle": "ないものねだりの君に光の花束を",
-        "screen": "通常上映",
-        "startMinutes": 550,
-        "durationMinutes": 106
-      },
-      {
-        "movieTitle": "もっともあぶない刑事",
-        "screen": "通常上映",
-        "startMinutes": 860,
-        "durationMinutes": 104
-      },
-      {
         "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
         "screen": "通常上映",
         "startMinutes": 735,
@@ -2125,6 +2113,18 @@
         "screen": "通常上映",
         "startMinutes": 1215,
         "durationMinutes": 130
+      },
+      {
+        "movieTitle": "ないものねだりの君に光の花束を",
+        "screen": "通常上映",
+        "startMinutes": 550,
+        "durationMinutes": 106
+      },
+      {
+        "movieTitle": "もっともあぶない刑事",
+        "screen": "通常上映",
+        "startMinutes": 860,
+        "durationMinutes": 104
       },
       {
         "movieTitle": "トランスフォーマー　ザ・ムービー",
@@ -2478,12 +2478,6 @@
       "durationMinutes": 126
     },
     {
-      "movieTitle": "もっともあぶない刑事",
-      "screen": "通常上映",
-      "startMinutes": 1010,
-      "durationMinutes": 104
-    },
-    {
       "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
       "screen": "通常上映",
       "startMinutes": 825,
@@ -2494,6 +2488,12 @@
       "screen": "通常上映",
       "startMinutes": 1070,
       "durationMinutes": 130
+    },
+    {
+      "movieTitle": "もっともあぶない刑事",
+      "screen": "通常上映",
+      "startMinutes": 1010,
+      "durationMinutes": 104
     },
     {
       "movieTitle": "トランスフォーマー　ザ・ムービー",

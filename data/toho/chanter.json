@@ -1,88 +1,8 @@
 {
   "theater": "TOHOシネマズ シャンテ",
   "area": "東京",
-  "updated_at": "2026-12-19 02:04",
+  "updated_at": "2026-12-19 07:42",
   "dates": {
-    "2026-12-18": [
-      {
-        "movieTitle": "シークレット・エージェント（字幕版）",
-        "screen": "スクリーン１",
-        "startMinutes": 590,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "シークレット・エージェント（字幕版）",
-        "screen": "スクリーン１",
-        "startMinutes": 785,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "シークレット・エージェント（字幕版）",
-        "screen": "スクリーン２",
-        "startMinutes": 955,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "シークレット・エージェント（字幕版）",
-        "screen": "スクリーン１",
-        "startMinutes": 1125,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アマデウス（４Ｋ・字幕版）",
-        "screen": "スクリーン２",
-        "startMinutes": 615,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アマデウス（４Ｋ・字幕版）",
-        "screen": "スクリーン３",
-        "startMinutes": 840,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "ピリオン（字幕版）",
-        "screen": "スクリーン２",
-        "startMinutes": 810,
-        "durationMinutes": 115
-      },
-      {
-        "movieTitle": "ピリオン（字幕版）",
-        "screen": "スクリーン１",
-        "startMinutes": 985,
-        "durationMinutes": 115
-      },
-      {
-        "movieTitle": "ピリオン（字幕版）",
-        "screen": "スクリーン２",
-        "startMinutes": 1150,
-        "durationMinutes": 115
-      },
-      {
-        "movieTitle": "マタンゴ（４Ｋ）",
-        "screen": "スクリーン３",
-        "startMinutes": 710,
-        "durationMinutes": 100
-      },
-      {
-        "movieTitle": "マタンゴ（４Ｋ）",
-        "screen": "スクリーン３",
-        "startMinutes": 1180,
-        "durationMinutes": 100
-      },
-      {
-        "movieTitle": "月がみている",
-        "screen": "スクリーン３",
-        "startMinutes": 565,
-        "durationMinutes": 110
-      },
-      {
-        "movieTitle": "月がみている",
-        "screen": "スクリーン３",
-        "startMinutes": 1040,
-        "durationMinutes": 110
-      }
-    ],
     "2026-12-19": [
       {
         "movieTitle": "シークレット・エージェント（字幕版）",
