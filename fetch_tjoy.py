@@ -13,15 +13,16 @@ NOW_JST = datetime.now(JST)
 TODAY_STR = NOW_JST.strftime("%Y-%m-%d")
 
 TJOY_THEATERS = [
-    {"url": "https://eiga.com/theater/12/120104/3155/", "id": "soga", "name": "T・ジョイ蘇我", "area": "千葉", "pref_code": "12", "keyword": "蘇我"},
-    {"url": "https://eiga.com/theater/13/130201/3016/", "id": "shinjuku", "name": "新宿バルト9", "area": "東京", "pref_code": "13", "keyword": "バルト9"},
-    {"url": "https://eiga.com/theater/13/130703/3080/", "id": "shinagawa", "name": "T・ジョイ PRINCE 品川", "area": "東京", "pref_code": "13", "keyword": "品川"},
-    {"url": "https://eiga.com/theater/13/130601/3074/", "id": "oizumi", "name": "T・ジョイ SEIBU 大泉", "area": "東京", "pref_code": "13", "keyword": "大泉"},
-    {"url": "https://eiga.com/theater/14/140102/3242/", "id": "yokohama", "name": "横浜ブルク13", "area": "神奈川", "pref_code": "14", "keyword": "ブルク13"},
-    {"url": "https://eiga.com/theater/14/140105/3304/", "id": "totsuka", "name": "T・ジョイ横浜", "area": "神奈川", "pref_code": "14", "keyword": "T・ジョイ横浜"},
-    {"url": "https://eiga.com/theater/11/110208/3254/", "id": "saitama", "name": "こうのすシネマ", "area": "埼玉", "pref_code": "11", "keyword": "こうのす"},
-    {"url": "", "id": "emi", "name": "T・ジョイ エミテラス所沢", "area": "埼玉", "pref_code": "11", "keyword": "所沢"},
+    {"url": "https://eiga.com/theater/12/120104/3155/", "id": "soga", "name": "T・ジョイ蘇我", "area": "千葉", "pref_code": "12", "keyword_sets": [["T・ジョイ", "蘇我"], ["ジョイ", "蘇我"]]},
+    {"url": "https://eiga.com/theater/13/130201/3016/", "id": "shinjuku", "name": "新宿バルト9", "area": "東京", "pref_code": "13", "keyword_sets": [["バルト9"], ["バルト９"]]},
+    {"url": "https://eiga.com/theater/13/130703/3080/", "id": "shinagawa", "name": "T・ジョイ PRINCE 品川", "area": "東京", "pref_code": "13", "keyword_sets": [["T・ジョイ", "品川"], ["ジョイ", "品川"]]},
+    {"url": "https://eiga.com/theater/13/130601/3074/", "id": "oizumi", "name": "T・ジョイ SEIBU 大泉", "area": "東京", "pref_code": "13", "keyword_sets": [["T・ジョイ", "大泉"], ["ジョイ", "大泉"]]},
+    {"url": "https://eiga.com/theater/14/140102/3242/", "id": "yokohama", "name": "横浜ブルク13", "area": "神奈川", "pref_code": "14", "keyword_sets": [["ブルク13"], ["ブルク１３"]]},
+    {"url": "https://eiga.com/theater/14/140105/3304/", "id": "totsuka", "name": "T・ジョイ横浜", "area": "神奈川", "pref_code": "14", "keyword_sets": [["T・ジョイ", "横浜"], ["ジョイ", "横浜"]]},
+    {"url": "https://eiga.com/theater/11/110208/3254/", "id": "saitama", "name": "こうのすシネマ", "area": "埼玉", "pref_code": "11", "keyword_sets": [["こうのす"]]},
+    {"url": "", "id": "emi", "name": "T・ジョイ エミテラス所沢", "area": "埼玉", "pref_code": "11", "keyword_sets": [["T・ジョイ", "所沢"], ["エミテラス", "所沢"], ["エミテラス"]]},
 ]
+
 
 def resolve_date_str(month, day):
     year = NOW_JST.year
@@ -29,9 +30,18 @@ def resolve_date_str(month, day):
         year += 1
     return f"{year}-{month:02d}-{day:02d}"
 
-def find_theater_url_by_keyword(page, pref_code, keyword):
+
+def matches_any_keyword_set(text, keyword_sets):
+    normalized = re.sub(r"\s+", "", text or "").lower()
+    for kw_list in keyword_sets:
+        if all(kw.lower() in normalized for kw in kw_list):
+            return True
+    return False
+
+
+def find_theater_url_by_keywords(page, pref_code, keyword_sets):
     pref_url = f"https://eiga.com/theater/{pref_code}/"
-    print(f"   -> Searching '{keyword}' in {pref_url}...", flush=True)
+    print(f"   -> Searching {keyword_sets} in {pref_url}...", flush=True)
     page.goto(pref_url, wait_until="domcontentloaded", timeout=60000)
     page.wait_for_timeout(2000)
 
@@ -41,12 +51,24 @@ def find_theater_url_by_keyword(page, pref_code, keyword):
             text: (a.innerText || '').trim()
         }));
     }""")
-    for item in links:
-        if re.search(r"/theater/\d+/\d+/\d+/?$", item["href"]) and keyword in item["text"]:
-            full = item["href"] if item["href"].startswith("http") else f"https://eiga.com{item['href']}"
-            print(f"   -> Found URL: {full} ({item['text']})", flush=True)
-            return full
+    for kw_list in keyword_sets:
+        for item in links:
+            if re.search(r"/theater/\d+/\d+/\d+/?$", item["href"]) and matches_any_keyword_set(item["text"], [kw_list]):
+                full = item["href"] if item["href"].startswith("http") else f"https://eiga.com{item['href']}"
+                print(f"   -> Found URL: {full} ({item['text']})", flush=True)
+                return full
+    print(f"   -> No match on {pref_url} (title='{page.title()}', links={len(links)})", flush=True)
     return None
+
+
+def is_wrong_theater_page(page, keyword_sets):
+    title = page.title()
+    if "映画館検索" in title:
+        return True
+    if not matches_any_keyword_set(title, keyword_sets):
+        return True
+    return False
+
 
 def extract_all_dates_from_page(page):
     ignore_exact = {
@@ -54,7 +76,7 @@ def extract_all_dates_from_page(page):
         "コピー 印刷 すべてのスケジュールを見る", "すべてのスケジュールを見る"
     }
 
-    link_titles = set(page.evaluate("""() => {
+    link_titles = set(page.evaluate(r"""() => {
         const res = [];
         for (const a of document.querySelectorAll("a[href*='/movie/']")) {
             const href = a.getAttribute('href') || '';
@@ -83,7 +105,8 @@ def extract_all_dates_from_page(page):
         r"^(上映スケジュール|鑑賞料金|アクセス|地図|劇場情報|施設案内|近くの映画館|映画館情報|"
         r"すべて|字幕|吹替|3D|IMAX|4DX|MX4D|Dolby.*|ScreenX|ULTRA 4DX|絞り込み|"
         r"作品情報.*|.*すべてのスケジュールを見る.*|"
-        r".*HUMAX.*|.*T・ジョイ.*|.*バルト.*|.*ブルク.*|.*ユナイテッド.*|.*こうのす.*|.*エミテラス.*|.*シネマ.*)$"
+        r".*HUMAX.*|.*T・ジョイ.*|.*バルト.*|.*ブルク.*|.*ユナイテッド.*|"
+        r".*こうのすシネマ.*|.*エミテラス.*|.*イオンシネマ.*|.*シネマサンシャイン.*|.*109シネマズ.*)$"
     )
 
     for i, line in enumerate(lines):
@@ -152,8 +175,9 @@ def extract_all_dates_from_page(page):
                             "durationMinutes": current_duration
                         })
 
-    print(f"   (Debug) Extracted {len(extracted_movies)} movies: {list(extracted_movies)[:5]}", flush=True)
+    print(f"   (Debug) Page='{page.title()[:25]}...' -> {len(extracted_movies)} movies: {list(extracted_movies)[:5]}", flush=True)
     return dates_map
+
 
 def fetch_single_theater(browser, th):
     context = browser.new_context(
@@ -166,20 +190,22 @@ def fetch_single_theater(browser, th):
                else route.continue_())
     try:
         url = th["url"]
-        if not url:
-            url = find_theater_url_by_keyword(page, th["pref_code"], th["keyword"])
-            if not url:
+        if url:
+            page.goto(url, wait_until="domcontentloaded", timeout=60000)
+            page.wait_for_timeout(3000)
+
+        # 未設定や別劇場ページへの遷移を検知したら都道府県一覧から最新URLを再検索
+        if not url or is_wrong_theater_page(page, th["keyword_sets"]):
+            latest_url = find_theater_url_by_keywords(page, th["pref_code"], th["keyword_sets"])
+            if not latest_url:
                 print(f"   -> Could not find URL for {th['name']}", flush=True)
                 return {}
+            page.goto(latest_url, wait_until="domcontentloaded", timeout=60000)
+            page.wait_for_timeout(3000)
 
-        page.goto(url, wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_timeout(3000)
-
-        if "映画館検索" in page.title():
-            url = find_theater_url_by_keyword(page, th["pref_code"], th["keyword"])
-            if url:
-                page.goto(url, wait_until="domcontentloaded", timeout=60000)
-                page.wait_for_timeout(3000)
+            if is_wrong_theater_page(page, th["keyword_sets"]):
+                print(f"   -> WARN: Page title mismatch after search for {th['name']}: '{page.title()}'", flush=True)
+                return {}
 
         return extract_all_dates_from_page(page)
     except Exception as e:
@@ -192,12 +218,14 @@ def fetch_single_theater(browser, th):
         except Exception:
             pass
 
+
 def cleanup_stale_files():
     valid_files = {f"{th['id']}.json" for th in TJOY_THEATERS}
     for path in glob.glob("data/tjoy/*.json"):
         if os.path.basename(path) not in valid_files:
             print(f"Removing stale file: {path}", flush=True)
             os.remove(path)
+
 
 def main():
     parser = argparse.ArgumentParser()
@@ -236,6 +264,7 @@ def main():
                 time.sleep(random.uniform(3.0, 5.0))
 
         browser.close()
+
 
 if __name__ == "__main__":
     main()
