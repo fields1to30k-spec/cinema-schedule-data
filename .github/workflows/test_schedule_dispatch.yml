@@ -4,18 +4,29 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: '取得・検証する対象'
+        description: '取得・テストする対象（skip で fetch せず検証のみ）'
         required: true
         type: choice
         options:
           - tjoy
           - '109'
+          - aeon
+          - humax
           - movix
+          - sunshine
           - toho
+          - united
+          - other
           - all
+          - skip
         default: tjoy
-      dry_run:
-        description: 'データ保存・commit を行わず検証のみ実行'
+      theater_id:
+        description: '特定劇場のみテスト時のID（例: shinjuku）。※ fetch_toho.py は非対応'
+        required: false
+        type: string
+        default: ''
+      run_validate:
+        description: 'validate_schedules.py を実行'
         required: false
         type: boolean
         default: true
@@ -23,7 +34,7 @@ on:
 jobs:
   test-schedule:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
 
     steps:
       - name: リポジトリをチェックアウト
@@ -33,38 +44,88 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-          # requirements.txt がある場合は以下を有効化すると高速化できます
-          # cache: pip
 
-      - name: 依存パッケージをインストール
+      - name: Playwright をインストール
+        if: ${{ inputs.target != 'skip' }}
         run: |
-          python -m pip install --upgrade pip
-          if [ -f requirements.txt ]; then
-            pip install -r requirements.txt
-          else
-            pip install playwright
-          fi
+          pip install playwright
+          playwright install chromium
 
-      - name: Playwright ブラウザをインストール
-        run: python -m playwright install --with-deps chromium
-
-      - name: スケジュール取得・検証を実行
+      - name: スケジュール取得スクリプトを実行
+        if: ${{ inputs.target != 'skip' }}
         env:
           TARGET: ${{ inputs.target }}
-          DRY_RUN: ${{ inputs.dry_run }}
+          THEATER_ID: ${{ inputs.theater_id }}
         run: |
-          echo "対象: $TARGET (dry_run=$DRY_RUN)"
-          # 以下のコマンドは実際のリポジトリ内のスクリプト名・引数に合わせて書き換えてください
-          # python fetch_schedule.py --target "$TARGET"
+          set -u
+          FAILED=0
 
-      - name: 検証用ログ・出力ファイルを保存（任意）
+          run_script() {
+            local script="$1"
+            echo "=== Running $script ==="
+            if [ -n "$THEATER_ID" ]; then
+              if ! python -u "$script" --id "$THEATER_ID"; then
+                echo "::error::$script (--id $THEATER_ID) が失敗しました"
+                FAILED=1
+              fi
+            else
+              if ! python -u "$script"; then
+                echo "::error::$script が失敗しました"
+                FAILED=1
+              fi
+            fi
+          }
+
+          case "$TARGET" in
+            all)
+              THEATER_ID=""
+              scripts=(
+                fetch_toho.py
+                fetch_aeon.py
+                fetch_tjoy.py
+                fetch_united.py
+                fetch_humax.py
+                fetch_movix.py
+                fetch_109.py
+                fetch_sunshine.py
+                fetch_other.py
+              )
+              for script in "${scripts[@]}"; do
+                run_script "$script"
+              done
+              ;;
+            toho)
+              if [ -n "$THEATER_ID" ]; then
+                echo "::error::fetch_toho.py は --id 引数に非対応です（theater_id を空にして実行してください）"
+                exit 1
+              fi
+              run_script "fetch_toho.py"
+              ;;
+            *)
+              run_script "fetch_${TARGET}.py"
+              ;;
+          esac
+
+          exit "$FAILED"
+
+      - name: スケジュール検証を実行
+        if: ${{ !cancelled() && inputs.run_validate }}
+        env:
+          TARGET: ${{ inputs.target }}
+        run: |
+          if [ "$TARGET" = "all" ] || [ "$TARGET" = "skip" ]; then
+            python -u validate_schedules.py
+          else
+            python -u validate_schedules.py --chain "$TARGET"
+          fi
+
+      - name: 取得データ・ログをアーティファクトとして保存
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: schedule-test-${{ inputs.target }}
-          # 実際の出力フォルダ・ファイル名に合わせて調整してください
           path: |
-            output/
+            data/
             *.log
           if-no-files-found: warn
           retention-days: 7
