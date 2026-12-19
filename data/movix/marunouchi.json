@@ -1,88 +1,8 @@
 {
   "theater": "丸の内ピカデリー",
   "area": "東京",
-  "updated_at": "2026-12-19 07:54",
+  "updated_at": "2026-12-20 07:51",
   "dates": {
-    "2026-12-19": [
-      {
-        "movieTitle": "すとろべりーめもりー Vol．10th anniversary ﾃﾞｨﾚｲﾋﾞｭｰｲﾝｸﾞ",
-        "screen": "シアター１",
-        "startMinutes": 900,
-        "durationMinutes": 180
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 570,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 770,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 970,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 1170,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
-        "screen": "シアター１",
-        "startMinutes": 1125,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-        "screen": "シアター１",
-        "startMinutes": 530,
-        "durationMinutes": 100
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "シアター２",
-        "startMinutes": 740,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "シアター２",
-        "startMinutes": 850,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "【字幕】セブン＜4K版＞",
-        "screen": "シアター２",
-        "startMinutes": 560,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "シアター２",
-        "startMinutes": 1190,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "【字幕】ハウスメイド",
-        "screen": "シアター２",
-        "startMinutes": 1005,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "楽園追放　心のレゾナンス",
-        "screen": "シアター１",
-        "startMinutes": 660,
-        "durationMinutes": 140
-      }
-    ],
     "2026-12-20": [
       {
         "movieTitle": "すとろべりーめもりー Vol．10th anniversary ﾃﾞｨﾚｲﾋﾞｭｰｲﾝｸﾞ",
@@ -724,7 +644,7 @@
     {
       "movieTitle": "すとろべりーめもりー Vol．10th anniversary ﾃﾞｨﾚｲﾋﾞｭｰｲﾝｸﾞ",
       "screen": "シアター１",
-      "startMinutes": 900,
+      "startMinutes": 720,
       "durationMinutes": 180
     },
     {
@@ -754,50 +674,44 @@
     {
       "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
       "screen": "シアター１",
-      "startMinutes": 1125,
+      "startMinutes": 530,
       "durationMinutes": 140
     },
     {
       "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
       "screen": "シアター１",
-      "startMinutes": 530,
+      "startMinutes": 1120,
       "durationMinutes": 100
     },
     {
       "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
       "screen": "シアター２",
-      "startMinutes": 740,
+      "startMinutes": 560,
       "durationMinutes": 80
     },
     {
       "movieTitle": "お姉ちゃんの翠くん",
       "screen": "シアター２",
-      "startMinutes": 850,
+      "startMinutes": 845,
       "durationMinutes": 125
     },
     {
       "movieTitle": "【字幕】セブン＜4K版＞",
-      "screen": "シアター２",
-      "startMinutes": 560,
+      "screen": "シアター１",
+      "startMinutes": 955,
       "durationMinutes": 135
     },
     {
       "movieTitle": "君の話",
       "screen": "シアター２",
-      "startMinutes": 1190,
+      "startMinutes": 1000,
       "durationMinutes": 130
     },
     {
-      "movieTitle": "【字幕】ハウスメイド",
+      "movieTitle": "【字幕】Michael／マイケル",
       "screen": "シアター２",
-      "startMinutes": 1005,
-      "durationMinutes": 140
-    },
-    {
-      "movieTitle": "楽園追放　心のレゾナンス",
-      "screen": "シアター１",
-      "startMinutes": 660,
-      "durationMinutes": 140
+      "startMinutes": 670,
+      "durationMinutes": 145
     }
   ]
 }
