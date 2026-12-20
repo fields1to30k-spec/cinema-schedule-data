@@ -1,292 +1,8 @@
 {
   "theater": "シネマサンシャイン土浦",
   "area": "茨城",
-  "updated_at": "2026-12-20 07:56",
+  "updated_at": "2026-12-21 08:09",
   "dates": {
-    "2026-12-20": [
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 745,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 1175,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 565,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 925,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 1220,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 530,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 855,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1120,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1260,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 1055,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 705,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 540,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 720,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 900,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 1230,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 530,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 680,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 710,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 860,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 890,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 995,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1040,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1070,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1220,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 535,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 685,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 845,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 900,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1105,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1250,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "IMAX",
-        "startMinutes": 1080,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 550,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 715,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 880,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "薔薇の鎖",
-        "screen": "通常上映",
-        "startMinutes": 540,
-        "durationMinutes": 83
-      },
-      {
-        "movieTitle": "薔薇の鎖",
-        "screen": "通常上映",
-        "startMinutes": 1110,
-        "durationMinutes": 83
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 675,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 815,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 555,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "通常上映",
-        "startMinutes": 960,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "通常上映",
-        "startMinutes": 1045,
-        "durationMinutes": 124
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 550,
-        "durationMinutes": 99
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 995,
-        "durationMinutes": 99
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 670,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 1205,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "ハウスメイド",
-        "screen": "字幕",
-        "startMinutes": 1235,
-        "durationMinutes": 131
-      },
-      {
-        "movieTitle": "楽園追放　心のレゾナンス",
-        "screen": "通常上映",
-        "startMinutes": 1245,
-        "durationMinutes": 128
-      }
-    ],
     "2026-12-21": [
       {
         "movieTitle": "アベンジャーズ　ドゥームズデイ",
@@ -319,66 +35,6 @@
         "durationMinutes": 150
       },
       {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 530,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 855,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1120,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1260,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 1055,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 705,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 540,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 720,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 900,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 1230,
-        "durationMinutes": 151
-      },
-      {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
         "startMinutes": 530,
@@ -475,6 +131,66 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "字幕",
+        "startMinutes": 1055,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 705,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 540,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 720,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 900,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 1230,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 530,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 855,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1120,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1260,
+        "durationMinutes": 116
+      },
+      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 550,
@@ -517,10 +233,10 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "通常上映",
-        "startMinutes": 555,
-        "durationMinutes": 114
+        "startMinutes": 995,
+        "durationMinutes": 99
       },
       {
         "movieTitle": "君の話",
@@ -535,10 +251,10 @@
         "durationMinutes": 124
       },
       {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
-        "startMinutes": 995,
-        "durationMinutes": 99
+        "startMinutes": 555,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
@@ -603,66 +319,6 @@
         "durationMinutes": 150
       },
       {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 530,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 855,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1120,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1260,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 1055,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 705,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 540,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 720,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 900,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 1230,
-        "durationMinutes": 151
-      },
-      {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
         "startMinutes": 530,
@@ -759,6 +415,66 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "字幕",
+        "startMinutes": 1055,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 705,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 540,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 720,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 900,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 1230,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 530,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 855,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1120,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1260,
+        "durationMinutes": 116
+      },
+      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 550,
@@ -801,10 +517,10 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "通常上映",
-        "startMinutes": 555,
-        "durationMinutes": 114
+        "startMinutes": 995,
+        "durationMinutes": 99
       },
       {
         "movieTitle": "君の話",
@@ -819,10 +535,10 @@
         "durationMinutes": 124
       },
       {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
-        "startMinutes": 995,
-        "durationMinutes": 99
+        "startMinutes": 555,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
@@ -887,66 +603,6 @@
         "durationMinutes": 150
       },
       {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 530,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 855,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1120,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1260,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 1055,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 705,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 540,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 720,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 900,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 1230,
-        "durationMinutes": 151
-      },
-      {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
         "startMinutes": 530,
@@ -1043,6 +699,66 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "字幕",
+        "startMinutes": 1055,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 705,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 540,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 720,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 900,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 1230,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 530,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 855,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1120,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1260,
+        "durationMinutes": 116
+      },
+      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 550,
@@ -1085,10 +801,10 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "通常上映",
-        "startMinutes": 555,
-        "durationMinutes": 114
+        "startMinutes": 995,
+        "durationMinutes": 99
       },
       {
         "movieTitle": "君の話",
@@ -1103,10 +819,10 @@
         "durationMinutes": 124
       },
       {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
-        "startMinutes": 995,
-        "durationMinutes": 99
+        "startMinutes": 555,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
@@ -1171,66 +887,6 @@
         "durationMinutes": 150
       },
       {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 530,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 855,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1120,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1260,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 1055,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 705,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 540,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 720,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 900,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 1230,
-        "durationMinutes": 151
-      },
-      {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
         "startMinutes": 530,
@@ -1327,6 +983,66 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "字幕",
+        "startMinutes": 1055,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 705,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 540,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 720,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 900,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "デューン　砂の惑星 PART3",
+        "screen": "吹替",
+        "startMinutes": 1230,
+        "durationMinutes": 151
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 530,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 855,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1120,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1260,
+        "durationMinutes": 116
+      },
+      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 550,
@@ -1369,10 +1085,10 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "通常上映",
-        "startMinutes": 555,
-        "durationMinutes": 114
+        "startMinutes": 995,
+        "durationMinutes": 99
       },
       {
         "movieTitle": "君の話",
@@ -1387,10 +1103,10 @@
         "durationMinutes": 124
       },
       {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
-        "startMinutes": 995,
-        "durationMinutes": 99
+        "startMinutes": 555,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
@@ -1454,66 +1170,6 @@
       "screen": "吹替",
       "startMinutes": 1220,
       "durationMinutes": 150
-    },
-    {
-      "movieTitle": "人生を変えたコント",
-      "screen": "通常上映",
-      "startMinutes": 530,
-      "durationMinutes": 116
-    },
-    {
-      "movieTitle": "人生を変えたコント",
-      "screen": "通常上映",
-      "startMinutes": 855,
-      "durationMinutes": 116
-    },
-    {
-      "movieTitle": "人生を変えたコント",
-      "screen": "通常上映",
-      "startMinutes": 1120,
-      "durationMinutes": 116
-    },
-    {
-      "movieTitle": "人生を変えたコント",
-      "screen": "通常上映",
-      "startMinutes": 1260,
-      "durationMinutes": 116
-    },
-    {
-      "movieTitle": "デューン　砂の惑星 PART3",
-      "screen": "字幕",
-      "startMinutes": 1055,
-      "durationMinutes": 151
-    },
-    {
-      "movieTitle": "デューン　砂の惑星 PART3",
-      "screen": "吹替",
-      "startMinutes": 705,
-      "durationMinutes": 151
-    },
-    {
-      "movieTitle": "デューン　砂の惑星 PART3",
-      "screen": "吹替",
-      "startMinutes": 540,
-      "durationMinutes": 151
-    },
-    {
-      "movieTitle": "デューン　砂の惑星 PART3",
-      "screen": "吹替",
-      "startMinutes": 720,
-      "durationMinutes": 151
-    },
-    {
-      "movieTitle": "デューン　砂の惑星 PART3",
-      "screen": "吹替",
-      "startMinutes": 900,
-      "durationMinutes": 151
-    },
-    {
-      "movieTitle": "デューン　砂の惑星 PART3",
-      "screen": "吹替",
-      "startMinutes": 1230,
-      "durationMinutes": 151
     },
     {
       "movieTitle": "VIVANT",
@@ -1612,6 +1268,66 @@
       "durationMinutes": 119
     },
     {
+      "movieTitle": "デューン　砂の惑星 PART3",
+      "screen": "字幕",
+      "startMinutes": 1055,
+      "durationMinutes": 151
+    },
+    {
+      "movieTitle": "デューン　砂の惑星 PART3",
+      "screen": "吹替",
+      "startMinutes": 705,
+      "durationMinutes": 151
+    },
+    {
+      "movieTitle": "デューン　砂の惑星 PART3",
+      "screen": "吹替",
+      "startMinutes": 540,
+      "durationMinutes": 151
+    },
+    {
+      "movieTitle": "デューン　砂の惑星 PART3",
+      "screen": "吹替",
+      "startMinutes": 720,
+      "durationMinutes": 151
+    },
+    {
+      "movieTitle": "デューン　砂の惑星 PART3",
+      "screen": "吹替",
+      "startMinutes": 900,
+      "durationMinutes": 151
+    },
+    {
+      "movieTitle": "デューン　砂の惑星 PART3",
+      "screen": "吹替",
+      "startMinutes": 1230,
+      "durationMinutes": 151
+    },
+    {
+      "movieTitle": "人生を変えたコント",
+      "screen": "通常上映",
+      "startMinutes": 530,
+      "durationMinutes": 116
+    },
+    {
+      "movieTitle": "人生を変えたコント",
+      "screen": "通常上映",
+      "startMinutes": 855,
+      "durationMinutes": 116
+    },
+    {
+      "movieTitle": "人生を変えたコント",
+      "screen": "通常上映",
+      "startMinutes": 1120,
+      "durationMinutes": 116
+    },
+    {
+      "movieTitle": "人生を変えたコント",
+      "screen": "通常上映",
+      "startMinutes": 1260,
+      "durationMinutes": 116
+    },
+    {
       "movieTitle": "ゴジラ－0.0",
       "screen": "通常上映",
       "startMinutes": 550,
@@ -1654,10 +1370,10 @@
       "durationMinutes": 101
     },
     {
-      "movieTitle": "お姉ちゃんの翠くん",
+      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
       "screen": "通常上映",
-      "startMinutes": 555,
-      "durationMinutes": 114
+      "startMinutes": 995,
+      "durationMinutes": 99
     },
     {
       "movieTitle": "君の話",
@@ -1672,16 +1388,16 @@
       "durationMinutes": 124
     },
     {
-      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+      "movieTitle": "お姉ちゃんの翠くん",
       "screen": "通常上映",
-      "startMinutes": 550,
-      "durationMinutes": 99
+      "startMinutes": 555,
+      "durationMinutes": 114
     },
     {
-      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-      "screen": "通常上映",
-      "startMinutes": 995,
-      "durationMinutes": 99
+      "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
+      "screen": "字幕",
+      "startMinutes": 535,
+      "durationMinutes": 116
     },
     {
       "movieTitle": "魔法使いの夜",

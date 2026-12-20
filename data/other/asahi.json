@@ -1,202 +1,8 @@
 {
   "theater": "旭サンモールシネマ",
   "area": "千葉",
-  "updated_at": "2026-12-20 07:56",
+  "updated_at": "2026-12-21 08:10",
   "dates": {
-    "2026-12-20": [
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 700,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 1110,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 570,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 750,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 880,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 930,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 1230,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 570,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 715,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1285,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 600,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 725,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 780,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 900,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 960,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1075,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1250,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 570,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 715,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 860,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1005,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1135,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1275,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 565,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 1065,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 560,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 860,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 1000,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "通常上映",
-        "startMinutes": 1280,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "通常上映",
-        "startMinutes": 1275,
-        "durationMinutes": 124
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 1150,
-        "durationMinutes": 99
-      }
-    ],
     "2026-12-21": [
       {
         "movieTitle": "アベンジャーズ　ドゥームズデイ",
@@ -241,24 +47,6 @@
         "durationMinutes": 150
       },
       {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 570,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 715,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1285,
-        "durationMinutes": 116
-      },
-      {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
         "startMinutes": 600,
@@ -337,6 +125,24 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 570,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 715,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1285,
+        "durationMinutes": 116
+      },
+      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 565,
@@ -367,10 +173,10 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 114
+        "startMinutes": 1150,
+        "durationMinutes": 99
       },
       {
         "movieTitle": "君の話",
@@ -385,10 +191,10 @@
         "durationMinutes": 124
       },
       {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
-        "startMinutes": 1150,
-        "durationMinutes": 99
+        "startMinutes": 1140,
+        "durationMinutes": 114
       }
     ],
     "2026-12-22": [
@@ -435,24 +241,6 @@
         "durationMinutes": 150
       },
       {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 570,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 715,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1285,
-        "durationMinutes": 116
-      },
-      {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
         "startMinutes": 600,
@@ -531,6 +319,24 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 570,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 715,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1285,
+        "durationMinutes": 116
+      },
+      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 565,
@@ -561,10 +367,10 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 114
+        "startMinutes": 1150,
+        "durationMinutes": 99
       },
       {
         "movieTitle": "君の話",
@@ -579,10 +385,10 @@
         "durationMinutes": 124
       },
       {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
-        "startMinutes": 1150,
-        "durationMinutes": 99
+        "startMinutes": 1140,
+        "durationMinutes": 114
       }
     ],
     "2026-12-23": [
@@ -629,24 +435,6 @@
         "durationMinutes": 150
       },
       {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 570,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 715,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1285,
-        "durationMinutes": 116
-      },
-      {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
         "startMinutes": 600,
@@ -725,6 +513,24 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 570,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 715,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1285,
+        "durationMinutes": 116
+      },
+      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 565,
@@ -755,10 +561,10 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 114
+        "startMinutes": 1150,
+        "durationMinutes": 99
       },
       {
         "movieTitle": "君の話",
@@ -773,10 +579,10 @@
         "durationMinutes": 124
       },
       {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
-        "startMinutes": 1150,
-        "durationMinutes": 99
+        "startMinutes": 1140,
+        "durationMinutes": 114
       }
     ],
     "2026-12-24": [
@@ -823,24 +629,6 @@
         "durationMinutes": 150
       },
       {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 570,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 715,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1285,
-        "durationMinutes": 116
-      },
-      {
         "movieTitle": "VIVANT",
         "screen": "通常上映",
         "startMinutes": 600,
@@ -919,6 +707,24 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 570,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 715,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1285,
+        "durationMinutes": 116
+      },
+      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 565,
@@ -949,10 +755,10 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
+        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 114
+        "startMinutes": 1150,
+        "durationMinutes": 99
       },
       {
         "movieTitle": "君の話",
@@ -967,10 +773,10 @@
         "durationMinutes": 124
       },
       {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+        "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
-        "startMinutes": 1150,
-        "durationMinutes": 99
+        "startMinutes": 1140,
+        "durationMinutes": 114
       }
     ]
   },
@@ -1016,24 +822,6 @@
       "screen": "吹替",
       "startMinutes": 1230,
       "durationMinutes": 150
-    },
-    {
-      "movieTitle": "人生を変えたコント",
-      "screen": "通常上映",
-      "startMinutes": 570,
-      "durationMinutes": 116
-    },
-    {
-      "movieTitle": "人生を変えたコント",
-      "screen": "通常上映",
-      "startMinutes": 715,
-      "durationMinutes": 116
-    },
-    {
-      "movieTitle": "人生を変えたコント",
-      "screen": "通常上映",
-      "startMinutes": 1285,
-      "durationMinutes": 116
     },
     {
       "movieTitle": "VIVANT",
@@ -1114,6 +902,24 @@
       "durationMinutes": 119
     },
     {
+      "movieTitle": "人生を変えたコント",
+      "screen": "通常上映",
+      "startMinutes": 570,
+      "durationMinutes": 116
+    },
+    {
+      "movieTitle": "人生を変えたコント",
+      "screen": "通常上映",
+      "startMinutes": 715,
+      "durationMinutes": 116
+    },
+    {
+      "movieTitle": "人生を変えたコント",
+      "screen": "通常上映",
+      "startMinutes": 1285,
+      "durationMinutes": 116
+    },
+    {
       "movieTitle": "ゴジラ－0.0",
       "screen": "通常上映",
       "startMinutes": 565,
@@ -1144,10 +950,10 @@
       "durationMinutes": 101
     },
     {
-      "movieTitle": "お姉ちゃんの翠くん",
+      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
       "screen": "通常上映",
-      "startMinutes": 1140,
-      "durationMinutes": 114
+      "startMinutes": 1150,
+      "durationMinutes": 99
     },
     {
       "movieTitle": "君の話",
@@ -1162,10 +968,10 @@
       "durationMinutes": 124
     },
     {
-      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+      "movieTitle": "お姉ちゃんの翠くん",
       "screen": "通常上映",
-      "startMinutes": 1150,
-      "durationMinutes": 99
+      "startMinutes": 1140,
+      "durationMinutes": 114
     }
   ]
 }

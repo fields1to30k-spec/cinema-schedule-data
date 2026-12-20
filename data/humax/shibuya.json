@@ -1,46 +1,8 @@
 {
   "theater": "渋谷HUMAXシネマ",
   "area": "東京",
-  "updated_at": "2026-12-20 07:49",
+  "updated_at": "2026-12-21 08:02",
   "dates": {
-    "2026-12-20": [
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 530,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 810,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1240,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 950,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "通常上映",
-        "startMinutes": 1090,
-        "durationMinutes": 124
-      },
-      {
-        "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
-        "screen": "字幕",
-        "startMinutes": 670,
-        "durationMinutes": 116
-      }
-    ],
     "2026-12-21": [
       {
         "movieTitle": "人生を変えたコント",
@@ -61,16 +23,16 @@
         "durationMinutes": 116
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 950,
-        "durationMinutes": 114
-      },
-      {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
         "startMinutes": 1090,
         "durationMinutes": 124
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 950,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
@@ -99,16 +61,16 @@
         "durationMinutes": 116
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 915,
-        "durationMinutes": 114
-      },
-      {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
         "startMinutes": 1095,
         "durationMinutes": 124
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 915,
+        "durationMinutes": 114
       }
     ],
     "2026-12-23": [
@@ -131,16 +93,16 @@
         "durationMinutes": 116
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 950,
-        "durationMinutes": 114
-      },
-      {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
         "startMinutes": 1090,
         "durationMinutes": 124
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 950,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
@@ -169,16 +131,16 @@
         "durationMinutes": 116
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 950,
-        "durationMinutes": 114
-      },
-      {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
         "startMinutes": 1090,
         "durationMinutes": 124
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 950,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
@@ -208,16 +170,16 @@
       "durationMinutes": 116
     },
     {
-      "movieTitle": "お姉ちゃんの翠くん",
-      "screen": "通常上映",
-      "startMinutes": 950,
-      "durationMinutes": 114
-    },
-    {
       "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
       "screen": "通常上映",
       "startMinutes": 1090,
       "durationMinutes": 124
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "通常上映",
+      "startMinutes": 950,
+      "durationMinutes": 114
     },
     {
       "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
