@@ -1,70 +1,8 @@
 {
   "theater": "丸の内ピカデリー",
   "area": "東京",
-  "updated_at": "2026-12-21 08:04",
+  "updated_at": "2026-12-22 07:59",
   "dates": {
-    "2026-12-21": [
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 570,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 770,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 970,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 1170,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
-        "screen": "シアター１",
-        "startMinutes": 1045,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-        "screen": "シアター１",
-        "startMinutes": 605,
-        "durationMinutes": 100
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "シアター１",
-        "startMinutes": 500,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "シアター１",
-        "startMinutes": 730,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "【字幕】セブン＜4K版＞",
-        "screen": "シアター１",
-        "startMinutes": 1215,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "シアター１",
-        "startMinutes": 885,
-        "durationMinutes": 130
-      }
-    ],
     "2026-12-22": [
       {
         "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
@@ -594,38 +532,20 @@
     {
       "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
       "screen": "シアター１",
-      "startMinutes": 1045,
+      "startMinutes": 730,
       "durationMinutes": 140
-    },
-    {
-      "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-      "screen": "シアター１",
-      "startMinutes": 605,
-      "durationMinutes": 100
     },
     {
       "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
       "screen": "シアター１",
-      "startMinutes": 500,
+      "startMinutes": 470,
       "durationMinutes": 80
-    },
-    {
-      "movieTitle": "お姉ちゃんの翠くん",
-      "screen": "シアター１",
-      "startMinutes": 730,
-      "durationMinutes": 125
     },
     {
       "movieTitle": "【字幕】セブン＜4K版＞",
       "screen": "シアター１",
-      "startMinutes": 1215,
+      "startMinutes": 570,
       "durationMinutes": 135
-    },
-    {
-      "movieTitle": "君の話",
-      "screen": "シアター１",
-      "startMinutes": 885,
-      "durationMinutes": 130
     }
   ]
 }

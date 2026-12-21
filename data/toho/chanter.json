@@ -1,88 +1,8 @@
 {
   "theater": "TOHOシネマズ シャンテ",
   "area": "東京",
-  "updated_at": "2026-12-21 07:53",
+  "updated_at": "2026-12-22 07:48",
   "dates": {
-    "2026-12-21": [
-      {
-        "movieTitle": "シークレット・エージェント（字幕版）",
-        "screen": "スクリーン１",
-        "startMinutes": 590,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "シークレット・エージェント（字幕版）",
-        "screen": "スクリーン１",
-        "startMinutes": 785,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "シークレット・エージェント（字幕版）",
-        "screen": "スクリーン２",
-        "startMinutes": 955,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "シークレット・エージェント（字幕版）",
-        "screen": "スクリーン１",
-        "startMinutes": 1125,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アマデウス（４Ｋ・字幕版）",
-        "screen": "スクリーン２",
-        "startMinutes": 615,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アマデウス（４Ｋ・字幕版）",
-        "screen": "スクリーン３",
-        "startMinutes": 840,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "ピリオン（字幕版）",
-        "screen": "スクリーン２",
-        "startMinutes": 810,
-        "durationMinutes": 115
-      },
-      {
-        "movieTitle": "ピリオン（字幕版）",
-        "screen": "スクリーン１",
-        "startMinutes": 985,
-        "durationMinutes": 115
-      },
-      {
-        "movieTitle": "ピリオン（字幕版）",
-        "screen": "スクリーン２",
-        "startMinutes": 1150,
-        "durationMinutes": 115
-      },
-      {
-        "movieTitle": "マタンゴ（４Ｋ）",
-        "screen": "スクリーン３",
-        "startMinutes": 710,
-        "durationMinutes": 100
-      },
-      {
-        "movieTitle": "マタンゴ（４Ｋ）",
-        "screen": "スクリーン３",
-        "startMinutes": 1180,
-        "durationMinutes": 100
-      },
-      {
-        "movieTitle": "月がみている",
-        "screen": "スクリーン３",
-        "startMinutes": 565,
-        "durationMinutes": 110
-      },
-      {
-        "movieTitle": "月がみている",
-        "screen": "スクリーン３",
-        "startMinutes": 1040,
-        "durationMinutes": 110
-      }
-    ],
     "2026-12-22": [
       {
         "movieTitle": "ＰＥＲＦＥＣＴ　ＤＡＹＳ　トークショー",
@@ -299,13 +219,13 @@
         "durationMinutes": 115
       },
       {
-        "movieTitle": "マタンゴ（４Ｋ）",
+        "movieTitle": "ピリオン（字幕版）",
         "screen": "スクリーン３",
         "startMinutes": 710,
         "durationMinutes": 100
       },
       {
-        "movieTitle": "マタンゴ（４Ｋ）",
+        "movieTitle": "ピリオン（字幕版）",
         "screen": "スクリーン３",
         "startMinutes": 1180,
         "durationMinutes": 100
@@ -326,81 +246,81 @@
   },
   "showtimes": [
     {
-      "movieTitle": "シークレット・エージェント（字幕版）",
+      "movieTitle": "ＰＥＲＦＥＣＴ　ＤＡＹＳ　トークショー",
       "screen": "スクリーン１",
-      "startMinutes": 590,
-      "durationMinutes": 170
+      "startMinutes": 1110,
+      "durationMinutes": 154
     },
     {
       "movieTitle": "シークレット・エージェント（字幕版）",
-      "screen": "スクリーン１",
-      "startMinutes": 785,
+      "screen": "スクリーン２",
+      "startMinutes": 625,
       "durationMinutes": 170
     },
     {
       "movieTitle": "シークレット・エージェント（字幕版）",
       "screen": "スクリーン２",
-      "startMinutes": 955,
+      "startMinutes": 820,
       "durationMinutes": 170
     },
     {
       "movieTitle": "シークレット・エージェント（字幕版）",
-      "screen": "スクリーン１",
-      "startMinutes": 1125,
-      "durationMinutes": 170
-    },
-    {
-      "movieTitle": "アマデウス（４Ｋ・字幕版）",
-      "screen": "スクリーン２",
-      "startMinutes": 615,
-      "durationMinutes": 170
-    },
-    {
-      "movieTitle": "アマデウス（４Ｋ・字幕版）",
       "screen": "スクリーン３",
-      "startMinutes": 840,
+      "startMinutes": 980,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "シークレット・エージェント（字幕版）",
+      "screen": "スクリーン２",
+      "startMinutes": 1140,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "アマデウス（４Ｋ・字幕版）",
+      "screen": "スクリーン１",
+      "startMinutes": 740,
       "durationMinutes": 170
     },
     {
       "movieTitle": "ピリオン（字幕版）",
-      "screen": "スクリーン２",
-      "startMinutes": 810,
+      "screen": "スクリーン１",
+      "startMinutes": 600,
       "durationMinutes": 115
     },
     {
       "movieTitle": "ピリオン（字幕版）",
       "screen": "スクリーン１",
-      "startMinutes": 985,
+      "startMinutes": 935,
       "durationMinutes": 115
     },
     {
       "movieTitle": "ピリオン（字幕版）",
-      "screen": "スクリーン２",
-      "startMinutes": 1150,
+      "screen": "スクリーン３",
+      "startMinutes": 1175,
       "durationMinutes": 115
     },
     {
       "movieTitle": "マタンゴ（４Ｋ）",
       "screen": "スクリーン３",
-      "startMinutes": 710,
+      "startMinutes": 575,
       "durationMinutes": 100
     },
     {
       "movieTitle": "マタンゴ（４Ｋ）",
-      "screen": "スクリーン３",
-      "startMinutes": 1180,
+      "screen": "スクリーン２",
+      "startMinutes": 1015,
       "durationMinutes": 100
     },
     {
       "movieTitle": "月がみている",
       "screen": "スクリーン３",
-      "startMinutes": 565,
+      "startMinutes": 710,
       "durationMinutes": 110
     },
     {
       "movieTitle": "月がみている",
       "screen": "スクリーン３",
-      "startMinutes": 1040,
+      "startMinutes": 845,
       "durationMinutes": 110
     }
   ]

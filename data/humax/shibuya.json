@@ -1,46 +1,8 @@
 {
   "theater": "渋谷HUMAXシネマ",
   "area": "東京",
-  "updated_at": "2026-12-21 08:02",
+  "updated_at": "2026-12-22 07:57",
   "dates": {
-    "2026-12-21": [
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 530,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 810,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1240,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "通常上映",
-        "startMinutes": 1090,
-        "durationMinutes": 124
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 950,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
-        "screen": "字幕",
-        "startMinutes": 670,
-        "durationMinutes": 116
-      }
-    ],
     "2026-12-22": [
       {
         "movieTitle": "人生を変えたコント",
@@ -154,38 +116,32 @@
     {
       "movieTitle": "人生を変えたコント",
       "screen": "通常上映",
-      "startMinutes": 530,
+      "startMinutes": 610,
       "durationMinutes": 116
     },
     {
       "movieTitle": "人生を変えたコント",
       "screen": "通常上映",
-      "startMinutes": 810,
+      "startMinutes": 750,
       "durationMinutes": 116
     },
     {
       "movieTitle": "人生を変えたコント",
       "screen": "通常上映",
-      "startMinutes": 1240,
+      "startMinutes": 1245,
       "durationMinutes": 116
     },
     {
       "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
       "screen": "通常上映",
-      "startMinutes": 1090,
+      "startMinutes": 1095,
       "durationMinutes": 124
     },
     {
       "movieTitle": "お姉ちゃんの翠くん",
       "screen": "通常上映",
-      "startMinutes": 950,
+      "startMinutes": 915,
       "durationMinutes": 114
-    },
-    {
-      "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
-      "screen": "字幕",
-      "startMinutes": 670,
-      "durationMinutes": 116
     }
   ]
 }

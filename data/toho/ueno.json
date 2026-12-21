@@ -1,262 +1,8 @@
 {
   "theater": "TOHOシネマズ 上野",
   "area": "東京",
-  "updated_at": "2026-12-21 07:55",
+  "updated_at": "2026-12-22 07:50",
   "dates": {
-    "2026-12-21": [
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・字幕版）",
-        "screen": "スクリーン７",
-        "startMinutes": 870,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・字幕版）",
-        "screen": "スクリーン７",
-        "startMinutes": 1065,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・吹替版）",
-        "screen": "スクリーン７",
-        "startMinutes": 670,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "（轟音上映）アベンジャーズ／ドゥームズデイ（字幕版）",
-        "screen": "スクリーン８",
-        "startMinutes": 545,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "（轟音上映）アベンジャーズ／ドゥームズデイ（字幕版）",
-        "screen": "スクリーン８",
-        "startMinutes": 745,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "（轟音上映）アベンジャーズ／ドゥームズデイ（吹替版）",
-        "screen": "スクリーン８",
-        "startMinutes": 1255,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（吹替版）",
-        "screen": "スクリーン６",
-        "startMinutes": 1125,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（字幕版）",
-        "screen": "スクリーン５",
-        "startMinutes": 520,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（字幕版）",
-        "screen": "スクリーン５",
-        "startMinutes": 900,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（字幕版）",
-        "screen": "スクリーン７",
-        "startMinutes": 1260,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（吹替版）",
-        "screen": "スクリーン５",
-        "startMinutes": 710,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（吹替版）",
-        "screen": "スクリーン５",
-        "startMinutes": 1090,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン７",
-        "startMinutes": 510,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン６",
-        "startMinutes": 645,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン６",
-        "startMinutes": 805,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン６",
-        "startMinutes": 965,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン８",
-        "startMinutes": 1090,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン３",
-        "startMinutes": 1310,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン３",
-        "startMinutes": 530,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン２",
-        "startMinutes": 655,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン３",
-        "startMinutes": 725,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン４",
-        "startMinutes": 810,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン２",
-        "startMinutes": 850,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン３",
-        "startMinutes": 920,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン２",
-        "startMinutes": 1045,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン３",
-        "startMinutes": 1115,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン２",
-        "startMinutes": 1240,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン５",
-        "startMinutes": 1280,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり（吹替版）",
-        "screen": "スクリーン４",
-        "startMinutes": 660,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり（吹替版）",
-        "screen": "スクリーン６",
-        "startMinutes": 1320,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "スクリーン４",
-        "startMinutes": 1000,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "映画『タコピーの原罪　－ありがとう、また明日－』",
-        "screen": "スクリーン１",
-        "startMinutes": 565,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "スクリーン４",
-        "startMinutes": 505,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "スクリーン４",
-        "startMinutes": 1150,
-        "durationMinutes": 145
-      },
-      {
-        "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）　第１作",
-        "screen": "スクリーン６",
-        "startMinutes": 510,
-        "durationMinutes": 110
-      },
-      {
-        "movieTitle": "楽園追放　心のレゾナンス",
-        "screen": "スクリーン１",
-        "startMinutes": 935,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "ゴジラ－０．０",
-        "screen": "スクリーン１",
-        "startMinutes": 760,
-        "durationMinutes": 145
-      },
-      {
-        "movieTitle": "ゴジラ－０．０",
-        "screen": "スクリーン１",
-        "startMinutes": 1275,
-        "durationMinutes": 145
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "スクリーン１",
-        "startMinutes": 1110,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "我々は宇宙人",
-        "screen": "スクリーン４",
-        "startMinutes": 1320,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "スクリーン２",
-        "startMinutes": 515,
-        "durationMinutes": 110
-      },
-      {
-        "movieTitle": "（轟音上映）映画ちいかわ　人魚の島のひみつ",
-        "screen": "スクリーン８",
-        "startMinutes": 945,
-        "durationMinutes": 110
-      }
-    ],
     "2026-12-22": [
       {
         "movieTitle": "お姉ちゃんの翠くん（舞台挨拶中継）",
@@ -1010,6 +756,18 @@
   },
   "showtimes": [
     {
+      "movieTitle": "お姉ちゃんの翠くん（舞台挨拶中継）",
+      "screen": "スクリーン８",
+      "startMinutes": 915,
+      "durationMinutes": 150
+    },
+    {
+      "movieTitle": "お姉ちゃんの翠くん（舞台挨拶中継）",
+      "screen": "スクリーン８",
+      "startMinutes": 1110,
+      "durationMinutes": 140
+    },
+    {
       "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・字幕版）",
       "screen": "スクリーン７",
       "startMinutes": 870,
@@ -1018,7 +776,7 @@
     {
       "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・字幕版）",
       "screen": "スクリーン７",
-      "startMinutes": 1065,
+      "startMinutes": 1070,
       "durationMinutes": 170
     },
     {
@@ -1030,19 +788,13 @@
     {
       "movieTitle": "（轟音上映）アベンジャーズ／ドゥームズデイ（字幕版）",
       "screen": "スクリーン８",
-      "startMinutes": 545,
-      "durationMinutes": 170
-    },
-    {
-      "movieTitle": "（轟音上映）アベンジャーズ／ドゥームズデイ（字幕版）",
-      "screen": "スクリーン８",
-      "startMinutes": 745,
+      "startMinutes": 555,
       "durationMinutes": 170
     },
     {
       "movieTitle": "（轟音上映）アベンジャーズ／ドゥームズデイ（吹替版）",
       "screen": "スクリーン８",
-      "startMinutes": 1255,
+      "startMinutes": 1280,
       "durationMinutes": 170
     },
     {
@@ -1054,7 +806,7 @@
     {
       "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（字幕版）",
       "screen": "スクリーン５",
-      "startMinutes": 520,
+      "startMinutes": 515,
       "durationMinutes": 165
     },
     {
@@ -1065,8 +817,8 @@
     },
     {
       "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（字幕版）",
-      "screen": "スクリーン７",
-      "startMinutes": 1260,
+      "screen": "スクリーン５",
+      "startMinutes": 1285,
       "durationMinutes": 165
     },
     {
@@ -1078,12 +830,12 @@
     {
       "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（吹替版）",
       "screen": "スクリーン５",
-      "startMinutes": 1090,
+      "startMinutes": 1095,
       "durationMinutes": 165
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "スクリーン７",
+      "screen": "スクリーン２",
       "startMinutes": 510,
       "durationMinutes": 135
     },
@@ -1107,14 +859,14 @@
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "スクリーン８",
-      "startMinutes": 1090,
+      "screen": "スクリーン４",
+      "startMinutes": 1130,
       "durationMinutes": 135
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "スクリーン３",
-      "startMinutes": 1310,
+      "startMinutes": 1305,
       "durationMinutes": 135
     },
     {
@@ -1126,61 +878,61 @@
     {
       "movieTitle": "ＶＩＶＡＮＴ",
       "screen": "スクリーン２",
-      "startMinutes": 655,
+      "startMinutes": 670,
       "durationMinutes": 165
     },
     {
       "movieTitle": "ＶＩＶＡＮＴ",
       "screen": "スクリーン３",
-      "startMinutes": 725,
+      "startMinutes": 720,
       "durationMinutes": 165
     },
     {
       "movieTitle": "ＶＩＶＡＮＴ",
       "screen": "スクリーン４",
-      "startMinutes": 810,
+      "startMinutes": 785,
       "durationMinutes": 165
     },
     {
       "movieTitle": "ＶＩＶＡＮＴ",
       "screen": "スクリーン２",
-      "startMinutes": 850,
+      "startMinutes": 860,
       "durationMinutes": 165
     },
     {
       "movieTitle": "ＶＩＶＡＮＴ",
       "screen": "スクリーン３",
-      "startMinutes": 920,
+      "startMinutes": 915,
       "durationMinutes": 165
     },
     {
       "movieTitle": "ＶＩＶＡＮＴ",
       "screen": "スクリーン２",
-      "startMinutes": 1045,
+      "startMinutes": 1055,
       "durationMinutes": 165
     },
     {
       "movieTitle": "ＶＩＶＡＮＴ",
       "screen": "スクリーン３",
-      "startMinutes": 1115,
+      "startMinutes": 1110,
       "durationMinutes": 165
     },
     {
       "movieTitle": "ＶＩＶＡＮＴ",
       "screen": "スクリーン２",
-      "startMinutes": 1240,
+      "startMinutes": 1245,
       "durationMinutes": 165
     },
     {
       "movieTitle": "ＶＩＶＡＮＴ",
-      "screen": "スクリーン５",
-      "startMinutes": 1280,
+      "screen": "スクリーン７",
+      "startMinutes": 1270,
       "durationMinutes": 165
     },
     {
       "movieTitle": "ビリーと魔法のはじまり（吹替版）",
       "screen": "スクリーン４",
-      "startMinutes": 660,
+      "startMinutes": 980,
       "durationMinutes": 120
     },
     {
@@ -1190,27 +942,15 @@
       "durationMinutes": 120
     },
     {
-      "movieTitle": "お姉ちゃんの翠くん",
-      "screen": "スクリーン４",
-      "startMinutes": 1000,
-      "durationMinutes": 125
-    },
-    {
       "movieTitle": "映画『タコピーの原罪　－ありがとう、また明日－』",
       "screen": "スクリーン１",
-      "startMinutes": 565,
+      "startMinutes": 920,
       "durationMinutes": 165
-    },
-    {
-      "movieTitle": "君の話",
-      "screen": "スクリーン４",
-      "startMinutes": 505,
-      "durationMinutes": 130
     },
     {
       "movieTitle": "魔法使いの夜",
       "screen": "スクリーン４",
-      "startMinutes": 1150,
+      "startMinutes": 610,
       "durationMinutes": 145
     },
     {
@@ -1222,43 +962,43 @@
     {
       "movieTitle": "楽園追放　心のレゾナンス",
       "screen": "スクリーン１",
-      "startMinutes": 935,
+      "startMinutes": 580,
       "durationMinutes": 140
     },
     {
       "movieTitle": "ゴジラ－０．０",
       "screen": "スクリーン１",
-      "startMinutes": 760,
+      "startMinutes": 750,
       "durationMinutes": 145
     },
     {
       "movieTitle": "ゴジラ－０．０",
       "screen": "スクリーン１",
-      "startMinutes": 1275,
+      "startMinutes": 1280,
       "durationMinutes": 145
     },
     {
       "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
       "screen": "スクリーン１",
-      "startMinutes": 1110,
+      "startMinutes": 1115,
       "durationMinutes": 135
     },
     {
       "movieTitle": "我々は宇宙人",
       "screen": "スクリーン４",
-      "startMinutes": 1320,
+      "startMinutes": 1290,
       "durationMinutes": 130
     },
     {
       "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-      "screen": "スクリーン２",
-      "startMinutes": 515,
+      "screen": "スクリーン７",
+      "startMinutes": 530,
       "durationMinutes": 110
     },
     {
       "movieTitle": "（轟音上映）映画ちいかわ　人魚の島のひみつ",
       "screen": "スクリーン８",
-      "startMinutes": 945,
+      "startMinutes": 755,
       "durationMinutes": 110
     }
   ]
