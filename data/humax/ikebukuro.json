@@ -1,124 +1,8 @@
 {
   "theater": "池袋HUMAXシネマズ",
   "area": "東京",
-  "updated_at": "2026-12-22 07:57",
+  "updated_at": "2026-12-23 07:57",
   "dates": {
-    "2026-12-22": [
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 615,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 755,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 800,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 985,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1065,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1200,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 540,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 685,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 830,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 975,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1245,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 590,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 1120,
-        "durationMinutes": 99
-      },
-      {
-        "movieTitle": "恋する地球人　劇場特別版",
-        "screen": "通常上映",
-        "startMinutes": 750,
-        "durationMinutes": 102
-      },
-      {
-        "movieTitle": "恋する地球人　劇場特別版",
-        "screen": "通常上映",
-        "startMinutes": 935,
-        "durationMinutes": 102
-      },
-      {
-        "movieTitle": "HAWKS THE MOVIE 2026",
-        "screen": "通常上映",
-        "startMinutes": 880,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "HAWKS THE MOVIE 2026",
-        "screen": "通常上映",
-        "startMinutes": 1255,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "レニン　復讐の血戦",
-        "screen": "字幕",
-        "startMinutes": 570,
-        "durationMinutes": 159
-      },
-      {
-        "movieTitle": "フェイスレス",
-        "screen": "字幕",
-        "startMinutes": 1245,
-        "durationMinutes": 100
-      }
-    ],
     "2026-12-23": [
       {
         "movieTitle": "VIVANT",
@@ -380,7 +264,7 @@
     {
       "movieTitle": "VIVANT",
       "screen": "通常上映",
-      "startMinutes": 755,
+      "startMinutes": 740,
       "durationMinutes": 148
     },
     {
@@ -440,7 +324,7 @@
     {
       "movieTitle": "ゴジラ－0.0",
       "screen": "通常上映",
-      "startMinutes": 590,
+      "startMinutes": 660,
       "durationMinutes": 135
     },
     {
@@ -452,31 +336,37 @@
     {
       "movieTitle": "恋する地球人　劇場特別版",
       "screen": "通常上映",
-      "startMinutes": 750,
+      "startMinutes": 820,
       "durationMinutes": 102
     },
     {
       "movieTitle": "恋する地球人　劇場特別版",
       "screen": "通常上映",
-      "startMinutes": 935,
+      "startMinutes": 950,
+      "durationMinutes": 102
+    },
+    {
+      "movieTitle": "恋する地球人　劇場特別版",
+      "screen": "通常上映",
+      "startMinutes": 1080,
       "durationMinutes": 102
     },
     {
       "movieTitle": "HAWKS THE MOVIE 2026",
       "screen": "通常上映",
-      "startMinutes": 880,
+      "startMinutes": 920,
       "durationMinutes": 119
     },
     {
       "movieTitle": "HAWKS THE MOVIE 2026",
       "screen": "通常上映",
-      "startMinutes": 1255,
+      "startMinutes": 1230,
       "durationMinutes": 119
     },
     {
       "movieTitle": "レニン　復讐の血戦",
       "screen": "字幕",
-      "startMinutes": 570,
+      "startMinutes": 555,
       "durationMinutes": 159
     },
     {
