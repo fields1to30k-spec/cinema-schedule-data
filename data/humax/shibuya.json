@@ -1,9 +1,9 @@
 {
   "theater": "渋谷HUMAXシネマ",
   "area": "東京",
-  "updated_at": "2026-12-23 07:57",
+  "updated_at": "2026-12-24 07:57",
   "dates": {
-    "2026-12-23": [
+    "2026-12-24": [
       {
         "movieTitle": "人生を変えたコント",
         "screen": "通常上映",
@@ -41,42 +41,196 @@
         "durationMinutes": 116
       }
     ],
-    "2026-12-24": [
+    "2026-12-25": [
       {
         "movieTitle": "人生を変えたコント",
         "screen": "通常上映",
-        "startMinutes": 530,
+        "startMinutes": 630,
         "durationMinutes": 116
       },
       {
         "movieTitle": "人生を変えたコント",
         "screen": "通常上映",
-        "startMinutes": 810,
+        "startMinutes": 1220,
         "durationMinutes": 116
       },
       {
-        "movieTitle": "人生を変えたコント",
+        "movieTitle": "汝、星のごとく",
         "screen": "通常上映",
-        "startMinutes": 1240,
-        "durationMinutes": 116
+        "startMinutes": 1060,
+        "durationMinutes": 135
       },
       {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
-        "startMinutes": 1090,
+        "startMinutes": 910,
         "durationMinutes": 124
       },
       {
         "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
-        "startMinutes": 950,
+        "startMinutes": 770,
         "durationMinutes": 114
+      }
+    ],
+    "2026-12-26": [
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 780,
+        "durationMinutes": 116
       },
       {
-        "movieTitle": "クリスマス・キャロル 3人のゴーストたち",
-        "screen": "字幕",
-        "startMinutes": 670,
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1230,
         "durationMinutes": 116
+      },
+      {
+        "movieTitle": "汝、星のごとく",
+        "screen": "通常上映",
+        "startMinutes": 1070,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "通常上映",
+        "startMinutes": 920,
+        "durationMinutes": 124
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 640,
+        "durationMinutes": 114
+      }
+    ],
+    "2026-12-27": [
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 780,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1230,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "汝、星のごとく",
+        "screen": "通常上映",
+        "startMinutes": 1070,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "通常上映",
+        "startMinutes": 920,
+        "durationMinutes": 124
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 640,
+        "durationMinutes": 114
+      }
+    ],
+    "2026-12-28": [
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 780,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1230,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "汝、星のごとく",
+        "screen": "通常上映",
+        "startMinutes": 1070,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "通常上映",
+        "startMinutes": 920,
+        "durationMinutes": 124
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 640,
+        "durationMinutes": 114
+      }
+    ],
+    "2026-12-29": [
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 780,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1230,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "汝、星のごとく",
+        "screen": "通常上映",
+        "startMinutes": 1070,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "通常上映",
+        "startMinutes": 920,
+        "durationMinutes": 124
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 640,
+        "durationMinutes": 114
+      }
+    ],
+    "2026-12-30": [
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 780,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "人生を変えたコント",
+        "screen": "通常上映",
+        "startMinutes": 1230,
+        "durationMinutes": 116
+      },
+      {
+        "movieTitle": "汝、星のごとく",
+        "screen": "通常上映",
+        "startMinutes": 1070,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
+        "screen": "通常上映",
+        "startMinutes": 920,
+        "durationMinutes": 124
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 640,
+        "durationMinutes": 114
       }
     ]
   },
