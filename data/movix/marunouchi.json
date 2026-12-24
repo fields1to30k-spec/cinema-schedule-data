@@ -1,106 +1,8 @@
 {
   "theater": "丸の内ピカデリー",
   "area": "東京",
-  "updated_at": "2026-12-24 07:59",
+  "updated_at": "2026-12-25 08:01",
   "dates": {
-    "2026-12-24": [
-      {
-        "movieTitle": "応援 劇場版 ｱｲﾄﾞﾙﾏｽﾀｰ SideM FBFES （ライブ音響）",
-        "screen": "シアター２",
-        "startMinutes": 815,
-        "durationMinutes": 70
-      },
-      {
-        "movieTitle": "【InfinityVision字幕】ｱﾍﾞﾝｼﾞｬｰｽﾞ／ﾄﾞｩｰﾑｽﾞﾃﾞｲ（ﾗｲﾌﾞ音響）",
-        "screen": "シアター２",
-        "startMinutes": 1070,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "【字幕】ｽﾀｰ･ｳｫｰｽﾞ ﾏﾝﾀﾞﾛﾘｱﾝ･ｱﾝﾄﾞ･ｸﾞﾛｰｸﾞｰ（ライブ音響）",
-        "screen": "シアター２",
-        "startMinutes": 1245,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "応援 ｱｲﾄﾞﾘｯｼｭｾﾌﾞﾝ LIVE 4bit BEYOND THE PERiOD Day2 ﾗｲﾌﾞ音響",
-        "screen": "シアター２",
-        "startMinutes": 695,
-        "durationMinutes": 95
-      },
-      {
-        "movieTitle": "応援　ｱｲﾄﾞﾘｯｼｭｾﾌﾞﾝ LIVE 4bit BEYOND THE PERiOD Day1 ﾗｲﾌﾞ音響",
-        "screen": "シアター２",
-        "startMinutes": 575,
-        "durationMinutes": 95
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 570,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 770,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 970,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 1170,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
-        "screen": "シアター１",
-        "startMinutes": 1035,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-        "screen": "シアター１",
-        "startMinutes": 750,
-        "durationMinutes": 100
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "シアター１",
-        "startMinutes": 490,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "シアター１",
-        "startMinutes": 600,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "【字幕】セブン＜4K版＞",
-        "screen": "シアター１",
-        "startMinutes": 1205,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "シアター１",
-        "startMinutes": 875,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "【字幕】Michael／マイケル（ライブ音響）",
-        "screen": "シアター２",
-        "startMinutes": 910,
-        "durationMinutes": 135
-      }
-    ],
     "2026-12-25": [
       {
         "movieTitle": "応援 劇場版 ｱｲﾄﾞﾙﾏｽﾀｰ SideM FBFES （ライブ音響）",
@@ -738,68 +640,80 @@
     {
       "movieTitle": "応援 劇場版 ｱｲﾄﾞﾙﾏｽﾀｰ SideM FBFES （ライブ音響）",
       "screen": "シアター２",
-      "startMinutes": 815,
+      "startMinutes": 535,
       "durationMinutes": 70
     },
     {
       "movieTitle": "【InfinityVision字幕】ｱﾍﾞﾝｼﾞｬｰｽﾞ／ﾄﾞｩｰﾑｽﾞﾃﾞｲ（ﾗｲﾌﾞ音響）",
       "screen": "シアター２",
-      "startMinutes": 1070,
-      "durationMinutes": 151
+      "startMinutes": 1230,
+      "durationMinutes": 150
     },
     {
       "movieTitle": "【字幕】ｽﾀｰ･ｳｫｰｽﾞ ﾏﾝﾀﾞﾛﾘｱﾝ･ｱﾝﾄﾞ･ｸﾞﾛｰｸﾞｰ（ライブ音響）",
       "screen": "シアター２",
-      "startMinutes": 1245,
+      "startMinutes": 1070,
       "durationMinutes": 135
     },
     {
-      "movieTitle": "応援 ｱｲﾄﾞﾘｯｼｭｾﾌﾞﾝ LIVE 4bit BEYOND THE PERiOD Day2 ﾗｲﾌﾞ音響",
+      "movieTitle": "機動戦士ガンダムSEED DESTINY SEII それぞれの剣 HDﾘﾏｽﾀｰ",
+      "screen": "シアター１",
+      "startMinutes": 1250,
+      "durationMinutes": 100
+    },
+    {
+      "movieTitle": "機動戦士ガンダムSEED DESTINY SE 砕かれた世界 HDﾘﾏｽﾀｰ",
+      "screen": "シアター１",
+      "startMinutes": 1095,
+      "durationMinutes": 100
+    },
+    {
+      "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のｱﾙｶﾃﾞｨｱ」（ライブ音響）",
       "screen": "シアター２",
-      "startMinutes": 695,
-      "durationMinutes": 95
-    },
-    {
-      "movieTitle": "応援　ｱｲﾄﾞﾘｯｼｭｾﾌﾞﾝ LIVE 4bit BEYOND THE PERiOD Day1 ﾗｲﾌﾞ音響",
-      "screen": "シアター２",
-      "startMinutes": 575,
-      "durationMinutes": 95
-    },
-    {
-      "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-      "screen": "DolbyCinema",
-      "startMinutes": 570,
-      "durationMinutes": 170
-    },
-    {
-      "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-      "screen": "DolbyCinema",
       "startMinutes": 770,
-      "durationMinutes": 170
+      "durationMinutes": 115
+    },
+    {
+      "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のｱﾙｶﾃﾞｨｱ」",
+      "screen": "シアター１",
+      "startMinutes": 595,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "COWBOY BEBOP天国の扉＜4K REMASTER＞（ライブ音響）",
+      "screen": "シアター２",
+      "startMinutes": 630,
+      "durationMinutes": 115
     },
     {
       "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
       "screen": "DolbyCinema",
-      "startMinutes": 970,
-      "durationMinutes": 170
+      "startMinutes": 595,
+      "durationMinutes": 165
     },
     {
       "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
       "screen": "DolbyCinema",
-      "startMinutes": 1170,
-      "durationMinutes": 170
+      "startMinutes": 790,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
+      "screen": "DolbyCinema",
+      "startMinutes": 985,
+      "durationMinutes": 165
+    },
+    {
+      "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
+      "screen": "DolbyCinema",
+      "startMinutes": 1185,
+      "durationMinutes": 165
     },
     {
       "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
       "screen": "シアター１",
-      "startMinutes": 1035,
+      "startMinutes": 930,
       "durationMinutes": 140
-    },
-    {
-      "movieTitle": "【字幕】ミラ・ジョヴォヴィッチ in プロテクター",
-      "screen": "シアター１",
-      "startMinutes": 750,
-      "durationMinutes": 100
     },
     {
       "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
@@ -810,20 +724,8 @@
     {
       "movieTitle": "お姉ちゃんの翠くん",
       "screen": "シアター１",
-      "startMinutes": 600,
+      "startMinutes": 750,
       "durationMinutes": 125
-    },
-    {
-      "movieTitle": "【字幕】セブン＜4K版＞",
-      "screen": "シアター１",
-      "startMinutes": 1205,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "君の話",
-      "screen": "シアター１",
-      "startMinutes": 875,
-      "durationMinutes": 130
     },
     {
       "movieTitle": "【字幕】Michael／マイケル（ライブ音響）",
