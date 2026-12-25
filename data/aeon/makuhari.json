@@ -1,346 +1,8 @@
 {
   "theater": "イオンシネマ 幕張新都心",
   "area": "千葉",
-  "updated_at": "2026-12-25 07:54",
+  "updated_at": "2026-12-26 07:51",
   "dates": {
-    "2026-12-25": [
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 515,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 710,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 905,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 1100,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 1235,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 595,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 755,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 915,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 1075,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 1290,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "字幕",
-        "startMinutes": 985,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "字幕",
-        "startMinutes": 1295,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 500,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 830,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 1140,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のアルカディア」劇場版",
-        "screen": "通常上映",
-        "startMinutes": 510,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のアルカディア」劇場版",
-        "screen": "通常上映",
-        "startMinutes": 820,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "通常上映",
-        "startMinutes": 520,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "通常上映",
-        "startMinutes": 840,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "通常上映",
-        "startMinutes": 1295,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 695,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 970,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 1075,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 505,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 885,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 1265,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 500,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 690,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 880,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1070,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1260,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "IMAX",
-        "startMinutes": 715,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 805,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1275,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 650,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 525,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 900,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 1265,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 510,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 665,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 820,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 975,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1130,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1285,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
-        "screen": "通常上映",
-        "startMinutes": 655,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
-        "screen": "通常上映",
-        "startMinutes": 1110,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 655,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "IMAX",
-        "startMinutes": 1090,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 965,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 495,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "通常上映",
-        "startMinutes": 645,
-        "durationMinutes": 124
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 1155,
-        "durationMinutes": 99
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 1275,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-        "screen": "通常上映",
-        "startMinutes": 955,
-        "durationMinutes": 118
-      },
-      {
-        "movieTitle": "楽園追放　心のレゾナンス",
-        "screen": "通常上映",
-        "startMinutes": 1110,
-        "durationMinutes": 128
-      },
-      {
-        "movieTitle": "ラブル＆クルー IN シアター 2026",
-        "screen": "吹替",
-        "startMinutes": 505,
-        "durationMinutes": 55
-      }
-    ],
     "2026-12-26": [
       {
         "movieTitle": "SUKIYAKI 上を向いて歩こう",
@@ -565,6 +227,18 @@
         "durationMinutes": 151
       },
       {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
+        "screen": "通常上映",
+        "startMinutes": 655,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
+        "screen": "通常上映",
+        "startMinutes": 1110,
+        "durationMinutes": 130
+      },
+      {
         "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
         "screen": "通常上映",
         "startMinutes": 510,
@@ -601,18 +275,6 @@
         "durationMinutes": 119
       },
       {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
-        "screen": "通常上映",
-        "startMinutes": 655,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
-        "screen": "通常上映",
-        "startMinutes": 1110,
-        "durationMinutes": 130
-      },
-      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 655,
@@ -625,6 +287,12 @@
         "durationMinutes": 135
       },
       {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 495,
+        "durationMinutes": 114
+      },
+      {
         "movieTitle": "ビリーと魔法のはじまり",
         "screen": "吹替",
         "startMinutes": 510,
@@ -635,12 +303,6 @@
         "screen": "吹替",
         "startMinutes": 965,
         "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 495,
-        "durationMinutes": 114
       },
       {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
@@ -661,16 +323,16 @@
         "durationMinutes": 130
       },
       {
-        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-        "screen": "通常上映",
-        "startMinutes": 955,
-        "durationMinutes": 118
-      },
-      {
         "movieTitle": "楽園追放　心のレゾナンス",
         "screen": "通常上映",
         "startMinutes": 1110,
         "durationMinutes": 128
+      },
+      {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "通常上映",
+        "startMinutes": 955,
+        "durationMinutes": 118
       },
       {
         "movieTitle": "ラブル＆クルー IN シアター 2026",
@@ -903,6 +565,18 @@
         "durationMinutes": 151
       },
       {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
+        "screen": "通常上映",
+        "startMinutes": 645,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
+        "screen": "通常上映",
+        "startMinutes": 1085,
+        "durationMinutes": 130
+      },
+      {
         "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
         "screen": "通常上映",
         "startMinutes": 510,
@@ -939,18 +613,6 @@
         "durationMinutes": 119
       },
       {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
-        "screen": "通常上映",
-        "startMinutes": 645,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
-        "screen": "通常上映",
-        "startMinutes": 1085,
-        "durationMinutes": 130
-      },
-      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 655,
@@ -963,6 +625,12 @@
         "durationMinutes": 135
       },
       {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 1115,
+        "durationMinutes": 114
+      },
+      {
         "movieTitle": "ビリーと魔法のはじまり",
         "screen": "吹替",
         "startMinutes": 495,
@@ -973,12 +641,6 @@
         "screen": "吹替",
         "startMinutes": 940,
         "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 1115,
-        "durationMinutes": 114
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -1002,6 +664,12 @@
         "movieTitle": "ラブル＆クルー IN シアター 2026",
         "screen": "吹替",
         "startMinutes": 505,
+        "durationMinutes": 55
+      },
+      {
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
+        "startMinutes": 840,
         "durationMinutes": 55
       }
     ],
@@ -1235,6 +903,18 @@
         "durationMinutes": 151
       },
       {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
+        "screen": "通常上映",
+        "startMinutes": 655,
+        "durationMinutes": 130
+      },
+      {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
+        "screen": "通常上映",
+        "startMinutes": 1110,
+        "durationMinutes": 130
+      },
+      {
         "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
         "screen": "通常上映",
         "startMinutes": 510,
@@ -1271,18 +951,6 @@
         "durationMinutes": 119
       },
       {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
-        "screen": "通常上映",
-        "startMinutes": 655,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
-        "screen": "通常上映",
-        "startMinutes": 1110,
-        "durationMinutes": 130
-      },
-      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 655,
@@ -1295,6 +963,12 @@
         "durationMinutes": 135
       },
       {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 495,
+        "durationMinutes": 114
+      },
+      {
         "movieTitle": "ビリーと魔法のはじまり",
         "screen": "吹替",
         "startMinutes": 515,
@@ -1305,12 +979,6 @@
         "screen": "吹替",
         "startMinutes": 965,
         "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 495,
-        "durationMinutes": 114
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -1555,6 +1223,12 @@
         "durationMinutes": 151
       },
       {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
+        "screen": "通常上映",
+        "startMinutes": 690,
+        "durationMinutes": 130
+      },
+      {
         "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
         "screen": "通常上映",
         "startMinutes": 510,
@@ -1591,12 +1265,6 @@
         "durationMinutes": 119
       },
       {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
-        "screen": "通常上映",
-        "startMinutes": 690,
-        "durationMinutes": 130
-      },
-      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 685,
@@ -1609,16 +1277,16 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 650,
-        "durationMinutes": 101
-      },
-      {
         "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
         "startMinutes": 820,
         "durationMinutes": 114
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 650,
+        "durationMinutes": 101
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -1869,6 +1537,12 @@
         "durationMinutes": 151
       },
       {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
+        "screen": "通常上映",
+        "startMinutes": 1115,
+        "durationMinutes": 130
+      },
+      {
         "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
         "screen": "通常上映",
         "startMinutes": 500,
@@ -1905,12 +1579,6 @@
         "durationMinutes": 119
       },
       {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
-        "screen": "通常上映",
-        "startMinutes": 1115,
-        "durationMinutes": 130
-      },
-      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 655,
@@ -1923,16 +1591,16 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 520,
-        "durationMinutes": 101
-      },
-      {
         "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
         "startMinutes": 495,
         "durationMinutes": 114
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 520,
+        "durationMinutes": 101
       },
       {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
@@ -1953,21 +1621,27 @@
         "durationMinutes": 130
       },
       {
-        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-        "screen": "通常上映",
-        "startMinutes": 955,
-        "durationMinutes": 118
-      },
-      {
         "movieTitle": "楽園追放　心のレゾナンス",
         "screen": "通常上映",
         "startMinutes": 1110,
         "durationMinutes": 128
       },
       {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "通常上映",
+        "startMinutes": 955,
+        "durationMinutes": 118
+      },
+      {
         "movieTitle": "ラブル＆クルー IN シアター 2026",
         "screen": "吹替",
         "startMinutes": 505,
+        "durationMinutes": 55
+      },
+      {
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
+        "startMinutes": 840,
         "durationMinutes": 55
       }
     ],
@@ -2195,6 +1869,12 @@
         "durationMinutes": 151
       },
       {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
+        "screen": "通常上映",
+        "startMinutes": 655,
+        "durationMinutes": 130
+      },
+      {
         "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
         "screen": "通常上映",
         "startMinutes": 510,
@@ -2231,12 +1911,6 @@
         "durationMinutes": 119
       },
       {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
-        "screen": "通常上映",
-        "startMinutes": 655,
-        "durationMinutes": 130
-      },
-      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 655,
@@ -2249,16 +1923,16 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 965,
-        "durationMinutes": 101
-      },
-      {
         "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
         "startMinutes": 495,
         "durationMinutes": 114
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 965,
+        "durationMinutes": 101
       },
       {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
@@ -2279,21 +1953,27 @@
         "durationMinutes": 130
       },
       {
-        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-        "screen": "通常上映",
-        "startMinutes": 955,
-        "durationMinutes": 118
-      },
-      {
         "movieTitle": "楽園追放　心のレゾナンス",
         "screen": "通常上映",
         "startMinutes": 1110,
         "durationMinutes": 128
       },
       {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "通常上映",
+        "startMinutes": 955,
+        "durationMinutes": 118
+      },
+      {
         "movieTitle": "ラブル＆クルー IN シアター 2026",
         "screen": "吹替",
         "startMinutes": 505,
+        "durationMinutes": 55
+      },
+      {
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
+        "startMinutes": 1200,
         "durationMinutes": 55
       }
     ]
@@ -2390,13 +2070,7 @@
       "durationMinutes": 121
     },
     {
-      "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のアルカディア」劇場版",
-      "screen": "通常上映",
-      "startMinutes": 510,
-      "durationMinutes": 113
-    },
-    {
-      "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のアルカディア」劇場版",
+      "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
       "screen": "通常上映",
       "startMinutes": 820,
       "durationMinutes": 113
@@ -2528,6 +2202,18 @@
       "durationMinutes": 151
     },
     {
+      "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
+      "screen": "通常上映",
+      "startMinutes": 655,
+      "durationMinutes": 130
+    },
+    {
+      "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
+      "screen": "通常上映",
+      "startMinutes": 1110,
+      "durationMinutes": 130
+    },
+    {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "通常上映",
       "startMinutes": 510,
@@ -2564,18 +2250,6 @@
       "durationMinutes": 119
     },
     {
-      "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
-      "screen": "通常上映",
-      "startMinutes": 655,
-      "durationMinutes": 130
-    },
-    {
-      "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅",
-      "screen": "通常上映",
-      "startMinutes": 1110,
-      "durationMinutes": 130
-    },
-    {
       "movieTitle": "ゴジラ－0.0",
       "screen": "通常上映",
       "startMinutes": 655,
@@ -2588,16 +2262,22 @@
       "durationMinutes": 135
     },
     {
-      "movieTitle": "ビリーと魔法のはじまり",
-      "screen": "吹替",
-      "startMinutes": 965,
-      "durationMinutes": 101
-    },
-    {
       "movieTitle": "お姉ちゃんの翠くん",
       "screen": "通常上映",
       "startMinutes": 495,
       "durationMinutes": 114
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり",
+      "screen": "吹替",
+      "startMinutes": 510,
+      "durationMinutes": 101
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり",
+      "screen": "吹替",
+      "startMinutes": 965,
+      "durationMinutes": 101
     },
     {
       "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
@@ -2618,16 +2298,16 @@
       "durationMinutes": 130
     },
     {
-      "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-      "screen": "通常上映",
-      "startMinutes": 955,
-      "durationMinutes": 118
-    },
-    {
       "movieTitle": "楽園追放　心のレゾナンス",
       "screen": "通常上映",
       "startMinutes": 1110,
       "durationMinutes": 128
+    },
+    {
+      "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+      "screen": "通常上映",
+      "startMinutes": 955,
+      "durationMinutes": 118
     },
     {
       "movieTitle": "ラブル＆クルー IN シアター 2026",

@@ -1,460 +1,8 @@
 {
   "theater": "TOHOシネマズ 新宿",
   "area": "東京",
-  "updated_at": "2026-12-25 07:51",
+  "updated_at": "2026-12-26 07:47",
   "dates": {
-    "2026-12-25": [
-      {
-        "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-        "screen": "スクリーン４",
-        "startMinutes": 515,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-        "screen": "スクリーン４",
-        "startMinutes": 710,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-        "screen": "スクリーン４",
-        "startMinutes": 905,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-        "screen": "スクリーン４",
-        "startMinutes": 1105,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-        "screen": "スクリーン４",
-        "startMinutes": 1305,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-        "screen": "スクリーン４",
-        "startMinutes": 1505,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（ＭＸ４Ｄ・３Ｄ・吹替版）",
-        "screen": "スクリーン２",
-        "startMinutes": 500,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（ＭＸ４Ｄ・３Ｄ・吹替版）",
-        "screen": "スクリーン２",
-        "startMinutes": 660,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（字幕版）",
-        "screen": "スクリーン３",
-        "startMinutes": 520,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（字幕版）",
-        "screen": "スクリーン３",
-        "startMinutes": 680,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（字幕版）",
-        "screen": "スクリーン３",
-        "startMinutes": 1005,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（字幕版）",
-        "screen": "スクリーン３",
-        "startMinutes": 1325,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（字幕版）",
-        "screen": "スクリーン３",
-        "startMinutes": 1485,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（吹替版）",
-        "screen": "スクリーン３",
-        "startMinutes": 845,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（吹替版）",
-        "screen": "スクリーン３",
-        "startMinutes": 1165,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "キャット・イン・ザ・ハット（字幕版）",
-        "screen": "スクリーン１",
-        "startMinutes": 915,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "キャット・イン・ザ・ハット（吹替版）",
-        "screen": "スクリーン１１",
-        "startMinutes": 520,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "レ・ミゼラブル（字幕版）",
-        "screen": "スクリーン１",
-        "startMinutes": 570,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・Ｄｏｌｂｙ－ＡＴＭＯＳ・字幕版）",
-        "screen": "スクリーン９",
-        "startMinutes": 700,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・Ｄｏｌｂｙ－ＡＴＭＯＳ・字幕版）",
-        "screen": "スクリーン９",
-        "startMinutes": 1095,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・Ｄｏｌｂｙ－ＡＴＭＯＳ・字幕版）",
-        "screen": "スクリーン９",
-        "startMinutes": 1295,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・Ｄｏｌｂｙ－ＡＴＭＯＳ・字幕版）",
-        "screen": "スクリーン９",
-        "startMinutes": 1495,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・ＭＸ４Ｄ・字幕版）",
-        "screen": "スクリーン２",
-        "startMinutes": 840,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・ＭＸ４Ｄ・吹替版）",
-        "screen": "スクリーン２",
-        "startMinutes": 1035,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・字幕版）",
-        "screen": "スクリーン７",
-        "startMinutes": 555,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・吹替版）",
-        "screen": "スクリーン７",
-        "startMinutes": 950,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（字幕版）",
-        "screen": "スクリーン５",
-        "startMinutes": 870,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（吹替版）",
-        "screen": "スクリーン５",
-        "startMinutes": 675,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（吹替版）",
-        "screen": "スクリーン６",
-        "startMinutes": 1380,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ（ＩＭＡＸレーザー）",
-        "screen": "スクリーン１０",
-        "startMinutes": 730,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ（ＩＭＡＸレーザー）",
-        "screen": "スクリーン１０",
-        "startMinutes": 1520,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン９",
-        "startMinutes": 505,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン７",
-        "startMinutes": 755,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン９",
-        "startMinutes": 900,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン５",
-        "startMinutes": 1065,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン７",
-        "startMinutes": 1150,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン５",
-        "startMinutes": 1260,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン７",
-        "startMinutes": 1345,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン１",
-        "startMinutes": 1380,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン１２",
-        "startMinutes": 1470,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（ＩＭＡＸレーザー・字幕版）",
-        "screen": "スクリーン１０",
-        "startMinutes": 530,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（ＩＭＡＸレーザー・字幕版）",
-        "screen": "スクリーン１０",
-        "startMinutes": 925,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（ＩＭＡＸレーザー・字幕版）",
-        "screen": "スクリーン１０",
-        "startMinutes": 1320,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（ＭＸ４Ｄ・字幕版）",
-        "screen": "スクリーン２",
-        "startMinutes": 1250,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（ＭＸ４Ｄ・字幕版）",
-        "screen": "スクリーン２",
-        "startMinutes": 1440,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（字幕版）",
-        "screen": "スクリーン６",
-        "startMinutes": 850,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（吹替版）",
-        "screen": "スクリーン６",
-        "startMinutes": 515,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（吹替版）",
-        "screen": "スクリーン６",
-        "startMinutes": 1185,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン５",
-        "startMinutes": 510,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン１１",
-        "startMinutes": 680,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン１１",
-        "startMinutes": 840,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン１１",
-        "startMinutes": 1000,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン１１",
-        "startMinutes": 1165,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン１１",
-        "startMinutes": 1330,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン１１",
-        "startMinutes": 1490,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ゴジラ－０．０（ＩＭＡＸレーザー）",
-        "screen": "スクリーン１０",
-        "startMinutes": 1140,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "ゴジラ－０．０",
-        "screen": "スクリーン８",
-        "startMinutes": 805,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "ゴジラ－０．０",
-        "screen": "スクリーン８",
-        "startMinutes": 1265,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "ゴジラ－０．０",
-        "screen": "スクリーン８",
-        "startMinutes": 1440,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "スクリーン１２",
-        "startMinutes": 665,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "スクリーン１２",
-        "startMinutes": 1315,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "スクリーン６",
-        "startMinutes": 710,
-        "durationMinutes": 115
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "スクリーン６",
-        "startMinutes": 1045,
-        "durationMinutes": 115
-      },
-      {
-        "movieTitle": "阪神タイガース　ＴＨＥ　ＯＦＦＩＣＩＡＬ　ＭＯＶＩＥ　２０２６　―熱覇の記憶―",
-        "screen": "スクリーン８",
-        "startMinutes": 980,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "阪神タイガース　ＴＨＥ　ＯＦＦＩＣＩＡＬ　ＭＯＶＩＥ　２０２６　―熱覇の記憶―",
-        "screen": "スクリーン５",
-        "startMinutes": 1455,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ワンダンス",
-        "screen": "スクリーン１",
-        "startMinutes": 1215,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "薔薇の鎖",
-        "screen": "スクリーン８",
-        "startMinutes": 1145,
-        "durationMinutes": 95
-      },
-      {
-        "movieTitle": "風林火山（字幕版）",
-        "screen": "スクリーン１２",
-        "startMinutes": 990,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "羊の皮を着たケモノ",
-        "screen": "スクリーン１",
-        "startMinutes": 1070,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり（吹替版）",
-        "screen": "スクリーン１",
-        "startMinutes": 765,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）　第１作",
-        "screen": "スクリーン８",
-        "startMinutes": 505,
-        "durationMinutes": 115
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "スクリーン１２",
-        "startMinutes": 820,
-        "durationMinutes": 145
-      },
-      {
-        "movieTitle": "我々は宇宙人",
-        "screen": "スクリーン１２",
-        "startMinutes": 1155,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "スクリーン８",
-        "startMinutes": 645,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-        "screen": "スクリーン１２",
-        "startMinutes": 510,
-        "durationMinutes": 130
-      }
-    ],
     "2026-12-26": [
       {
         "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
@@ -908,6 +456,18 @@
       }
     ],
     "2026-12-27": [
+      {
+        "movieTitle": "ライブビューイング　ミュージカル『刀剣乱舞』～真剣乱舞祭２０２６～（発声ＯＫ）",
+        "screen": "スクリーン８",
+        "startMinutes": 1080,
+        "durationMinutes": 200
+      },
+      {
+        "movieTitle": "Ｌ′Ａｒｃ－ｅｎ－Ｃｉｅｌ　“３５ｔｈ　Ｌ′Ａｎｎｉｖｅｒｓａｒｙ　ＴＯＵＲ”　ＬＶ（発声ＯＫ）",
+        "screen": "スクリーン１１",
+        "startMinutes": 960,
+        "durationMinutes": 195
+      },
       {
         "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
         "screen": "スクリーン６",
@@ -1657,6 +1217,18 @@
     ],
     "2026-12-29": [
       {
+        "movieTitle": "浜田省吾「Ａ　ＰＬＡＣＥ　ＩＮ　ＴＨＥ　ＳＵＮ　ａｔ　渚園　Ｓｕｍｍｅｒ　ｏｆ　１９８８」",
+        "screen": "スクリーン４",
+        "startMinutes": 900,
+        "durationMinutes": 110
+      },
+      {
+        "movieTitle": "浜田省吾「Ａ　ＰＬＡＣＥ　ＩＮ　ＴＨＥ　ＳＵＮ　ａｔ　渚園　Ｓｕｍｍｅｒ　ｏｆ　１９８８」",
+        "screen": "スクリーン４",
+        "startMinutes": 1050,
+        "durationMinutes": 140
+      },
+      {
         "movieTitle": "阪神タイガース　ＴＨＥ　ＯＦＦＩＣＩＡＬ　ＭＯＶＩＥ　２０２６　―熱覇の記憶―（発声ＯＫ）",
         "screen": "スクリーン５",
         "startMinutes": 1020,
@@ -2018,6 +1590,12 @@
       }
     ],
     "2026-12-30": [
+      {
+        "movieTitle": "ＢＴＳ　ＷＯＲＬＤ　ＴＯＵＲ　ＡＲＩＲＡＮＧ　ＩＮ　ＪＡＫＡＲＴＡ　ライブビューイング",
+        "screen": "スクリーン９",
+        "startMinutes": 840,
+        "durationMinutes": 195
+      },
       {
         "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
         "screen": "スクリーン８",
@@ -2393,6 +1971,18 @@
     ],
     "2026-12-31": [
       {
+        "movieTitle": "十周年記念特別公演　舞台『刀剣乱舞』陽伝　月と太陽と星々よ＜前編＞　ライブビューイング",
+        "screen": "スクリーン３",
+        "startMinutes": 750,
+        "durationMinutes": 180
+      },
+      {
+        "movieTitle": "十周年記念特別公演　舞台『刀剣乱舞』陽伝　月と太陽と星々よ＜後編＞　ライブビューイング",
+        "screen": "スクリーン１１",
+        "startMinutes": 1080,
+        "durationMinutes": 180
+      },
+      {
         "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
         "screen": "スクリーン３",
         "startMinutes": 530,
@@ -2757,37 +2347,37 @@
   "showtimes": [
     {
       "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-      "screen": "スクリーン４",
-      "startMinutes": 515,
+      "screen": "スクリーン１１",
+      "startMinutes": 520,
       "durationMinutes": 170
     },
     {
       "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-      "screen": "スクリーン４",
-      "startMinutes": 710,
+      "screen": "スクリーン１１",
+      "startMinutes": 715,
       "durationMinutes": 170
     },
     {
       "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-      "screen": "スクリーン４",
-      "startMinutes": 905,
+      "screen": "スクリーン１１",
+      "startMinutes": 910,
       "durationMinutes": 170
     },
     {
       "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-      "screen": "スクリーン４",
+      "screen": "スクリーン１１",
       "startMinutes": 1105,
       "durationMinutes": 170
     },
     {
       "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-      "screen": "スクリーン４",
+      "screen": "スクリーン１１",
       "startMinutes": 1305,
       "durationMinutes": 170
     },
     {
       "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-      "screen": "スクリーン４",
+      "screen": "スクリーン１１",
       "startMinutes": 1505,
       "durationMinutes": 170
     },
@@ -2806,13 +2396,13 @@
     {
       "movieTitle": "ジュマンジ／オープンワールド（字幕版）",
       "screen": "スクリーン３",
-      "startMinutes": 520,
+      "startMinutes": 525,
       "durationMinutes": 135
     },
     {
       "movieTitle": "ジュマンジ／オープンワールド（字幕版）",
       "screen": "スクリーン３",
-      "startMinutes": 680,
+      "startMinutes": 685,
       "durationMinutes": 135
     },
     {
@@ -2853,8 +2443,8 @@
     },
     {
       "movieTitle": "キャット・イン・ザ・ハット（吹替版）",
-      "screen": "スクリーン１１",
-      "startMinutes": 520,
+      "screen": "スクリーン５",
+      "startMinutes": 510,
       "durationMinutes": 130
     },
     {
@@ -2914,13 +2504,13 @@
     {
       "movieTitle": "アベンジャーズ／ドゥームズデイ（字幕版）",
       "screen": "スクリーン５",
-      "startMinutes": 870,
+      "startMinutes": 865,
       "durationMinutes": 170
     },
     {
       "movieTitle": "アベンジャーズ／ドゥームズデイ（吹替版）",
       "screen": "スクリーン５",
-      "startMinutes": 675,
+      "startMinutes": 665,
       "durationMinutes": 170
     },
     {
@@ -3045,43 +2635,43 @@
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "スクリーン５",
-      "startMinutes": 510,
+      "screen": "スクリーン４",
+      "startMinutes": 520,
       "durationMinutes": 135
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "スクリーン１１",
+      "screen": "スクリーン４",
       "startMinutes": 680,
       "durationMinutes": 135
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "スクリーン１１",
+      "screen": "スクリーン４",
       "startMinutes": 840,
       "durationMinutes": 135
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "スクリーン１１",
+      "screen": "スクリーン４",
       "startMinutes": 1000,
       "durationMinutes": 135
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "スクリーン１１",
+      "screen": "スクリーン４",
       "startMinutes": 1165,
       "durationMinutes": 135
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "スクリーン１１",
+      "screen": "スクリーン４",
       "startMinutes": 1330,
       "durationMinutes": 135
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "スクリーン１１",
+      "screen": "スクリーン４",
       "startMinutes": 1490,
       "durationMinutes": 135
     },
@@ -3134,6 +2724,12 @@
       "durationMinutes": 115
     },
     {
+      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+      "screen": "スクリーン５",
+      "startMinutes": 1450,
+      "durationMinutes": 115
+    },
+    {
       "movieTitle": "阪神タイガース　ＴＨＥ　ＯＦＦＩＣＩＡＬ　ＭＯＶＩＥ　２０２６　―熱覇の記憶―",
       "screen": "スクリーン８",
       "startMinutes": 980,
@@ -3141,15 +2737,9 @@
     },
     {
       "movieTitle": "阪神タイガース　ＴＨＥ　ＯＦＦＩＣＩＡＬ　ＭＯＶＩＥ　２０２６　―熱覇の記憶―",
-      "screen": "スクリーン５",
-      "startMinutes": 1455,
-      "durationMinutes": 135
-    },
-    {
-      "movieTitle": "ワンダンス",
       "screen": "スクリーン１",
       "startMinutes": 1215,
-      "durationMinutes": 140
+      "durationMinutes": 135
     },
     {
       "movieTitle": "薔薇の鎖",

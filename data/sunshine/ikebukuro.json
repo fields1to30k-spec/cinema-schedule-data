@@ -1,400 +1,8 @@
 {
   "theater": "グランドシネマサンシャイン 池袋",
   "area": "東京",
-  "updated_at": "2026-12-25 08:06",
+  "updated_at": "2026-12-26 08:02",
   "dates": {
-    "2026-12-25": [
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 470,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 655,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 845,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 1035,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 1235,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 545,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 640,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 825,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 1025,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 1225,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "字幕",
-        "startMinutes": 1005,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "字幕",
-        "startMinutes": 1275,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 735,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 910,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 1265,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "Dolby Atmos字幕",
-        "startMinutes": 480,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "Dolby Atmos字幕",
-        "startMinutes": 675,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "巨頭オ",
-        "screen": "通常上映",
-        "startMinutes": 615,
-        "durationMinutes": 88
-      },
-      {
-        "movieTitle": "巨頭オ",
-        "screen": "通常上映",
-        "startMinutes": 885,
-        "durationMinutes": 88
-      },
-      {
-        "movieTitle": "巨頭オ",
-        "screen": "通常上映",
-        "startMinutes": 1155,
-        "durationMinutes": 88
-      },
-      {
-        "movieTitle": "文豪ストレイドッグス DEAD APPLE",
-        "screen": "通常上映",
-        "startMinutes": 850,
-        "durationMinutes": 90
-      },
-      {
-        "movieTitle": "文豪ストレイドッグス DEAD APPLE",
-        "screen": "通常上映",
-        "startMinutes": 1275,
-        "durationMinutes": 90
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 1025,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 510,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 715,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 1075,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "Dolby Atmos字幕",
-        "startMinutes": 490,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "Dolby Atmos字幕",
-        "startMinutes": 635,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "Dolby Atmos字幕",
-        "startMinutes": 835,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "Dolby Atmos字幕",
-        "startMinutes": 1220,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 480,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 675,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 705,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 890,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1085,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1245,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 865,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1285,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 705,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 1060,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 765,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 980,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 1185,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 490,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 790,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 945,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1100,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1260,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 890,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 1245,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "IMAX",
-        "startMinutes": 570,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 575,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 470,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1010,
-        "durationMinutes": 91
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 485,
-        "durationMinutes": 99
-      },
-      {
-        "movieTitle": "シークレット・エージェント",
-        "screen": "字幕",
-        "startMinutes": 510,
-        "durationMinutes": 160
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 895,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "ハウスメイド",
-        "screen": "字幕",
-        "startMinutes": 1080,
-        "durationMinutes": 131
-      },
-      {
-        "movieTitle": "阪神タイガース THE OFFICIAL MOVIE 2026 熱覇の記憶",
-        "screen": "通常上映",
-        "startMinutes": 715,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "阪神タイガース THE OFFICIAL MOVIE 2026 熱覇の記憶",
-        "screen": "通常上映",
-        "startMinutes": 1135,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "通常上映",
-        "startMinutes": 475,
-        "durationMinutes": 69
-      },
-      {
-        "movieTitle": "ラブ・アクチュアリー",
-        "screen": "字幕",
-        "startMinutes": 1250,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "オペラ座の怪人",
-        "screen": "字幕",
-        "startMinutes": 615,
-        "durationMinutes": 141
-      },
-      {
-        "movieTitle": "機動戦士ガンダムSEED DESTINY スペシャルエディション　砕かれた世界 HDリマスター",
-        "screen": "通常上映",
-        "startMinutes": 980,
-        "durationMinutes": 93
-      },
-      {
-        "movieTitle": "機動戦士ガンダムSEED DESTINY スペシャルエディションII それぞれの剣 HDリマスター",
-        "screen": "通常上映",
-        "startMinutes": 1110,
-        "durationMinutes": 93
-      }
-    ],
     "2026-12-26": [
       {
         "movieTitle": "SUKIYAKI 上を向いて歩こう",
@@ -703,22 +311,16 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 575,
-        "durationMinutes": 101
-      },
-      {
         "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
         "startMinutes": 500,
         "durationMinutes": 114
       },
       {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1010,
-        "durationMinutes": 91
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 575,
+        "durationMinutes": 101
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -731,6 +333,12 @@
         "screen": "字幕",
         "startMinutes": 510,
         "durationMinutes": 160
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1010,
+        "durationMinutes": 91
       },
       {
         "movieTitle": "魔法使いの夜",
@@ -1089,28 +697,22 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 575,
-        "durationMinutes": 101
-      },
-      {
         "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
         "startMinutes": 470,
         "durationMinutes": 114
       },
       {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 575,
+        "durationMinutes": 101
+      },
+      {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
         "startMinutes": 1255,
         "durationMinutes": 124
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1010,
-        "durationMinutes": 91
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -1123,6 +725,12 @@
         "screen": "字幕",
         "startMinutes": 510,
         "durationMinutes": 160
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1010,
+        "durationMinutes": 91
       },
       {
         "movieTitle": "魔法使いの夜",
@@ -1481,28 +1089,22 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 575,
-        "durationMinutes": 101
-      },
-      {
         "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
         "startMinutes": 470,
         "durationMinutes": 114
       },
       {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 575,
+        "durationMinutes": 101
+      },
+      {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
         "startMinutes": 1275,
         "durationMinutes": 124
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1010,
-        "durationMinutes": 91
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -1515,6 +1117,12 @@
         "screen": "字幕",
         "startMinutes": 510,
         "durationMinutes": 160
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1010,
+        "durationMinutes": 91
       },
       {
         "movieTitle": "魔法使いの夜",
@@ -1867,12 +1475,6 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1010,
-        "durationMinutes": 91
-      },
-      {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "通常上映",
         "startMinutes": 485,
@@ -1883,6 +1485,12 @@
         "screen": "字幕",
         "startMinutes": 510,
         "durationMinutes": 160
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1010,
+        "durationMinutes": 91
       },
       {
         "movieTitle": "魔法使いの夜",
@@ -2235,28 +1843,22 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 575,
-        "durationMinutes": 101
-      },
-      {
         "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
         "startMinutes": 470,
         "durationMinutes": 114
       },
       {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 575,
+        "durationMinutes": 101
+      },
+      {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
         "startMinutes": 1275,
         "durationMinutes": 124
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1010,
-        "durationMinutes": 91
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -2269,6 +1871,12 @@
         "screen": "字幕",
         "startMinutes": 510,
         "durationMinutes": 160
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1010,
+        "durationMinutes": 91
       },
       {
         "movieTitle": "魔法使いの夜",
@@ -2567,12 +2175,6 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1010,
-        "durationMinutes": 91
-      },
-      {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
         "screen": "通常上映",
         "startMinutes": 485,
@@ -2583,6 +2185,12 @@
         "screen": "字幕",
         "startMinutes": 510,
         "durationMinutes": 160
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1010,
+        "durationMinutes": 91
       },
       {
         "movieTitle": "魔法使いの夜",
@@ -2644,13 +2252,13 @@
     {
       "movieTitle": "SUKIYAKI 上を向いて歩こう",
       "screen": "通常上映",
-      "startMinutes": 845,
+      "startMinutes": 850,
       "durationMinutes": 155
     },
     {
       "movieTitle": "SUKIYAKI 上を向いて歩こう",
       "screen": "通常上映",
-      "startMinutes": 1035,
+      "startMinutes": 1040,
       "durationMinutes": 155
     },
     {
@@ -2668,19 +2276,19 @@
     {
       "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
       "screen": "通常上映",
-      "startMinutes": 640,
+      "startMinutes": 645,
       "durationMinutes": 127
     },
     {
       "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
       "screen": "通常上映",
-      "startMinutes": 825,
+      "startMinutes": 805,
       "durationMinutes": 127
     },
     {
       "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
       "screen": "通常上映",
-      "startMinutes": 1025,
+      "startMinutes": 1040,
       "durationMinutes": 127
     },
     {
@@ -2692,7 +2300,7 @@
     {
       "movieTitle": "ジュマンジ　オープンワールド",
       "screen": "字幕",
-      "startMinutes": 1005,
+      "startMinutes": 1120,
       "durationMinutes": 121
     },
     {
@@ -2704,7 +2312,7 @@
     {
       "movieTitle": "ジュマンジ　オープンワールド",
       "screen": "吹替",
-      "startMinutes": 735,
+      "startMinutes": 965,
       "durationMinutes": 121
     },
     {
@@ -2728,25 +2336,25 @@
     {
       "movieTitle": "ジュマンジ　オープンワールド",
       "screen": "Dolby Atmos字幕",
-      "startMinutes": 675,
+      "startMinutes": 685,
       "durationMinutes": 121
     },
     {
       "movieTitle": "巨頭オ",
       "screen": "通常上映",
-      "startMinutes": 615,
+      "startMinutes": 660,
       "durationMinutes": 88
     },
     {
       "movieTitle": "巨頭オ",
       "screen": "通常上映",
-      "startMinutes": 885,
+      "startMinutes": 860,
       "durationMinutes": 88
     },
     {
       "movieTitle": "巨頭オ",
       "screen": "通常上映",
-      "startMinutes": 1155,
+      "startMinutes": 1270,
       "durationMinutes": 88
     },
     {
@@ -2764,7 +2372,7 @@
     {
       "movieTitle": "アベンジャーズ　ドゥームズデイ",
       "screen": "吹替",
-      "startMinutes": 1025,
+      "startMinutes": 1030,
       "durationMinutes": 150
     },
     {
@@ -2800,7 +2408,7 @@
     {
       "movieTitle": "アベンジャーズ　ドゥームズデイ",
       "screen": "Dolby Atmos字幕",
-      "startMinutes": 835,
+      "startMinutes": 840,
       "durationMinutes": 150
     },
     {
@@ -2890,7 +2498,7 @@
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "通常上映",
-      "startMinutes": 490,
+      "startMinutes": 470,
       "durationMinutes": 119
     },
     {
@@ -2914,7 +2522,7 @@
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "通常上映",
-      "startMinutes": 1260,
+      "startMinutes": 1250,
       "durationMinutes": 119
     },
     {
@@ -2936,27 +2544,21 @@
       "durationMinutes": 135
     },
     {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "通常上映",
+      "startMinutes": 500,
+      "durationMinutes": 114
+    },
+    {
       "movieTitle": "ビリーと魔法のはじまり",
       "screen": "吹替",
       "startMinutes": 575,
       "durationMinutes": 101
     },
     {
-      "movieTitle": "お姉ちゃんの翠くん",
-      "screen": "通常上映",
-      "startMinutes": 470,
-      "durationMinutes": 114
-    },
-    {
-      "movieTitle": "NORMAL ノーマル",
-      "screen": "字幕",
-      "startMinutes": 1010,
-      "durationMinutes": 91
-    },
-    {
       "movieTitle": "映画ちいかわ　人魚の島のひみつ",
       "screen": "通常上映",
-      "startMinutes": 485,
+      "startMinutes": 480,
       "durationMinutes": 99
     },
     {
@@ -2964,6 +2566,12 @@
       "screen": "字幕",
       "startMinutes": 510,
       "durationMinutes": 160
+    },
+    {
+      "movieTitle": "NORMAL ノーマル",
+      "screen": "字幕",
+      "startMinutes": 1010,
+      "durationMinutes": 91
     },
     {
       "movieTitle": "魔法使いの夜",
@@ -2996,15 +2604,9 @@
       "durationMinutes": 69
     },
     {
-      "movieTitle": "ラブ・アクチュアリー",
-      "screen": "字幕",
-      "startMinutes": 1250,
-      "durationMinutes": 135
-    },
-    {
       "movieTitle": "オペラ座の怪人",
       "screen": "字幕",
-      "startMinutes": 615,
+      "startMinutes": 620,
       "durationMinutes": 141
     },
     {

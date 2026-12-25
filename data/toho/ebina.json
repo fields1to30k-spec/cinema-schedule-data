@@ -1,334 +1,8 @@
 {
   "theater": "TOHOシネマズ 海老名",
   "area": "神奈川",
-  "updated_at": "2026-12-25 07:54",
+  "updated_at": "2026-12-26 07:50",
   "dates": {
-    "2026-12-25": [
-      {
-        "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-        "screen": "スクリーン７",
-        "startMinutes": 505,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-        "screen": "スクリーン９",
-        "startMinutes": 670,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-        "screen": "スクリーン９",
-        "startMinutes": 865,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-        "screen": "スクリーン９",
-        "startMinutes": 1065,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-        "screen": "スクリーン３",
-        "startMinutes": 1210,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "ＢＹＥ　ＢＹＥ　ＬＯＶＥ　探偵はＢＡＲにいる",
-        "screen": "スクリーン５",
-        "startMinutes": 630,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "ＢＹＥ　ＢＹＥ　ＬＯＶＥ　探偵はＢＡＲにいる",
-        "screen": "スクリーン５",
-        "startMinutes": 795,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "ＢＹＥ　ＢＹＥ　ＬＯＶＥ　探偵はＢＡＲにいる",
-        "screen": "スクリーン５",
-        "startMinutes": 960,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "ＢＹＥ　ＢＹＥ　ＬＯＶＥ　探偵はＢＡＲにいる",
-        "screen": "スクリーン５",
-        "startMinutes": 1125,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "ＢＹＥ　ＢＹＥ　ＬＯＶＥ　探偵はＢＡＲにいる",
-        "screen": "スクリーン５",
-        "startMinutes": 1290,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（字幕版）",
-        "screen": "スクリーン１０",
-        "startMinutes": 625,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（字幕版）",
-        "screen": "スクリーン１０",
-        "startMinutes": 1285,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（吹替版）",
-        "screen": "スクリーン１０",
-        "startMinutes": 790,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（吹替版）",
-        "screen": "スクリーン１０",
-        "startMinutes": 955,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（吹替版）",
-        "screen": "スクリーン１０",
-        "startMinutes": 1120,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "ジュマンジ／オープンワールド（ＭＸ４Ｄ・３Ｄ・吹替版）",
-        "screen": "スクリーン４",
-        "startMinutes": 685,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "文豪ストレイドッグス　ＤＥＡＤ　ＡＰＰＬＥ",
-        "screen": "スクリーン８",
-        "startMinutes": 655,
-        "durationMinutes": 105
-      },
-      {
-        "movieTitle": "文豪ストレイドッグス　ＤＥＡＤ　ＡＰＰＬＥ",
-        "screen": "スクリーン６",
-        "startMinutes": 1125,
-        "durationMinutes": 105
-      },
-      {
-        "movieTitle": "キャット・イン・ザ・ハット（吹替版）",
-        "screen": "スクリーン８",
-        "startMinutes": 500,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "キャット・イン・ザ・ハット（吹替版）",
-        "screen": "スクリーン８",
-        "startMinutes": 785,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "オペラ座の怪人（４Ｋ・字幕版）",
-        "screen": "スクリーン９",
-        "startMinutes": 490,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・字幕版）",
-        "screen": "スクリーン２",
-        "startMinutes": 500,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・字幕版）",
-        "screen": "スクリーン２",
-        "startMinutes": 890,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・字幕版）",
-        "screen": "スクリーン１",
-        "startMinutes": 1260,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・吹替版）",
-        "screen": "スクリーン２",
-        "startMinutes": 695,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・吹替版）",
-        "screen": "スクリーン１",
-        "startMinutes": 1060,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・ＭＸ４Ｄ・字幕版）",
-        "screen": "スクリーン４",
-        "startMinutes": 1055,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・ＭＸ４Ｄ・吹替版）",
-        "screen": "スクリーン４",
-        "startMinutes": 860,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・ＭＸ４Ｄ・吹替版）",
-        "screen": "スクリーン４",
-        "startMinutes": 1250,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "スクリーン６",
-        "startMinutes": 825,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "スクリーン８",
-        "startMinutes": 1300,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（字幕版）",
-        "screen": "スクリーン７",
-        "startMinutes": 700,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（字幕版）",
-        "screen": "スクリーン７",
-        "startMinutes": 895,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（吹替版）",
-        "screen": "スクリーン６",
-        "startMinutes": 1255,
-        "durationMinutes": 170
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン１",
-        "startMinutes": 495,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン３",
-        "startMinutes": 705,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン３",
-        "startMinutes": 870,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン３",
-        "startMinutes": 1045,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "スクリーン９",
-        "startMinutes": 1260,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン　インフィニティ　ＶＳ　ライヤ",
-        "screen": "スクリーン１０",
-        "startMinutes": 515,
-        "durationMinutes": 85
-      },
-      {
-        "movieTitle": "羊の皮を着たケモノ",
-        "screen": "スクリーン６",
-        "startMinutes": 980,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン３",
-        "startMinutes": 515,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン１",
-        "startMinutes": 665,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン１",
-        "startMinutes": 860,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン８",
-        "startMinutes": 940,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン２",
-        "startMinutes": 1085,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ＶＩＶＡＮＴ",
-        "screen": "スクリーン２",
-        "startMinutes": 1275,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり（吹替版）",
-        "screen": "スクリーン６",
-        "startMinutes": 500,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "スクリーン８",
-        "startMinutes": 1130,
-        "durationMinutes": 145
-      },
-      {
-        "movieTitle": "ゴジラ－０．０",
-        "screen": "スクリーン６",
-        "startMinutes": 650,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "ゴジラ－０．０",
-        "screen": "スクリーン７",
-        "startMinutes": 1090,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "ゴジラ－０．０（ＭＸ４Ｄ）",
-        "screen": "スクリーン４",
-        "startMinutes": 500,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-        "screen": "スクリーン７",
-        "startMinutes": 1265,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "スクリーン５",
-        "startMinutes": 490,
-        "durationMinutes": 115
-      }
-    ],
     "2026-12-26": [
       {
         "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
@@ -656,6 +330,18 @@
       }
     ],
     "2026-12-27": [
+      {
+        "movieTitle": "からぴちパラダイス　ＡＲＥＮＡ　ＴＯＵＲ　２０２６　～シンフォニーエクスプレス～　北九州メッセ公演",
+        "screen": "スクリーン９",
+        "startMinutes": 840,
+        "durationMinutes": 240
+      },
+      {
+        "movieTitle": "ライブビューイング　ミュージカル『刀剣乱舞』～真剣乱舞祭２０２６～（発声ＯＫ）",
+        "screen": "スクリーン６",
+        "startMinutes": 1080,
+        "durationMinutes": 200
+      },
       {
         "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
         "screen": "スクリーン６",
@@ -1285,6 +971,12 @@
     ],
     "2026-12-29": [
       {
+        "movieTitle": "浜田省吾「Ａ　ＰＬＡＣＥ　ＩＮ　ＴＨＥ　ＳＵＮ　ａｔ　渚園　Ｓｕｍｍｅｒ　ｏｆ　１９８８」",
+        "screen": "スクリーン２",
+        "startMinutes": 900,
+        "durationMinutes": 110
+      },
+      {
         "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
         "screen": "スクリーン７",
         "startMinutes": 505,
@@ -1598,6 +1290,12 @@
       }
     ],
     "2026-12-30": [
+      {
+        "movieTitle": "ＢＴＳ　ＷＯＲＬＤ　ＴＯＵＲ　ＡＲＩＲＡＮＧ　ＩＮ　ＪＡＫＡＲＴＡ　ライブビューイング",
+        "screen": "スクリーン２",
+        "startMinutes": 840,
+        "durationMinutes": 195
+      },
       {
         "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
         "screen": "スクリーン７",
@@ -1919,6 +1617,18 @@
     ],
     "2026-12-31": [
       {
+        "movieTitle": "十周年記念特別公演　舞台『刀剣乱舞』陽伝　月と太陽と星々よ＜前編＞　ライブビューイング",
+        "screen": "スクリーン３",
+        "startMinutes": 750,
+        "durationMinutes": 180
+      },
+      {
+        "movieTitle": "十周年記念特別公演　舞台『刀剣乱舞』陽伝　月と太陽と星々よ＜後編＞　ライブビューイング",
+        "screen": "スクリーン３",
+        "startMinutes": 1080,
+        "durationMinutes": 190
+      },
+      {
         "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
         "screen": "スクリーン７",
         "startMinutes": 500,
@@ -2230,127 +1940,121 @@
     {
       "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
       "screen": "スクリーン７",
-      "startMinutes": 505,
+      "startMinutes": 510,
       "durationMinutes": 170
     },
     {
       "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
       "screen": "スクリーン９",
-      "startMinutes": 670,
+      "startMinutes": 690,
       "durationMinutes": 170
     },
     {
       "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
       "screen": "スクリーン９",
-      "startMinutes": 865,
-      "durationMinutes": 170
-    },
-    {
-      "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
-      "screen": "スクリーン９",
-      "startMinutes": 1065,
+      "startMinutes": 885,
       "durationMinutes": 170
     },
     {
       "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
       "screen": "スクリーン３",
-      "startMinutes": 1210,
+      "startMinutes": 1050,
+      "durationMinutes": 170
+    },
+    {
+      "movieTitle": "ＳＵＫＩＹＡＫＩ　上を向いて歩こう",
+      "screen": "スクリーン３",
+      "startMinutes": 1250,
       "durationMinutes": 170
     },
     {
       "movieTitle": "ＢＹＥ　ＢＹＥ　ＬＯＶＥ　探偵はＢＡＲにいる",
       "screen": "スクリーン５",
-      "startMinutes": 630,
+      "startMinutes": 600,
       "durationMinutes": 140
     },
     {
       "movieTitle": "ＢＹＥ　ＢＹＥ　ＬＯＶＥ　探偵はＢＡＲにいる",
       "screen": "スクリーン５",
-      "startMinutes": 795,
+      "startMinutes": 765,
       "durationMinutes": 140
     },
     {
       "movieTitle": "ＢＹＥ　ＢＹＥ　ＬＯＶＥ　探偵はＢＡＲにいる",
       "screen": "スクリーン５",
-      "startMinutes": 960,
+      "startMinutes": 930,
+      "durationMinutes": 140
+    },
+    {
+      "movieTitle": "ＢＹＥ　ＢＹＥ　ＬＯＶＥ　探偵はＢＡＲにいる",
+      "screen": "スクリーン９",
+      "startMinutes": 1085,
       "durationMinutes": 140
     },
     {
       "movieTitle": "ＢＹＥ　ＢＹＥ　ＬＯＶＥ　探偵はＢＡＲにいる",
       "screen": "スクリーン５",
-      "startMinutes": 1125,
-      "durationMinutes": 140
-    },
-    {
-      "movieTitle": "ＢＹＥ　ＢＹＥ　ＬＯＶＥ　探偵はＢＡＲにいる",
-      "screen": "スクリーン５",
-      "startMinutes": 1290,
+      "startMinutes": 1260,
       "durationMinutes": 140
     },
     {
       "movieTitle": "ジュマンジ／オープンワールド（字幕版）",
       "screen": "スクリーン１０",
-      "startMinutes": 625,
+      "startMinutes": 640,
       "durationMinutes": 140
     },
     {
       "movieTitle": "ジュマンジ／オープンワールド（字幕版）",
       "screen": "スクリーン１０",
-      "startMinutes": 1285,
+      "startMinutes": 1300,
       "durationMinutes": 140
     },
     {
       "movieTitle": "ジュマンジ／オープンワールド（吹替版）",
       "screen": "スクリーン１０",
-      "startMinutes": 790,
+      "startMinutes": 805,
       "durationMinutes": 140
     },
     {
       "movieTitle": "ジュマンジ／オープンワールド（吹替版）",
       "screen": "スクリーン１０",
-      "startMinutes": 955,
+      "startMinutes": 970,
       "durationMinutes": 140
     },
     {
       "movieTitle": "ジュマンジ／オープンワールド（吹替版）",
       "screen": "スクリーン１０",
-      "startMinutes": 1120,
+      "startMinutes": 1135,
       "durationMinutes": 140
     },
     {
       "movieTitle": "ジュマンジ／オープンワールド（ＭＸ４Ｄ・３Ｄ・吹替版）",
       "screen": "スクリーン４",
-      "startMinutes": 685,
+      "startMinutes": 690,
       "durationMinutes": 140
     },
     {
       "movieTitle": "文豪ストレイドッグス　ＤＥＡＤ　ＡＰＰＬＥ",
       "screen": "スクリーン８",
-      "startMinutes": 655,
+      "startMinutes": 640,
       "durationMinutes": 105
     },
     {
       "movieTitle": "文豪ストレイドッグス　ＤＥＡＤ　ＡＰＰＬＥ",
       "screen": "スクリーン６",
-      "startMinutes": 1125,
+      "startMinutes": 1140,
       "durationMinutes": 105
     },
     {
       "movieTitle": "キャット・イン・ザ・ハット（吹替版）",
       "screen": "スクリーン８",
-      "startMinutes": 500,
-      "durationMinutes": 130
-    },
-    {
-      "movieTitle": "キャット・イン・ザ・ハット（吹替版）",
-      "screen": "スクリーン８",
-      "startMinutes": 785,
+      "startMinutes": 770,
       "durationMinutes": 130
     },
     {
       "movieTitle": "オペラ座の怪人（４Ｋ・字幕版）",
       "screen": "スクリーン９",
-      "startMinutes": 490,
+      "startMinutes": 510,
       "durationMinutes": 155
     },
     {
@@ -2368,7 +2072,7 @@
     {
       "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・字幕版）",
       "screen": "スクリーン１",
-      "startMinutes": 1260,
+      "startMinutes": 1245,
       "durationMinutes": 170
     },
     {
@@ -2379,56 +2083,56 @@
     },
     {
       "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・吹替版）",
-      "screen": "スクリーン１",
-      "startMinutes": 1060,
+      "screen": "スクリーン２",
+      "startMinutes": 1085,
       "durationMinutes": 170
     },
     {
       "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・ＭＸ４Ｄ・字幕版）",
       "screen": "スクリーン４",
-      "startMinutes": 1055,
+      "startMinutes": 1060,
       "durationMinutes": 170
     },
     {
       "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・ＭＸ４Ｄ・吹替版）",
       "screen": "スクリーン４",
-      "startMinutes": 860,
+      "startMinutes": 865,
       "durationMinutes": 170
     },
     {
       "movieTitle": "アベンジャーズ／ドゥームズデイ（インフィニティビジョン・ＭＸ４Ｄ・吹替版）",
       "screen": "スクリーン４",
-      "startMinutes": 1250,
+      "startMinutes": 1255,
       "durationMinutes": 170
     },
     {
       "movieTitle": "人生を変えたコント",
       "screen": "スクリーン６",
-      "startMinutes": 825,
+      "startMinutes": 830,
       "durationMinutes": 130
     },
     {
       "movieTitle": "人生を変えたコント",
-      "screen": "スクリーン８",
-      "startMinutes": 1300,
+      "screen": "スクリーン７",
+      "startMinutes": 1265,
       "durationMinutes": 130
     },
     {
       "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（字幕版）",
       "screen": "スクリーン７",
-      "startMinutes": 700,
+      "startMinutes": 705,
       "durationMinutes": 170
     },
     {
       "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（字幕版）",
       "screen": "スクリーン７",
-      "startMinutes": 895,
+      "startMinutes": 900,
       "durationMinutes": 170
     },
     {
       "movieTitle": "デューン　砂の惑星　ＰＡＲＴ３（吹替版）",
-      "screen": "スクリーン６",
-      "startMinutes": 1255,
+      "screen": "スクリーン８",
+      "startMinutes": 1240,
       "durationMinutes": 170
     },
     {
@@ -2440,115 +2144,121 @@
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "スクリーン３",
-      "startMinutes": 705,
+      "startMinutes": 715,
       "durationMinutes": 140
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "スクリーン３",
-      "startMinutes": 870,
-      "durationMinutes": 140
-    },
-    {
-      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-      "screen": "スクリーン３",
-      "startMinutes": 1045,
+      "startMinutes": 885,
       "durationMinutes": 140
     },
     {
       "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
       "screen": "スクリーン９",
-      "startMinutes": 1260,
+      "startMinutes": 1250,
+      "durationMinutes": 140
+    },
+    {
+      "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝（日本語字幕付き）",
+      "screen": "スクリーン５",
+      "startMinutes": 1095,
       "durationMinutes": 140
     },
     {
       "movieTitle": "超宇宙刑事ギャバン　インフィニティ　ＶＳ　ライヤ",
-      "screen": "スクリーン１０",
-      "startMinutes": 515,
+      "screen": "スクリーン５",
+      "startMinutes": 490,
       "durationMinutes": 85
     },
     {
       "movieTitle": "羊の皮を着たケモノ",
-      "screen": "スクリーン６",
-      "startMinutes": 980,
+      "screen": "スクリーン８",
+      "startMinutes": 495,
       "durationMinutes": 120
     },
     {
       "movieTitle": "ＶＩＶＡＮＴ",
       "screen": "スクリーン３",
-      "startMinutes": 515,
+      "startMinutes": 520,
       "durationMinutes": 165
     },
     {
       "movieTitle": "ＶＩＶＡＮＴ",
       "screen": "スクリーン１",
-      "startMinutes": 665,
+      "startMinutes": 660,
       "durationMinutes": 165
     },
     {
       "movieTitle": "ＶＩＶＡＮＴ",
       "screen": "スクリーン１",
-      "startMinutes": 860,
+      "startMinutes": 855,
       "durationMinutes": 165
     },
     {
       "movieTitle": "ＶＩＶＡＮＴ",
-      "screen": "スクリーン８",
-      "startMinutes": 940,
-      "durationMinutes": 165
-    },
-    {
-      "movieTitle": "ＶＩＶＡＮＴ",
-      "screen": "スクリーン２",
-      "startMinutes": 1085,
+      "screen": "スクリーン１",
+      "startMinutes": 1050,
       "durationMinutes": 165
     },
     {
       "movieTitle": "ＶＩＶＡＮＴ",
       "screen": "スクリーン２",
-      "startMinutes": 1275,
+      "startMinutes": 1280,
       "durationMinutes": 165
     },
     {
       "movieTitle": "ビリーと魔法のはじまり（吹替版）",
       "screen": "スクリーン６",
-      "startMinutes": 500,
+      "startMinutes": 505,
+      "durationMinutes": 125
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり（吹替版）",
+      "screen": "スクリーン６",
+      "startMinutes": 990,
       "durationMinutes": 125
     },
     {
       "movieTitle": "魔法使いの夜",
-      "screen": "スクリーン８",
-      "startMinutes": 1130,
+      "screen": "スクリーン７",
+      "startMinutes": 1095,
       "durationMinutes": 145
+    },
+    {
+      "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）　第１作",
+      "screen": "スクリーン６",
+      "startMinutes": 1270,
+      "durationMinutes": 115
     },
     {
       "movieTitle": "ゴジラ－０．０",
       "screen": "スクリーン６",
-      "startMinutes": 650,
+      "startMinutes": 655,
       "durationMinutes": 150
     },
     {
       "movieTitle": "ゴジラ－０．０",
-      "screen": "スクリーン７",
-      "startMinutes": 1090,
+      "screen": "スクリーン８",
+      "startMinutes": 925,
       "durationMinutes": 150
     },
     {
       "movieTitle": "ゴジラ－０．０（ＭＸ４Ｄ）",
       "screen": "スクリーン４",
-      "startMinutes": 500,
+      "startMinutes": 505,
       "durationMinutes": 150
     },
     {
-      "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-      "screen": "スクリーン７",
-      "startMinutes": 1265,
-      "durationMinutes": 130
+      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
+      "screen": "スクリーン１０",
+      "startMinutes": 500,
+      "durationMinutes": 115
     },
     {
       "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-      "screen": "スクリーン５",
-      "startMinutes": 490,
+      "screen": "スクリーン８",
+      "startMinutes": 1100,
       "durationMinutes": 115
     }
   ]

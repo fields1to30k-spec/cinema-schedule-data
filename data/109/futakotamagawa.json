@@ -1,346 +1,8 @@
 {
   "theater": "109シネマズ二子玉川",
   "area": "東京",
-  "updated_at": "2026-12-25 08:04",
+  "updated_at": "2026-12-26 08:01",
   "dates": {
-    "2026-12-25": [
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 505,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 695,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 885,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 1075,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 1265,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 505,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 665,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 825,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 990,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 1275,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "字幕",
-        "startMinutes": 650,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "字幕",
-        "startMinutes": 1300,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 495,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 805,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 1145,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のアルカディア」劇場版",
-        "screen": "通常上映",
-        "startMinutes": 640,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
-        "screen": "字幕",
-        "startMinutes": 655,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
-        "screen": "字幕",
-        "startMinutes": 1150,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 500,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 690,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 880,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 1070,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 1260,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 785,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 1120,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 515,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 705,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 895,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 960,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1085,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1105,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1245,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1275,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "IMAX",
-        "startMinutes": 735,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 645,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 1305,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 795,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 550,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 920,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 1275,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 500,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 655,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 810,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 965,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1305,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 925,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 1290,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "IMAX",
-        "startMinutes": 1105,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 495,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 780,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 1100,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 495,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "君の話",
-        "screen": "通常上映",
-        "startMinutes": 505,
-        "durationMinutes": 120
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 970,
-        "durationMinutes": 99
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "風林火山",
-        "screen": "字幕",
-        "startMinutes": 980,
-        "durationMinutes": 125
-      }
-    ],
     "2026-12-26": [
       {
         "movieTitle": "SUKIYAKI 上を向いて歩こう",
@@ -433,21 +95,21 @@
         "durationMinutes": 121
       },
       {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 655,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 1150,
+        "durationMinutes": 91
+      },
+      {
         "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
         "screen": "通常上映",
         "startMinutes": 640,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
-        "screen": "字幕",
-        "startMinutes": 655,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
-        "screen": "字幕",
-        "startMinutes": 1150,
         "durationMinutes": 113
       },
       {
@@ -631,6 +293,12 @@
         "durationMinutes": 135
       },
       {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 495,
+        "durationMinutes": 114
+      },
+      {
         "movieTitle": "ビリーと魔法のはじまり",
         "screen": "吹替",
         "startMinutes": 495,
@@ -647,12 +315,6 @@
         "screen": "吹替",
         "startMinutes": 1100,
         "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 495,
-        "durationMinutes": 114
       },
       {
         "movieTitle": "君の話",
@@ -777,16 +439,16 @@
         "durationMinutes": 96
       },
       {
-        "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
+        "movieTitle": "Y2K",
         "screen": "字幕",
         "startMinutes": 555,
-        "durationMinutes": 113
+        "durationMinutes": 91
       },
       {
-        "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
+        "movieTitle": "Y2K",
         "screen": "字幕",
         "startMinutes": 1150,
-        "durationMinutes": 113
+        "durationMinutes": 91
       },
       {
         "movieTitle": "アベンジャーズ　ドゥームズデイ",
@@ -957,6 +619,12 @@
         "durationMinutes": 135
       },
       {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 495,
+        "durationMinutes": 114
+      },
+      {
         "movieTitle": "ビリーと魔法のはじまり",
         "screen": "吹替",
         "startMinutes": 495,
@@ -973,12 +641,6 @@
         "screen": "吹替",
         "startMinutes": 1305,
         "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 495,
-        "durationMinutes": 114
       },
       {
         "movieTitle": "君の話",
@@ -1097,21 +759,21 @@
         "durationMinutes": 121
       },
       {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 645,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 1150,
+        "durationMinutes": 91
+      },
+      {
         "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のアルカディア」劇場版",
         "screen": "通常上映",
         "startMinutes": 640,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
-        "screen": "字幕",
-        "startMinutes": 645,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
-        "screen": "字幕",
-        "startMinutes": 1150,
         "durationMinutes": 113
       },
       {
@@ -1265,6 +927,12 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+        "screen": "通常上映",
+        "startMinutes": 1090,
+        "durationMinutes": 100
+      },
+      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 915,
@@ -1277,10 +945,10 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+        "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
-        "startMinutes": 1090,
-        "durationMinutes": 100
+        "startMinutes": 495,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "ビリーと魔法のはじまり",
@@ -1293,12 +961,6 @@
         "screen": "吹替",
         "startMinutes": 770,
         "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 495,
-        "durationMinutes": 114
       },
       {
         "movieTitle": "君の話",
@@ -1423,21 +1085,21 @@
         "durationMinutes": 121
       },
       {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 675,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 1150,
+        "durationMinutes": 91
+      },
+      {
         "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
         "screen": "通常上映",
         "startMinutes": 640,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
-        "screen": "字幕",
-        "startMinutes": 675,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
-        "screen": "字幕",
-        "startMinutes": 1150,
         "durationMinutes": 113
       },
       {
@@ -1591,6 +1253,12 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+        "screen": "通常上映",
+        "startMinutes": 1125,
+        "durationMinutes": 100
+      },
+      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 950,
@@ -1609,10 +1277,10 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+        "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
-        "startMinutes": 1125,
-        "durationMinutes": 100
+        "startMinutes": 495,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "ビリーと魔法のはじまり",
@@ -1625,12 +1293,6 @@
         "screen": "吹替",
         "startMinutes": 800,
         "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 495,
-        "durationMinutes": 114
       },
       {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
@@ -1755,16 +1417,16 @@
         "durationMinutes": 96
       },
       {
-        "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
+        "movieTitle": "Y2K",
         "screen": "字幕",
         "startMinutes": 495,
-        "durationMinutes": 113
+        "durationMinutes": 91
       },
       {
-        "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
+        "movieTitle": "Y2K",
         "screen": "字幕",
         "startMinutes": 1150,
-        "durationMinutes": 113
+        "durationMinutes": 91
       },
       {
         "movieTitle": "アベンジャーズ　ドゥームズデイ",
@@ -1917,6 +1579,12 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+        "screen": "通常上映",
+        "startMinutes": 1315,
+        "durationMinutes": 100
+      },
+      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 925,
@@ -1929,10 +1597,10 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+        "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
-        "startMinutes": 1315,
-        "durationMinutes": 100
+        "startMinutes": 495,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "ビリーと魔法のはじまり",
@@ -1945,12 +1613,6 @@
         "screen": "吹替",
         "startMinutes": 780,
         "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 495,
-        "durationMinutes": 114
       },
       {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
@@ -2081,21 +1743,21 @@
         "durationMinutes": 121
       },
       {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 645,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 1150,
+        "durationMinutes": 91
+      },
+      {
         "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のアルカディア」劇場版",
         "screen": "通常上映",
         "startMinutes": 640,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
-        "screen": "字幕",
-        "startMinutes": 645,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
-        "screen": "字幕",
-        "startMinutes": 1150,
         "durationMinutes": 113
       },
       {
@@ -2243,6 +1905,12 @@
         "durationMinutes": 119
       },
       {
+        "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+        "screen": "通常上映",
+        "startMinutes": 1090,
+        "durationMinutes": 100
+      },
+      {
         "movieTitle": "ゴジラ－0.0",
         "screen": "通常上映",
         "startMinutes": 915,
@@ -2261,10 +1929,10 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+        "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
-        "startMinutes": 1090,
-        "durationMinutes": 100
+        "startMinutes": 495,
+        "durationMinutes": 114
       },
       {
         "movieTitle": "ビリーと魔法のはじまり",
@@ -2277,12 +1945,6 @@
         "screen": "吹替",
         "startMinutes": 770,
         "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 495,
-        "durationMinutes": 114
       },
       {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
@@ -2321,10 +1983,10 @@
         "durationMinutes": 118
       },
       {
-        "movieTitle": "楽園追放　心のレゾナンス",
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
         "screen": "通常上映",
         "startMinutes": 1320,
-        "durationMinutes": 128
+        "durationMinutes": 118
       }
     ]
   },
@@ -2420,21 +2082,21 @@
       "durationMinutes": 121
     },
     {
-      "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のアルカディア」劇場版",
-      "screen": "通常上映",
-      "startMinutes": 640,
-      "durationMinutes": 113
-    },
-    {
-      "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
+      "movieTitle": "Y2K",
       "screen": "字幕",
       "startMinutes": 655,
-      "durationMinutes": 113
+      "durationMinutes": 91
+    },
+    {
+      "movieTitle": "Y2K",
+      "screen": "字幕",
+      "startMinutes": 1150,
+      "durationMinutes": 91
     },
     {
       "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
-      "screen": "字幕",
-      "startMinutes": 1150,
+      "screen": "通常上映",
+      "startMinutes": 640,
       "durationMinutes": 113
     },
     {
@@ -2618,6 +2280,12 @@
       "durationMinutes": 135
     },
     {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "通常上映",
+      "startMinutes": 495,
+      "durationMinutes": 114
+    },
+    {
       "movieTitle": "ビリーと魔法のはじまり",
       "screen": "吹替",
       "startMinutes": 495,
@@ -2634,12 +2302,6 @@
       "screen": "吹替",
       "startMinutes": 1100,
       "durationMinutes": 101
-    },
-    {
-      "movieTitle": "お姉ちゃんの翠くん",
-      "screen": "通常上映",
-      "startMinutes": 495,
-      "durationMinutes": 114
     },
     {
       "movieTitle": "君の話",

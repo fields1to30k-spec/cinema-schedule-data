@@ -1,106 +1,8 @@
 {
   "theater": "丸の内ピカデリー",
   "area": "東京",
-  "updated_at": "2026-12-25 08:01",
+  "updated_at": "2026-12-26 07:58",
   "dates": {
-    "2026-12-25": [
-      {
-        "movieTitle": "応援 劇場版 ｱｲﾄﾞﾙﾏｽﾀｰ SideM FBFES （ライブ音響）",
-        "screen": "シアター２",
-        "startMinutes": 535,
-        "durationMinutes": 70
-      },
-      {
-        "movieTitle": "【InfinityVision字幕】ｱﾍﾞﾝｼﾞｬｰｽﾞ／ﾄﾞｩｰﾑｽﾞﾃﾞｲ（ﾗｲﾌﾞ音響）",
-        "screen": "シアター２",
-        "startMinutes": 1230,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "【字幕】ｽﾀｰ･ｳｫｰｽﾞ ﾏﾝﾀﾞﾛﾘｱﾝ･ｱﾝﾄﾞ･ｸﾞﾛｰｸﾞｰ（ライブ音響）",
-        "screen": "シアター２",
-        "startMinutes": 1070,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "機動戦士ガンダムSEED DESTINY SEII それぞれの剣 HDﾘﾏｽﾀｰ",
-        "screen": "シアター１",
-        "startMinutes": 1250,
-        "durationMinutes": 100
-      },
-      {
-        "movieTitle": "機動戦士ガンダムSEED DESTINY SE 砕かれた世界 HDﾘﾏｽﾀｰ",
-        "screen": "シアター１",
-        "startMinutes": 1095,
-        "durationMinutes": 100
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のｱﾙｶﾃﾞｨｱ」（ライブ音響）",
-        "screen": "シアター２",
-        "startMinutes": 770,
-        "durationMinutes": 115
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のｱﾙｶﾃﾞｨｱ」",
-        "screen": "シアター１",
-        "startMinutes": 595,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "COWBOY BEBOP天国の扉＜4K REMASTER＞（ライブ音響）",
-        "screen": "シアター２",
-        "startMinutes": 630,
-        "durationMinutes": 115
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 595,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 790,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 985,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
-        "screen": "DolbyCinema",
-        "startMinutes": 1185,
-        "durationMinutes": 165
-      },
-      {
-        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
-        "screen": "シアター１",
-        "startMinutes": 930,
-        "durationMinutes": 140
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "シアター１",
-        "startMinutes": 490,
-        "durationMinutes": 80
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "シアター１",
-        "startMinutes": 750,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "【字幕】Michael／マイケル（ライブ音響）",
-        "screen": "シアター２",
-        "startMinutes": 910,
-        "durationMinutes": 135
-      }
-    ],
     "2026-12-26": [
       {
         "movieTitle": "応援 劇場版 ｱｲﾄﾞﾙﾏｽﾀｰ SideM FBFES （ライブ音響）",
@@ -465,6 +367,12 @@
     ],
     "2026-12-30": [
       {
+        "movieTitle": "『BTS WORLD TOUR ‘ARIRANG’ IN JAKARTA』ライブビューイング",
+        "screen": "シアター１",
+        "startMinutes": 840,
+        "durationMinutes": 195
+      },
+      {
         "movieTitle": "中島みゆき　劇場版　夜会の軌跡 1989～2002",
         "screen": "シアター１",
         "startMinutes": 670,
@@ -634,20 +542,106 @@
         "startMinutes": 1105,
         "durationMinutes": 145
       }
+    ],
+    "2027-01-01": [
+      {
+        "movieTitle": "【字幕】ｽﾀｰ･ｳｫｰｽﾞ ﾏﾝﾀﾞﾛﾘｱﾝ･ｱﾝﾄﾞ･ｸﾞﾛｰｸﾞｰ（ライブ音響）",
+        "screen": "シアター２",
+        "startMinutes": 785,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "機動戦士ガンダムSEED DESTINY SEII それぞれの剣 HDﾘﾏｽﾀｰ",
+        "screen": "シアター１",
+        "startMinutes": 1165,
+        "durationMinutes": 100
+      },
+      {
+        "movieTitle": "機動戦士ガンダムSEED DESTINY SE 砕かれた世界 HDﾘﾏｽﾀｰ",
+        "screen": "シアター１",
+        "startMinutes": 1040,
+        "durationMinutes": 100
+      },
+      {
+        "movieTitle": "劇場版シティーハンター　天使の涙（ｴﾝｼﾞｪﾙﾀﾞｽﾄ）（ライブ音響）",
+        "screen": "シアター２",
+        "startMinutes": 660,
+        "durationMinutes": 100
+      },
+      {
+        "movieTitle": "劇場版シティーハンター　新宿ﾌﾟﾗｲﾍﾞｰﾄ・ｱｲｽﾞ（ライブ音響）",
+        "screen": "シアター２",
+        "startMinutes": 540,
+        "durationMinutes": 95
+      },
+      {
+        "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のｱﾙｶﾃﾞｨｱ」",
+        "screen": "シアター１",
+        "startMinutes": 575,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "DolbyCinema",
+        "startMinutes": 630,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "DolbyCinema",
+        "startMinutes": 825,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
+        "screen": "DolbyCinema",
+        "startMinutes": 1020,
+        "durationMinutes": 165
+      },
+      {
+        "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
+        "screen": "シアター１",
+        "startMinutes": 875,
+        "durationMinutes": 140
+      },
+      {
+        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
+        "screen": "シアター１",
+        "startMinutes": 470,
+        "durationMinutes": 80
+      },
+      {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "シアター１",
+        "startMinutes": 725,
+        "durationMinutes": 125
+      },
+      {
+        "movieTitle": "【字幕】Michael／マイケル（ライブ音響）",
+        "screen": "シアター２",
+        "startMinutes": 945,
+        "durationMinutes": 135
+      },
+      {
+        "movieTitle": "【V8J登壇応援 字幕】Michael／マイケル（ライブ音響）",
+        "screen": "シアター２",
+        "startMinutes": 1105,
+        "durationMinutes": 145
+      }
     ]
   },
   "showtimes": [
     {
       "movieTitle": "応援 劇場版 ｱｲﾄﾞﾙﾏｽﾀｰ SideM FBFES （ライブ音響）",
       "screen": "シアター２",
-      "startMinutes": 535,
+      "startMinutes": 540,
       "durationMinutes": 70
     },
     {
       "movieTitle": "【InfinityVision字幕】ｱﾍﾞﾝｼﾞｬｰｽﾞ／ﾄﾞｩｰﾑｽﾞﾃﾞｲ（ﾗｲﾌﾞ音響）",
       "screen": "シアター２",
-      "startMinutes": 1230,
-      "durationMinutes": 150
+      "startMinutes": 895,
+      "durationMinutes": 151
     },
     {
       "movieTitle": "【字幕】ｽﾀｰ･ｳｫｰｽﾞ ﾏﾝﾀﾞﾛﾘｱﾝ･ｱﾝﾄﾞ･ｸﾞﾛｰｸﾞｰ（ライブ音響）",
@@ -656,34 +650,40 @@
       "durationMinutes": 135
     },
     {
+      "movieTitle": "【V8J登壇応援上映 字幕】SW ﾏﾝﾀﾞﾛﾘｱﾝ･ｱﾝﾄﾞ･ｸﾞﾛｰｸﾞｰ（ﾗｲﾌﾞ音響）",
+      "screen": "シアター２",
+      "startMinutes": 1230,
+      "durationMinutes": 145
+    },
+    {
       "movieTitle": "機動戦士ガンダムSEED DESTINY SEII それぞれの剣 HDﾘﾏｽﾀｰ",
       "screen": "シアター１",
-      "startMinutes": 1250,
+      "startMinutes": 1040,
       "durationMinutes": 100
     },
     {
       "movieTitle": "機動戦士ガンダムSEED DESTINY SE 砕かれた世界 HDﾘﾏｽﾀｰ",
       "screen": "シアター１",
-      "startMinutes": 1095,
+      "startMinutes": 915,
       "durationMinutes": 100
     },
     {
-      "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のｱﾙｶﾃﾞｨｱ」（ライブ音響）",
+      "movieTitle": "応援 ｱｲﾄﾞﾘｯｼｭｾﾌﾞﾝ LIVE 4bit BEYOND THE PERiOD Day2 ﾗｲﾌﾞ音響",
       "screen": "シアター２",
-      "startMinutes": 770,
+      "startMinutes": 635,
+      "durationMinutes": 95
+    },
+    {
+      "movieTitle": "中島みゆき　夜会VOL.20「ﾘﾄﾙ・ﾄｰｷｮｰ」劇場版（ライブ音響）",
+      "screen": "シアター２",
+      "startMinutes": 755,
       "durationMinutes": 115
     },
     {
-      "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のｱﾙｶﾃﾞｨｱ」",
+      "movieTitle": "中島みゆき　夜会VOL.20「ﾘﾄﾙ・ﾄｰｷｮｰ」劇場版",
       "screen": "シアター１",
-      "startMinutes": 595,
+      "startMinutes": 655,
       "durationMinutes": 125
-    },
-    {
-      "movieTitle": "COWBOY BEBOP天国の扉＜4K REMASTER＞（ライブ音響）",
-      "screen": "シアター２",
-      "startMinutes": 630,
-      "durationMinutes": 115
     },
     {
       "movieTitle": "【InfinityVisionDC字幕】アベンジャーズ／ドゥームズデイ",
@@ -712,26 +712,20 @@
     {
       "movieTitle": "さよなら銀河鉄道999 アンドロメダ終着駅　4Kリマスター版",
       "screen": "シアター１",
-      "startMinutes": 930,
+      "startMinutes": 1165,
       "durationMinutes": 140
     },
     {
       "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
       "screen": "シアター１",
-      "startMinutes": 490,
+      "startMinutes": 810,
       "durationMinutes": 80
     },
     {
       "movieTitle": "お姉ちゃんの翠くん",
       "screen": "シアター１",
-      "startMinutes": 750,
+      "startMinutes": 500,
       "durationMinutes": 125
-    },
-    {
-      "movieTitle": "【字幕】Michael／マイケル（ライブ音響）",
-      "screen": "シアター２",
-      "startMinutes": 910,
-      "durationMinutes": 135
     }
   ]
 }

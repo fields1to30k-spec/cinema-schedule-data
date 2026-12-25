@@ -1,280 +1,8 @@
 {
   "theater": "イオンシネマ 多摩センター",
   "area": "東京",
-  "updated_at": "2026-12-25 07:55",
+  "updated_at": "2026-12-26 07:51",
   "dates": {
-    "2026-12-25": [
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 520,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 710,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 900,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 1090,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 1280,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 655,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 815,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 1125,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 1285,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "字幕",
-        "startMinutes": 985,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 530,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 830,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 1300,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "巨頭オ",
-        "screen": "通常上映",
-        "startMinutes": 810,
-        "durationMinutes": 88
-      },
-      {
-        "movieTitle": "巨頭オ",
-        "screen": "通常上映",
-        "startMinutes": 1155,
-        "durationMinutes": 88
-      },
-      {
-        "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のアルカディア」劇場版",
-        "screen": "通常上映",
-        "startMinutes": 685,
-        "durationMinutes": 113
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 510,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 1080,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 700,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 890,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 1270,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 530,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 720,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 910,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1100,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1290,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 500,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 975,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 970,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 1275,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "吹替",
-        "startMinutes": 1105,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 505,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 660,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 820,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 980,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1280,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 930,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 825,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 505,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "通常上映",
-        "startMinutes": 650,
-        "durationMinutes": 124
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 99
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 1290,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "羊の皮を着たケモノ",
-        "screen": "通常上映",
-        "startMinutes": 495,
-        "durationMinutes": 106
-      },
-      {
-        "movieTitle": "楽園追放　心のレゾナンス",
-        "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 128
-      },
-      {
-        "movieTitle": "レ・ミゼラブル（2012）",
-        "screen": "字幕",
-        "startMinutes": 635,
-        "durationMinutes": 158
-      }
-    ],
     "2026-12-26": [
       {
         "movieTitle": "SUKIYAKI 上を向いて歩こう",
@@ -535,16 +263,16 @@
         "durationMinutes": 130
       },
       {
-        "movieTitle": "ラブル＆クルー IN シアター 2026",
-        "screen": "吹替",
-        "startMinutes": 540,
-        "durationMinutes": 55
-      },
-      {
         "movieTitle": "レ・ミゼラブル（2012）",
         "screen": "字幕",
         "startMinutes": 635,
         "durationMinutes": 158
+      },
+      {
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
+        "startMinutes": 540,
+        "durationMinutes": 55
       }
     ],
     "2026-12-27": [
@@ -795,22 +523,22 @@
         "durationMinutes": 130
       },
       {
-        "movieTitle": "ラブル＆クルー IN シアター 2026",
-        "screen": "吹替",
-        "startMinutes": 540,
-        "durationMinutes": 55
-      },
-      {
         "movieTitle": "レ・ミゼラブル（2012）",
         "screen": "字幕",
         "startMinutes": 635,
         "durationMinutes": 158
       },
       {
-        "movieTitle": "レ・ミゼラブル（2012）",
-        "screen": "字幕",
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
+        "startMinutes": 540,
+        "durationMinutes": 55
+      },
+      {
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
         "startMinutes": 840,
-        "durationMinutes": 158
+        "durationMinutes": 55
       }
     ],
     "2026-12-28": [
@@ -1037,16 +765,16 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 825,
-        "durationMinutes": 101
-      },
-      {
         "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
         "startMinutes": 505,
         "durationMinutes": 114
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 825,
+        "durationMinutes": 101
       },
       {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
@@ -1309,16 +1037,16 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 825,
-        "durationMinutes": 101
-      },
-      {
         "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
         "startMinutes": 505,
         "durationMinutes": 114
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 825,
+        "durationMinutes": 101
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -1339,16 +1067,16 @@
         "durationMinutes": 106
       },
       {
-        "movieTitle": "ラブル＆クルー IN シアター 2026",
-        "screen": "吹替",
-        "startMinutes": 715,
-        "durationMinutes": 55
-      },
-      {
         "movieTitle": "レ・ミゼラブル（2012）",
         "screen": "字幕",
         "startMinutes": 635,
         "durationMinutes": 158
+      },
+      {
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
+        "startMinutes": 715,
+        "durationMinutes": 55
       }
     ],
     "2026-12-30": [
@@ -1575,16 +1303,16 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 825,
-        "durationMinutes": 101
-      },
-      {
         "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
         "startMinutes": 505,
         "durationMinutes": 114
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 825,
+        "durationMinutes": 101
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -1605,22 +1333,22 @@
         "durationMinutes": 106
       },
       {
-        "movieTitle": "ラブル＆クルー IN シアター 2026",
-        "screen": "吹替",
-        "startMinutes": 1065,
-        "durationMinutes": 55
-      },
-      {
         "movieTitle": "レ・ミゼラブル（2012）",
         "screen": "字幕",
         "startMinutes": 635,
         "durationMinutes": 158
       },
       {
-        "movieTitle": "レ・ミゼラブル（2012）",
-        "screen": "字幕",
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
+        "startMinutes": 1065,
+        "durationMinutes": 55
+      },
+      {
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
         "startMinutes": 840,
-        "durationMinutes": 158
+        "durationMinutes": 55
       }
     ],
     "2026-12-31": [
@@ -1847,16 +1575,16 @@
         "durationMinutes": 135
       },
       {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 825,
-        "durationMinutes": 101
-      },
-      {
         "movieTitle": "お姉ちゃんの翠くん",
         "screen": "通常上映",
         "startMinutes": 505,
         "durationMinutes": 114
+      },
+      {
+        "movieTitle": "ビリーと魔法のはじまり",
+        "screen": "吹替",
+        "startMinutes": 825,
+        "durationMinutes": 101
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -1883,10 +1611,10 @@
         "durationMinutes": 158
       },
       {
-        "movieTitle": "レ・ミゼラブル（2012）",
-        "screen": "字幕",
+        "movieTitle": "ラブル＆クルー IN シアター 2026",
+        "screen": "吹替",
         "startMinutes": 1200,
-        "durationMinutes": 158
+        "durationMinutes": 55
       }
     ]
   },
@@ -1948,7 +1676,7 @@
     {
       "movieTitle": "ジュマンジ　オープンワールド",
       "screen": "字幕",
-      "startMinutes": 985,
+      "startMinutes": 1140,
       "durationMinutes": 121
     },
     {
@@ -1961,6 +1689,12 @@
       "movieTitle": "ジュマンジ　オープンワールド",
       "screen": "吹替",
       "startMinutes": 830,
+      "durationMinutes": 121
+    },
+    {
+      "movieTitle": "ジュマンジ　オープンワールド",
+      "screen": "吹替",
+      "startMinutes": 985,
       "durationMinutes": 121
     },
     {
@@ -1982,7 +1716,7 @@
       "durationMinutes": 88
     },
     {
-      "movieTitle": "中島みゆき　夜会VOL.18 「橋の下のアルカディア」劇場版",
+      "movieTitle": "中島みゆき　夜会VOL.20「リトル・トーキョー」劇場版",
       "screen": "通常上映",
       "startMinutes": 685,
       "durationMinutes": 113
@@ -2050,7 +1784,7 @@
     {
       "movieTitle": "人生を変えたコント",
       "screen": "通常上映",
-      "startMinutes": 500,
+      "startMinutes": 515,
       "durationMinutes": 116
     },
     {
@@ -2116,20 +1850,20 @@
     {
       "movieTitle": "ビリーと魔法のはじまり",
       "screen": "吹替",
+      "startMinutes": 665,
+      "durationMinutes": 101
+    },
+    {
+      "movieTitle": "ビリーと魔法のはじまり",
+      "screen": "吹替",
       "startMinutes": 825,
       "durationMinutes": 101
     },
     {
-      "movieTitle": "お姉ちゃんの翠くん",
+      "movieTitle": "映画ちいかわ　人魚の島のひみつ",
       "screen": "通常上映",
-      "startMinutes": 505,
-      "durationMinutes": 114
-    },
-    {
-      "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-      "screen": "通常上映",
-      "startMinutes": 650,
-      "durationMinutes": 124
+      "startMinutes": 515,
+      "durationMinutes": 99
     },
     {
       "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -2144,22 +1878,16 @@
       "durationMinutes": 130
     },
     {
-      "movieTitle": "羊の皮を着たケモノ",
-      "screen": "通常上映",
-      "startMinutes": 495,
-      "durationMinutes": 106
-    },
-    {
-      "movieTitle": "楽園追放　心のレゾナンス",
-      "screen": "通常上映",
-      "startMinutes": 1140,
-      "durationMinutes": 128
-    },
-    {
       "movieTitle": "レ・ミゼラブル（2012）",
       "screen": "字幕",
       "startMinutes": 635,
       "durationMinutes": 158
+    },
+    {
+      "movieTitle": "ラブル＆クルー IN シアター 2026",
+      "screen": "吹替",
+      "startMinutes": 540,
+      "durationMinutes": 55
     }
   ]
 }

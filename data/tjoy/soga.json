@@ -1,412 +1,8 @@
 {
   "theater": "T・ジョイ蘇我",
   "area": "千葉",
-  "updated_at": "2026-12-25 07:56",
+  "updated_at": "2026-12-26 07:52",
   "dates": {
-    "2026-12-25": [
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 515,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 700,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 885,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 1070,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "SUKIYAKI 上を向いて歩こう",
-        "screen": "通常上映",
-        "startMinutes": 1255,
-        "durationMinutes": 155
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 505,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 665,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 825,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 985,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "BYE BYE LOVE 探偵はBARにいる",
-        "screen": "通常上映",
-        "startMinutes": 1260,
-        "durationMinutes": 127
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 655,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 805,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 1285,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 520,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "ジュマンジ　オープンワールド",
-        "screen": "吹替",
-        "startMinutes": 1045,
-        "durationMinutes": 121
-      },
-      {
-        "movieTitle": "巨頭オ",
-        "screen": "通常上映",
-        "startMinutes": 705,
-        "durationMinutes": 88
-      },
-      {
-        "movieTitle": "巨頭オ",
-        "screen": "通常上映",
-        "startMinutes": 970,
-        "durationMinutes": 88
-      },
-      {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "字幕",
-        "startMinutes": 670,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "字幕",
-        "startMinutes": 1140,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 525,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 785,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "字幕",
-        "startMinutes": 1085,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 710,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 900,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 940,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 1270,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 855,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 1200,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "アベンジャーズ　ドゥームズデイ",
-        "screen": "吹替",
-        "startMinutes": 670,
-        "durationMinutes": 150
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 505,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 600,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 685,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 780,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 820,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 865,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 960,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1000,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1045,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1100,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1220,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "VIVANT",
-        "screen": "通常上映",
-        "startMinutes": 1260,
-        "durationMinutes": 148
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 510,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "人生を変えたコント",
-        "screen": "通常上映",
-        "startMinutes": 955,
-        "durationMinutes": 116
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 525,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 790,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 1085,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "デューン　砂の惑星 PART3",
-        "screen": "字幕",
-        "startMinutes": 1275,
-        "durationMinutes": 151
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 505,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 655,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 805,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 955,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1105,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "劇場版　薬屋のひとりごと　亡妃の秘宝",
-        "screen": "通常上映",
-        "startMinutes": 1255,
-        "durationMinutes": 119
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 505,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ゴジラ－0.0",
-        "screen": "通常上映",
-        "startMinutes": 965,
-        "durationMinutes": 135
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 660,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "ビリーと魔法のはじまり",
-        "screen": "吹替",
-        "startMinutes": 800,
-        "durationMinutes": 101
-      },
-      {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 515,
-        "durationMinutes": 114
-      },
-      {
-        "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
-        "screen": "通常上映",
-        "startMinutes": 510,
-        "durationMinutes": 124
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1265,
-        "durationMinutes": 91
-      },
-      {
-        "movieTitle": "映画ちいかわ　人魚の島のひみつ",
-        "screen": "通常上映",
-        "startMinutes": 660,
-        "durationMinutes": 99
-      },
-      {
-        "movieTitle": "シークレット・エージェント",
-        "screen": "字幕",
-        "startMinutes": 1270,
-        "durationMinutes": 160
-      },
-      {
-        "movieTitle": "魔法使いの夜",
-        "screen": "通常上映",
-        "startMinutes": 1125,
-        "durationMinutes": 130
-      },
-      {
-        "movieTitle": "風林火山",
-        "screen": "字幕",
-        "startMinutes": 1280,
-        "durationMinutes": 125
-      },
-      {
-        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-        "screen": "通常上映",
-        "startMinutes": 1130,
-        "durationMinutes": 118
-      },
-      {
-        "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-        "screen": "通常上映",
-        "startMinutes": 1175,
-        "durationMinutes": 69
-      }
-    ],
     "2026-12-26": [
       {
         "movieTitle": "SUKIYAKI 上を向いて歩こう",
@@ -511,20 +107,20 @@
         "durationMinutes": 88
       },
       {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
+        "movieTitle": "Y2K",
         "screen": "字幕",
         "startMinutes": 670,
-        "durationMinutes": 94
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 1140,
+        "durationMinutes": 91
       },
       {
         "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "字幕",
+        "screen": "通常上映",
         "startMinutes": 1140,
         "durationMinutes": 94
       },
@@ -745,6 +341,12 @@
         "durationMinutes": 135
       },
       {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 515,
+        "durationMinutes": 114
+      },
+      {
         "movieTitle": "ビリーと魔法のはじまり",
         "screen": "吹替",
         "startMinutes": 660,
@@ -757,22 +359,10 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 515,
-        "durationMinutes": 114
-      },
-      {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
         "startMinutes": 510,
         "durationMinutes": 124
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1265,
-        "durationMinutes": 91
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -785,6 +375,12 @@
         "screen": "字幕",
         "startMinutes": 1270,
         "durationMinutes": 160
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1265,
+        "durationMinutes": 91
       },
       {
         "movieTitle": "魔法使いの夜",
@@ -915,20 +511,20 @@
         "durationMinutes": 88
       },
       {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
+        "movieTitle": "Y2K",
         "screen": "字幕",
         "startMinutes": 670,
-        "durationMinutes": 94
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 1140,
+        "durationMinutes": 91
       },
       {
         "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "字幕",
+        "screen": "通常上映",
         "startMinutes": 1140,
         "durationMinutes": 94
       },
@@ -1119,6 +715,12 @@
         "durationMinutes": 135
       },
       {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 515,
+        "durationMinutes": 114
+      },
+      {
         "movieTitle": "ビリーと魔法のはじまり",
         "screen": "吹替",
         "startMinutes": 660,
@@ -1131,22 +733,10 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 515,
-        "durationMinutes": 114
-      },
-      {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
         "startMinutes": 510,
         "durationMinutes": 124
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1310,
-        "durationMinutes": 91
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -1159,6 +749,12 @@
         "screen": "字幕",
         "startMinutes": 1225,
         "durationMinutes": 160
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1310,
+        "durationMinutes": 91
       },
       {
         "movieTitle": "魔法使いの夜",
@@ -1289,21 +885,21 @@
         "durationMinutes": 88
       },
       {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 670,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 1165,
+        "durationMinutes": 91
+      },
+      {
         "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
         "screen": "通常上映",
         "startMinutes": 1140,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "字幕",
-        "startMinutes": 670,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "字幕",
-        "startMinutes": 1165,
         "durationMinutes": 94
       },
       {
@@ -1505,6 +1101,12 @@
         "durationMinutes": 135
       },
       {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 515,
+        "durationMinutes": 114
+      },
+      {
         "movieTitle": "ビリーと魔法のはじまり",
         "screen": "吹替",
         "startMinutes": 660,
@@ -1517,34 +1119,16 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 515,
-        "durationMinutes": 114
-      },
-      {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
         "startMinutes": 510,
         "durationMinutes": 124
       },
       {
-        "movieTitle": "薔薇の鎖",
-        "screen": "通常上映",
-        "startMinutes": 820,
-        "durationMinutes": 83
-      },
-      {
         "movieTitle": "君の話",
         "screen": "通常上映",
         "startMinutes": 1260,
         "durationMinutes": 120
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1265,
-        "durationMinutes": 91
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -1557,6 +1141,18 @@
         "screen": "字幕",
         "startMinutes": 1285,
         "durationMinutes": 160
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1265,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 820,
+        "durationMinutes": 83
       },
       {
         "movieTitle": "魔法使いの夜",
@@ -1577,16 +1173,16 @@
         "durationMinutes": 106
       },
       {
-        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-        "screen": "通常上映",
-        "startMinutes": 1120,
-        "durationMinutes": 118
-      },
-      {
         "movieTitle": "楽園追放　心のレゾナンス",
         "screen": "通常上映",
         "startMinutes": 1140,
         "durationMinutes": 128
+      },
+      {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "通常上映",
+        "startMinutes": 1120,
+        "durationMinutes": 118
       },
       {
         "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
@@ -1699,21 +1295,21 @@
         "durationMinutes": 88
       },
       {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 670,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 1165,
+        "durationMinutes": 91
+      },
+      {
         "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
         "screen": "通常上映",
         "startMinutes": 1140,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "字幕",
-        "startMinutes": 670,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "字幕",
-        "startMinutes": 1165,
         "durationMinutes": 94
       },
       {
@@ -1909,6 +1505,12 @@
         "durationMinutes": 135
       },
       {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 515,
+        "durationMinutes": 114
+      },
+      {
         "movieTitle": "ビリーと魔法のはじまり",
         "screen": "吹替",
         "startMinutes": 660,
@@ -1921,34 +1523,16 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 515,
-        "durationMinutes": 114
-      },
-      {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
         "startMinutes": 510,
         "durationMinutes": 124
       },
       {
-        "movieTitle": "薔薇の鎖",
-        "screen": "通常上映",
-        "startMinutes": 820,
-        "durationMinutes": 83
-      },
-      {
         "movieTitle": "君の話",
         "screen": "通常上映",
         "startMinutes": 1290,
         "durationMinutes": 120
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1265,
-        "durationMinutes": 91
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -1961,6 +1545,18 @@
         "screen": "字幕",
         "startMinutes": 1285,
         "durationMinutes": 160
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1265,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 820,
+        "durationMinutes": 83
       },
       {
         "movieTitle": "魔法使いの夜",
@@ -1981,16 +1577,16 @@
         "durationMinutes": 106
       },
       {
-        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-        "screen": "通常上映",
-        "startMinutes": 1120,
-        "durationMinutes": 118
-      },
-      {
         "movieTitle": "楽園追放　心のレゾナンス",
         "screen": "通常上映",
         "startMinutes": 1140,
         "durationMinutes": 128
+      },
+      {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "通常上映",
+        "startMinutes": 1120,
+        "durationMinutes": 118
       },
       {
         "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
@@ -2103,20 +1699,20 @@
         "durationMinutes": 88
       },
       {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
+        "movieTitle": "Y2K",
         "screen": "字幕",
         "startMinutes": 670,
-        "durationMinutes": 94
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 1140,
+        "durationMinutes": 91
       },
       {
         "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "字幕",
+        "screen": "通常上映",
         "startMinutes": 1140,
         "durationMinutes": 94
       },
@@ -2307,6 +1903,12 @@
         "durationMinutes": 135
       },
       {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 515,
+        "durationMinutes": 114
+      },
+      {
         "movieTitle": "ビリーと魔法のはじまり",
         "screen": "吹替",
         "startMinutes": 660,
@@ -2319,34 +1921,16 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 515,
-        "durationMinutes": 114
-      },
-      {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
         "startMinutes": 510,
         "durationMinutes": 124
       },
       {
-        "movieTitle": "薔薇の鎖",
-        "screen": "通常上映",
-        "startMinutes": 1165,
-        "durationMinutes": 83
-      },
-      {
         "movieTitle": "君の話",
         "screen": "通常上映",
         "startMinutes": 1280,
         "durationMinutes": 120
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 1265,
-        "durationMinutes": 91
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -2359,6 +1943,18 @@
         "screen": "字幕",
         "startMinutes": 1260,
         "durationMinutes": 160
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 1265,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 1165,
+        "durationMinutes": 83
       },
       {
         "movieTitle": "魔法使いの夜",
@@ -2379,16 +1975,16 @@
         "durationMinutes": 106
       },
       {
-        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-        "screen": "通常上映",
-        "startMinutes": 1120,
-        "durationMinutes": 118
-      },
-      {
         "movieTitle": "楽園追放　心のレゾナンス",
         "screen": "通常上映",
         "startMinutes": 1260,
         "durationMinutes": 128
+      },
+      {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "通常上映",
+        "startMinutes": 1120,
+        "durationMinutes": 118
       },
       {
         "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
@@ -2483,20 +2079,20 @@
         "durationMinutes": 88
       },
       {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "通常上映",
-        "startMinutes": 1140,
-        "durationMinutes": 94
-      },
-      {
-        "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
+        "movieTitle": "Y2K",
         "screen": "字幕",
         "startMinutes": 670,
-        "durationMinutes": 94
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "Y2K",
+        "screen": "字幕",
+        "startMinutes": 1140,
+        "durationMinutes": 91
       },
       {
         "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-        "screen": "字幕",
+        "screen": "通常上映",
         "startMinutes": 1140,
         "durationMinutes": 94
       },
@@ -2645,6 +2241,12 @@
         "durationMinutes": 135
       },
       {
+        "movieTitle": "お姉ちゃんの翠くん",
+        "screen": "通常上映",
+        "startMinutes": 515,
+        "durationMinutes": 114
+      },
+      {
         "movieTitle": "ビリーと魔法のはじまり",
         "screen": "吹替",
         "startMinutes": 660,
@@ -2657,34 +2259,16 @@
         "durationMinutes": 101
       },
       {
-        "movieTitle": "お姉ちゃんの翠くん",
-        "screen": "通常上映",
-        "startMinutes": 515,
-        "durationMinutes": 114
-      },
-      {
         "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
         "screen": "通常上映",
         "startMinutes": 510,
         "durationMinutes": 124
       },
       {
-        "movieTitle": "薔薇の鎖",
-        "screen": "通常上映",
-        "startMinutes": 795,
-        "durationMinutes": 83
-      },
-      {
         "movieTitle": "君の話",
         "screen": "通常上映",
         "startMinutes": 505,
         "durationMinutes": 120
-      },
-      {
-        "movieTitle": "NORMAL ノーマル",
-        "screen": "字幕",
-        "startMinutes": 560,
-        "durationMinutes": 91
       },
       {
         "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -2697,6 +2281,18 @@
         "screen": "字幕",
         "startMinutes": 940,
         "durationMinutes": 160
+      },
+      {
+        "movieTitle": "NORMAL ノーマル",
+        "screen": "字幕",
+        "startMinutes": 560,
+        "durationMinutes": 91
+      },
+      {
+        "movieTitle": "薔薇の鎖",
+        "screen": "通常上映",
+        "startMinutes": 795,
+        "durationMinutes": 83
       },
       {
         "movieTitle": "魔法使いの夜",
@@ -2717,16 +2313,16 @@
         "durationMinutes": 106
       },
       {
-        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-        "screen": "通常上映",
-        "startMinutes": 1120,
-        "durationMinutes": 118
-      },
-      {
         "movieTitle": "楽園追放　心のレゾナンス",
         "screen": "通常上映",
         "startMinutes": 505,
         "durationMinutes": 128
+      },
+      {
+        "movieTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+        "screen": "通常上映",
+        "startMinutes": 1120,
+        "durationMinutes": 118
       },
       {
         "movieTitle": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
@@ -2840,20 +2436,20 @@
       "durationMinutes": 88
     },
     {
-      "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-      "screen": "通常上映",
-      "startMinutes": 1140,
-      "durationMinutes": 94
-    },
-    {
-      "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
+      "movieTitle": "Y2K",
       "screen": "字幕",
       "startMinutes": 670,
-      "durationMinutes": 94
+      "durationMinutes": 91
+    },
+    {
+      "movieTitle": "Y2K",
+      "screen": "字幕",
+      "startMinutes": 1140,
+      "durationMinutes": 91
     },
     {
       "movieTitle": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
-      "screen": "字幕",
+      "screen": "通常上映",
       "startMinutes": 1140,
       "durationMinutes": 94
     },
@@ -3074,6 +2670,12 @@
       "durationMinutes": 135
     },
     {
+      "movieTitle": "お姉ちゃんの翠くん",
+      "screen": "通常上映",
+      "startMinutes": 515,
+      "durationMinutes": 114
+    },
+    {
       "movieTitle": "ビリーと魔法のはじまり",
       "screen": "吹替",
       "startMinutes": 660,
@@ -3086,22 +2688,10 @@
       "durationMinutes": 101
     },
     {
-      "movieTitle": "お姉ちゃんの翠くん",
-      "screen": "通常上映",
-      "startMinutes": 515,
-      "durationMinutes": 114
-    },
-    {
       "movieTitle": "ママがもうこの世界にいなくても　私の命の日記",
       "screen": "通常上映",
       "startMinutes": 510,
       "durationMinutes": 124
-    },
-    {
-      "movieTitle": "NORMAL ノーマル",
-      "screen": "字幕",
-      "startMinutes": 1265,
-      "durationMinutes": 91
     },
     {
       "movieTitle": "映画ちいかわ　人魚の島のひみつ",
@@ -3114,6 +2704,12 @@
       "screen": "字幕",
       "startMinutes": 1270,
       "durationMinutes": 160
+    },
+    {
+      "movieTitle": "NORMAL ノーマル",
+      "screen": "字幕",
+      "startMinutes": 1265,
+      "durationMinutes": 91
     },
     {
       "movieTitle": "魔法使いの夜",
